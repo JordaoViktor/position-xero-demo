@@ -1,0 +1,369 @@
+{
+  "doc": 13734,
+  "main": {
+    "cls": "main",
+    "rect": [
+      0,
+      1522,
+      1440,
+      0
+    ],
+    "pos": "relative",
+    "disp": "block",
+    "vis": "visible",
+    "op": "1"
+  },
+  "runways": [
+    {
+      "cls": "runway runway--kv",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--works-intro",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--works",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--works-outro",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--mission-in",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--mission",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--calc",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--vision",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--vision-out",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--service-in",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--service",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "runway runway--cognexa",
+      "rect": [
+        0,
+        1522,
+        1440,
+        0
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    }
+  ],
+  "layers": [
+    {
+      "s": ".works-layer",
+      "cls": "works-layer",
+      "rect": [
+        0,
+        1522,
+        1440,
+        1849
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "s": ".mv--mission",
+      "cls": "mv mv--mission",
+      "rect": [
+        0,
+        3370,
+        1440,
+        693
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "s": ".calc",
+      "cls": "calc",
+      "rect": [
+        0,
+        4063,
+        1440,
+        920
+      ],
+      "pos": "relative",
+      "disp": "flex",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "s": ".mv--vision",
+      "cls": "mv mv--vision",
+      "rect": [
+        0,
+        4983,
+        1440,
+        641
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "s": ".service-layer",
+      "cls": "service-layer",
+      "rect": [
+        0,
+        5624,
+        1440,
+        813
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "s": ".cognexa",
+      "cls": "cognexa",
+      "rect": [
+        0,
+        6437,
+        1440,
+        421
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "s": ".outro",
+      "cls": "outro",
+      "rect": [
+        0,
+        12564,
+        1440,
+        1170
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "s": ".ledger",
+      "cls": "ledger",
+      "rect": [
+        0,
+        6858,
+        1440,
+        5706
+      ],
+      "pos": "relative",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "s": ".footer",
+      "cls": "footer",
+      "rect": [
+        0,
+        13433,
+        1440,
+        302
+      ],
+      "pos": "absolute",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    }
+  ],
+  "header": {
+    "cls": "header",
+    "rect": [
+      0,
+      0,
+      1440,
+      86
+    ],
+    "pos": "fixed",
+    "disp": "flex",
+    "vis": "visible",
+    "op": "1"
+  },
+  "rail": {
+    "cls": "rail",
+    "rect": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pos": "fixed",
+    "disp": "none",
+    "vis": "visible",
+    "op": "1"
+  },
+  "canvas": [
+    {
+      "cls": "loading__canvas",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pos": "static",
+      "disp": "block",
+      "vis": "hidden",
+      "op": "1"
+    },
+    {
+      "cls": "outro__glow",
+      "rect": [
+        0,
+        12564,
+        1440,
+        900
+      ],
+      "pos": "absolute",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    },
+    {
+      "cls": "outro__lottie",
+      "rect": [
+        0,
+        12564,
+        1440,
+        900
+      ],
+      "pos": "absolute",
+      "disp": "block",
+      "vis": "visible",
+      "op": "1"
+    }
+  ]
+}

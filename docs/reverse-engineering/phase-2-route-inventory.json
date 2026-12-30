@@ -1,0 +1,4285 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T23:24:35.096066+00:00",
+  "referenceOrigin": "https://www.positionxero.com",
+  "roots": [
+    "/",
+    "/experience"
+  ],
+  "crawl": {
+    "pagesVisited": 59,
+    "htmlPageVisits": 56,
+    "uniqueHtmlPaths": 52,
+    "edges": 2644,
+    "navErrors": 0,
+    "runtimeErrors": 0,
+    "method": "Sequential read-only BFS in isolated Chrome 159 via CDP; desktop 1440x900; 350ms delay; max depth 4; no forms submitted."
+  },
+  "nonPageTextAssets": [
+    {
+      "path": "/llms.txt",
+      "status": 200,
+      "disposition": "not an HTML route; not implemented as a page"
+    },
+    {
+      "path": "/pricing.md",
+      "status": 200,
+      "disposition": "not an HTML route; not implemented as a page"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "disposition": "not an HTML route; not implemented as a page"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "P2-E001",
+      "path": "research/measurements/phase2-crawl.json",
+      "description": "DOM/link/control crawl plus private desktop screenshots for 56 HTML page visits."
+    },
+    {
+      "id": "P2-E002",
+      "path": "README-Position-Xero-Phase-2-Full-Flows.md",
+      "description": "Brief names /services as a public page observed outside the crawl; secondary route."
+    },
+    {
+      "id": "P2-E003",
+      "path": "research/measurements/phase2-styles.json",
+      "description": "Computed visual tokens and section structure for key standard pages."
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "priority": "P0",
+      "referenceUrl": "https://www.positionxero.com/",
+      "localUrl": "https://www.positionxero.com/",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Free Website Design South Africa, R499/month | Position Xero",
+      "observedHeadings": [
+        "Free website design , · South Africa . We build your website for free.",
+        "How it works",
+        "Pick a package",
+        "We build it",
+        "You’re live",
+        "One monthly price",
+        "Sites we’ve built",
+        "Our promise to you"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": false,
+      "screenshot": "research/reference/phase-2/desktop/home.jpg",
+      "queryVariants": [],
+      "incoming": [],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/about",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/about",
+      "localUrl": "https://www.positionxero.com/about",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "About Us: Founder-Led Web Development & SEO | Position Xero",
+      "observedHeadings": [
+        "About Position Xero: web developers in Centurion",
+        "Why Position Xero exists",
+        "How we work with you",
+        "Built in code",
+        "Prices in the open",
+        "Yours to keep",
+        "Meet the founders",
+        "Ronnie James Botes"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/about.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "About",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "About us",
+          "href": "https://www.positionxero.com/about",
+          "visible": false
+        },
+        {
+          "from": "/",
+          "label": "More about us",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "ABOUT",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "About",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "About us",
+          "href": "https://www.positionxero.com/about",
+          "visible": false
+        },
+        {
+          "from": "/",
+          "label": "More about us",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "ABOUT",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/about",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Our Full Story →",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "About",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "About",
+          "href": "https://www.positionxero.com/about",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/ai-seo-south-africa",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/ai-seo-south-africa",
+      "localUrl": "https://www.positionxero.com/ai-seo-south-africa",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "AI SEO Services South Africa: Packages From R999/Month",
+      "observedHeadings": [
+        "AI SEO for South African businesses: getting your facts into AI answers",
+        "What the AI search tools say they need",
+        "What we do on every new site we build",
+        "What each package adds",
+        "How you'll know what's happening",
+        "What we won't promise",
+        "We do it on our own site first",
+        "Questions people ask"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/ai-seo-south-africa.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "AI SEO",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "AI SEO, South Africa Getting your facts into ChatGPT, Google AI Overviews and Perplexity answers, in the packages from $99.90 a month. See AI SEO →",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "AI SEO",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "AI SEO, South Africa Getting your facts into ChatGPT, Google AI Overviews and Perplexity answers, in the packages from $99.90 a month. See AI SEO →",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "AI SEO",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "AI SEO",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "AI SEO",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "AI SEO",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "AI SEO",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "AI SEO",
+          "href": "https://www.positionxero.com/ai-seo-south-africa",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/",
+      "localUrl": "https://www.positionxero.com/blog/",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Website, SEO & AI SEO Guides for SA Businesses",
+      "observedHeadings": [
+        "Website, SEO and AI SEO guides",
+        "Websites",
+        "South African small business website statistics",
+        "What a website costs in South Africa",
+        "Free website builder or a site built for you?",
+        "Pay Monthly Websites in South Africa: What to Check",
+        "Changing Web Designer? How to Move Your Site",
+        "Need a Website If You Have a Facebook Page?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Blog",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "BLOG",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Read the blog →",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Blog",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "BLOG",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Read the blog →",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Blog",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Blog",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Blog",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Blog",
+          "href": "https://www.positionxero.com/blog/",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/co-za-or-com",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/co-za-or-com",
+      "localUrl": "https://www.positionxero.com/blog/co-za-or-com",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": ".co.za or .com: Which Domain Should You Use? | Position Xero",
+      "observedHeadings": [
+        "Should your business use .co.za or .com?",
+        "What .co.za tells your customers and Google",
+        "A .com can still be found in South Africa",
+        "Don't confuse .co with .co.za",
+        "How to choose",
+        "Register it in your business's name",
+        "Where we come in",
+        "Want this done for you?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-co-za-or-com.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/free-website-vs-website-builder",
+          "label": "your own domain",
+          "href": "https://www.positionxero.com/blog/co-za-or-com",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN .co.za or .com: Which Domain Should You Use? Should a South African business pick .co.za or .com? What each ending tells customers and Google, and how to register it so the domain stays in your name. November 2026 · 4 min read",
+          "href": "https://www.positionxero.com/blog/co-za-or-com",
+          "visible": true
+        },
+        {
+          "from": "/blog/does-blogging-help-seo",
+          "label": ".co.za or .com",
+          "href": "https://www.positionxero.com/blog/co-za-or-com",
+          "visible": true
+        },
+        {
+          "from": "/blog/pay-monthly-website-south-africa",
+          "label": "choosing .co.za or .com",
+          "href": "https://www.positionxero.com/blog/co-za-or-com",
+          "visible": true
+        },
+        {
+          "from": "/blog/co-za-or-com",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/co-za-or-com#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/move-website-domain-email",
+          "label": "choosing .co.za or .com",
+          "href": "https://www.positionxero.com/blog/co-za-or-com",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/conversion-tracking-for-lead-generation",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/conversion-tracking-for-lead-generation",
+      "localUrl": "https://www.positionxero.com/blog/conversion-tracking-for-lead-generation",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Conversion Tracking for Lead Generation | Position Xero",
+      "observedHeadings": [
+        "Conversion tracking for lead generation: how do you count jobs instead of form fills?",
+        "Why is your conversion count higher than your enquiries?",
+        "What should conversion tracking for lead generation count?",
+        "Why do Google Ads and Analytics show different numbers?",
+        "How do you track phone calls without upsetting your listings?",
+        "How do you send booked jobs back to Google Ads?",
+        "What does consent mean for your conversion data?",
+        "How do you check the numbers against your books each month?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-conversion-tracking-for-lead-generation.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/experience",
+          "label": "how to count your enquiries",
+          "href": "https://www.positionxero.com/blog/conversion-tracking-for-lead-generation",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "GOOGLE ADS Conversion Tracking for Lead Generation Conversion tracking for lead generation should count booked jobs, not form fills. How to set it up in Google Ads, send outcomes back, and check it against your books. October 2026 · 8 min read",
+          "href": "https://www.positionxero.com/blog/conversion-tracking-for-lead-generation",
+          "visible": true
+        },
+        {
+          "from": "/blog/conversion-tracking-for-lead-generation",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/conversion-tracking-for-lead-generation#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/website-visitors-no-enquiries",
+          "label": "Conversion tracking for lead generation How to count the jobs that come in, not only the forms that get filled.",
+          "href": "https://www.positionxero.com/blog/conversion-tracking-for-lead-generation",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/does-blogging-help-seo",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/does-blogging-help-seo",
+      "localUrl": "https://www.positionxero.com/blog/does-blogging-help-seo",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Does Blogging Help SEO for a Small Business? | Position Xero",
+      "observedHeadings": [
+        "Does blogging still help SEO for a small business website?",
+        "What a blog post can do for your business",
+        "What a blog can't do on its own",
+        "What Google looks for in a post",
+        "Where good topics come from",
+        "Keep the posts you have up to date",
+        "Before you start",
+        "Want a website built for you?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-does-blogging-help-seo.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/experience",
+          "label": "Does blogging still help SEO for a small business website?",
+          "href": "https://www.positionxero.com/blog/does-blogging-help-seo",
+          "visible": true
+        },
+        {
+          "from": "/seo",
+          "label": "two posts answering questions",
+          "href": "https://www.positionxero.com/blog/does-blogging-help-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "SEO Does Blogging Help SEO for a Small Business? A blog helps SEO when each post answers a question your customers search for and Google can find it. What a blog can do, what it can't, and where to start. December 2026 · 4 min read",
+          "href": "https://www.positionxero.com/blog/does-blogging-help-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/does-blogging-help-seo",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/does-blogging-help-seo#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/hand-built-website-vs-wordpress",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/hand-built-website-vs-wordpress",
+      "localUrl": "https://www.positionxero.com/blog/hand-built-website-vs-wordpress",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Custom Website vs WordPress: Which Fits You? | Position Xero",
+      "observedHeadings": [
+        "Hand-built website or WordPress: which suits a service business?",
+        "What \"hand-built\" and \"WordPress\" actually mean",
+        "When WordPress is the better choice",
+        "What WordPress asks of you after launch",
+        "What a hand-built site asks of you",
+        "What Google needs, whichever you choose",
+        "The questions that decide it",
+        "Related articles"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-hand-built-website-vs-wordpress.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/web-design-south-africa",
+          "label": "coded website vs WordPress",
+          "href": "https://www.positionxero.com/blog/hand-built-website-vs-wordpress",
+          "visible": true
+        },
+        {
+          "from": "/free-website-vs-website-builder",
+          "label": "coded website vs WordPress",
+          "href": "https://www.positionxero.com/blog/hand-built-website-vs-wordpress",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN Custom Website vs WordPress: Which Fits You? Custom website or WordPress? How each handles editing, upkeep, plugins and SEO, when WordPress is the better choice, and what to ask before you sign. October 2026 · 5 min read",
+          "href": "https://www.positionxero.com/blog/hand-built-website-vs-wordpress",
+          "visible": true
+        },
+        {
+          "from": "/blog/website-visitors-no-enquiries",
+          "label": "Hand-built website or WordPress? Which kind of site suits a service business, and what each costs you to run.",
+          "href": "https://www.positionxero.com/blog/hand-built-website-vs-wordpress",
+          "visible": true
+        },
+        {
+          "from": "/blog/hand-built-website-vs-wordpress",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/hand-built-website-vs-wordpress#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/website-redesign-without-losing-rankings",
+          "label": "Hand-built website or WordPress? Which kind of site suits a service business, and what each costs you to run.",
+          "href": "https://www.positionxero.com/blog/hand-built-website-vs-wordpress",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/how-long-does-seo-take",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/how-long-does-seo-take",
+      "localUrl": "https://www.positionxero.com/blog/how-long-does-seo-take",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "How Long Does SEO Take to Work? | Position Xero",
+      "observedHeadings": [
+        "How long does SEO take to work?",
+        "Why can't anyone give you a date for page one?",
+        "Does a new website take longer than an established one?",
+        "How much does the competition change the timeline?",
+        "How long does Google take to find and index new pages?",
+        "How long does local SEO take compared with ranking nationally?",
+        "Does more SEO work make results come sooner?",
+        "What moves first when SEO starts working?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-how-long-does-seo-take.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/seo-south-africa",
+          "label": "How long SEO takes",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        },
+        {
+          "from": "/seo-pretoria",
+          "label": "How long SEO takes",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        },
+        {
+          "from": "/seo-johannesburg",
+          "label": "How long SEO takes",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "SEO How Long Does SEO Take to Work? Nobody can promise a date for page one. The five things that decide how long SEO takes, what moves first, and what to ask before you sign. October 2026 · 7 min read",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "how long SEO takes",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "How long does SEO take to work? What decides the pace of SEO, and why nobody can promise you a date.",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-long-does-seo-take",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/why-competitor-ranks-higher",
+          "label": "How long does SEO take to work? What decides the pace of SEO, and why nobody can promise you a date.",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-to-get-your-business-on-google",
+          "label": "how long SEO takes",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-to-get-your-business-on-google",
+          "label": "How long does SEO take to work? What decides the pace of SEO, and what moves first.",
+          "href": "https://www.positionxero.com/blog/how-long-does-seo-take",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/how-to-get-your-business-on-google",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+      "localUrl": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "How to Get Your Business on Google and Show Up in Search",
+      "observedHeadings": [
+        "How to get your business on Google, step by step",
+        "First, check what Google already has",
+        "Step 1: Set up a Google Business Profile, if you qualify",
+        "Step 2: Make sure Google can index your website",
+        "Step 3: Connect Google Search Console",
+        "Step 4: Submit a sitemap, and ask for your main pages",
+        "Step 5: Give Google reasons to show you",
+        "How long does it take to show up on Google?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-how-to-get-your-business-on-google.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/blog/",
+          "label": "LOCAL SEO How to Get Your Business on Google How to get your business on Google: a Business Profile if you qualify, a website Google can index, Search Console, a sitemap, and what happens next. October 2026 · 6 min read",
+          "href": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+          "visible": true
+        },
+        {
+          "from": "/blog/does-blogging-help-seo",
+          "label": "getting your business on Google",
+          "href": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+          "visible": true
+        },
+        {
+          "from": "/south-africa-small-business-website-statistics",
+          "label": "How to get your business on Google",
+          "href": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+          "visible": true
+        },
+        {
+          "from": "/blog/hand-built-website-vs-wordpress",
+          "label": "How to get your business on Google The setup steps, from a Business Profile to Search Console and a sitemap.",
+          "href": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "getting your business on Google",
+          "href": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "How to get your business on Google The setup steps, from a Business Profile to Search Console and a sitemap.",
+          "href": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-long-does-seo-take",
+          "label": "How to Get Your Business on Google How to get your business on Google: a Business Profile if you qualify, a website Google can index, Search Console, a sitemap, and what happens next.",
+          "href": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+          "visible": true
+        },
+        {
+          "from": "/blog/why-competitor-ranks-higher",
+          "label": "getting your business on Google",
+          "href": "https://www.positionxero.com/blog/how-to-get-your-business-on-google",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/how-to-rank-in-google-ai-overviews",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/how-to-rank-in-google-ai-overviews",
+      "localUrl": "https://www.positionxero.com/blog/how-to-rank-in-google-ai-overviews",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "How to Rank in Google AI Overviews | Position Xero",
+      "observedHeadings": [
+        "How do you rank in Google AI Overviews?",
+        "What does Google say it takes to rank in AI Overviews?",
+        "Can you see your AI Overview impressions in Search Console?",
+        "How many clicks do AI Overviews take away?",
+        "Is being cited in an AI Overview worth anything?",
+        "What makes a page worth citing?",
+        "Do schema markup and llms.txt help?",
+        "What should you do this month?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-how-to-rank-in-google-ai-overviews.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/ai-seo-south-africa",
+          "label": "How to rank in Google AI Overviews",
+          "href": "https://www.positionxero.com/blog/how-to-rank-in-google-ai-overviews",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "AI SEO How to Rank in Google AI Overviews There is no separate way to rank in Google AI Overviews. What Google requires, the Search Console setting that can shut you out, and what the click studies show. October 2026 · 6 min read",
+          "href": "https://www.positionxero.com/blog/how-to-rank-in-google-ai-overviews",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-ai-seo",
+          "label": "How to rank in Google AI Overviews",
+          "href": "https://www.positionxero.com/blog/how-to-rank-in-google-ai-overviews",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-to-rank-in-google-ai-overviews",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/how-to-rank-in-google-ai-overviews#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-position-zero",
+          "label": "ranking in Google AI Overviews",
+          "href": "https://www.positionxero.com/blog/how-to-rank-in-google-ai-overviews",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-position-zero",
+          "label": "How to rank in Google AI Overviews What Google asks of a page before it can be linked from an AI Overview.",
+          "href": "https://www.positionxero.com/blog/how-to-rank-in-google-ai-overviews",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/local-or-national-seo",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/local-or-national-seo",
+      "localUrl": "https://www.positionxero.com/blog/local-or-national-seo",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Local SEO or National SEO: Which Fits You? | Position Xero",
+      "observedHeadings": [
+        "Local SEO or national SEO: which does your business need?",
+        "Local SEO is about being near the person searching",
+        "National SEO is about answering the search wherever it comes from",
+        "The town page trap",
+        "If your business is partly local and partly national",
+        "A check you can do today",
+        "Where we fit",
+        "Want a website built for you?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-local-or-national-seo.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/experience",
+          "label": "Local SEO or national SEO: which does your business need?",
+          "href": "https://www.positionxero.com/blog/local-or-national-seo",
+          "visible": true
+        },
+        {
+          "from": "/seo",
+          "label": "a national campaign",
+          "href": "https://www.positionxero.com/blog/local-or-national-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "SEO Local SEO or National SEO: Which Fits Your Business? Local SEO is about customers near you, national SEO about searches from across South Africa. How to tell which your business needs, from Google's rules. December 2026 · 5 min read",
+          "href": "https://www.positionxero.com/blog/local-or-national-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/local-or-national-seo",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/local-or-national-seo#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/local-seo-for-service-businesses",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+      "localUrl": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Local SEO for Service Businesses (2026) | Position Xero",
+      "observedHeadings": [
+        "Local SEO for Service Businesses: How to Rank in Your City",
+        "What is local SEO?",
+        "How Google actually ranks local businesses",
+        "Pillar 1: Google Business Profile optimisation",
+        "Categories",
+        "Services and service areas",
+        "Products",
+        "Photos"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-local-seo-for-service-businesses.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/web-design-pretoria",
+          "label": "Local SEO for service businesses",
+          "href": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+          "visible": true
+        },
+        {
+          "from": "/seo-south-africa",
+          "label": "Local SEO for service businesses",
+          "href": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+          "visible": true
+        },
+        {
+          "from": "/seo-pretoria",
+          "label": "Local SEO for service businesses",
+          "href": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "SEO Local SEO for Service Businesses: How to Rank in Your City The 5 pillars of local SEO: Google Business Profile, reviews, citations, location pages, and AI SEO. A practical 2026 ranking guide. June 2026 · 10 min read",
+          "href": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+          "visible": true
+        },
+        {
+          "from": "/blog/local-seo-for-service-businesses",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/local-seo-for-service-businesses#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "local SEO for service businesses",
+          "href": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "Local SEO for service businesses How the map results rank local businesses, and the work that moves them.",
+          "href": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-long-does-seo-take",
+          "label": "local SEO for service businesses",
+          "href": "https://www.positionxero.com/blog/local-seo-for-service-businesses",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/local-vs-remote-agency",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/local-vs-remote-agency",
+      "localUrl": "https://www.positionxero.com/blog/local-vs-remote-agency",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Local vs Remote Agency: Does It Matter? | Position Xero",
+      "observedHeadings": [
+        "Does your web design and SEO agency need to be in your town?",
+        "Your agency's address doesn't decide where you show on the map",
+        "The accounts that matter can be shared from anywhere, and should stay yours",
+        "What genuinely benefits from knowing your area",
+        "What to ask, whoever you hire",
+        "How we work with businesses outside Centurion",
+        "Related articles",
+        "Local SEO for Service Businesses: How to Rank in Your City"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-local-vs-remote-agency.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN Local vs Remote Agency: Does It Matter? Does your web design and SEO agency need to be in your town? What depends on your own location, what needs local knowledge, and what to ask before hiring. November 2026 · 4 min read",
+          "href": "https://www.positionxero.com/blog/local-vs-remote-agency",
+          "visible": true
+        },
+        {
+          "from": "/blog/local-vs-remote-agency",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/local-vs-remote-agency#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/move-website-domain-email",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/move-website-domain-email",
+      "localUrl": "https://www.positionxero.com/blog/move-website-domain-email",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Changing Web Designer? How to Move Your Site | Position Xero",
+      "observedHeadings": [
+        "Changing web designers? How to move your website, domain and email",
+        "Find out where everything lives",
+        "You don't always have to move the domain",
+        "How a .co.za domain changes registrar",
+        "Set up the new email before you switch anything",
+        "Move the website, then point the domain",
+        "Cancel the old services last",
+        "Planning a move?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-move-website-domain-email.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN Changing Web Designer? How to Move Your Site Switching web designers? Find where your domain, hosting and email live, set up new mailboxes before the switch, and keep the old service until it works. December 2026 · 5 min read",
+          "href": "https://www.positionxero.com/blog/move-website-domain-email",
+          "visible": true
+        },
+        {
+          "from": "/blog/pay-monthly-website-south-africa",
+          "label": "moving your website, domain and email",
+          "href": "https://www.positionxero.com/blog/move-website-domain-email",
+          "visible": true
+        },
+        {
+          "from": "/blog/co-za-or-com",
+          "label": "move the name away from whoever first registered it for you",
+          "href": "https://www.positionxero.com/blog/move-website-domain-email",
+          "visible": true
+        },
+        {
+          "from": "/blog/move-website-domain-email",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/move-website-domain-email#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/pay-monthly-website-south-africa",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/pay-monthly-website-south-africa",
+      "localUrl": "https://www.positionxero.com/blog/pay-monthly-website-south-africa",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Pay Monthly Websites in South Africa: What to Check",
+      "observedHeadings": [
+        "Paying for your website monthly: what to check before you sign",
+        "How it differs from a once-off build",
+        "What the monthly fee should cover",
+        "Who owns the domain, the website and the words",
+        "What happens if you stop paying",
+        "The questions, in one list",
+        "When a once-off build is the better choice",
+        "How our packages work"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-pay-monthly-website-south-africa.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/experience",
+          "label": "Paying for your website monthly: what to check before you sign",
+          "href": "https://www.positionxero.com/blog/pay-monthly-website-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/packages",
+          "label": "pay-monthly website checklist",
+          "href": "https://www.positionxero.com/blog/pay-monthly-website-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/web-design-prices-south-africa",
+          "label": "checklist for pay-monthly websites",
+          "href": "https://www.positionxero.com/blog/pay-monthly-website-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN Pay Monthly Websites in South Africa: What to Check Pay monthly websites in South Africa: what the fee should cover, who owns the domain and files, what happens if you stop paying, and what to ask first. December 2026 · 4 min read",
+          "href": "https://www.positionxero.com/blog/pay-monthly-website-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/blog/pay-monthly-website-south-africa",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/pay-monthly-website-south-africa#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/track-ai-traffic-google-analytics",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+      "localUrl": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Track ChatGPT Traffic in Google Analytics 4 | Position Xero",
+      "observedHeadings": [
+        "How to track ChatGPT and other AI assistant traffic in Google Analytics 4",
+        "Does GA4 track ChatGPT traffic without any setup?",
+        "Where do you find AI assistant visits in GA4?",
+        "Why do some AI visits end up in other channels?",
+        "How do you see every AI source in one table?",
+        "How do you build an AI channel that covers older data too?",
+        "Which pages do AI visitors land on, and do they get in touch?",
+        "Can you connect GA4 to ChatGPT?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-track-ai-traffic-google-analytics.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/ai-seo-south-africa",
+          "label": "tracking AI traffic in Google Analytics",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "AI SEO Track ChatGPT Traffic in Google Analytics 4 GA4 now has an AI Assistant channel. Where to find it, the places AI visits slip past it, and a filter and channel group that catch the rest. October 2026 · 7 min read",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-ai-seo",
+          "label": "tracking ChatGPT traffic in Google Analytics 4",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-ai-seo",
+          "label": "Tracking ChatGPT traffic in Google Analytics 4",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-long-does-seo-take",
+          "label": "tracking AI assistant traffic in Google Analytics 4",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-long-does-seo-take",
+          "label": "Track ChatGPT Traffic in Google Analytics 4 GA4 now has an AI Assistant channel. Where to find it, the places AI visits slip past it, and a filter and channel group that catch the rest.",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+          "visible": true
+        },
+        {
+          "from": "/blog/track-ai-traffic-google-analytics",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/track-ai-traffic-google-analytics",
+          "label": "Can you connect GA4 to ChatGPT?",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics#connect-ga4-to-chatgpt",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-to-rank-in-google-ai-overviews",
+          "label": "tracking AI assistant traffic in Google Analytics 4",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-to-rank-in-google-ai-overviews",
+          "label": "Track ChatGPT Traffic in Google Analytics 4 GA4 now has an AI Assistant channel. Where to find it, the places AI visits slip past it, and a filter and channel group that catch the rest.",
+          "href": "https://www.positionxero.com/blog/track-ai-traffic-google-analytics",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/website-or-facebook-page",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/website-or-facebook-page",
+      "localUrl": "https://www.positionxero.com/blog/website-or-facebook-page",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Need a Website If You Have a Facebook Page? | Position Xero",
+      "observedHeadings": [
+        "Do I need a website if I already have a Facebook page?",
+        "What your Facebook page is good at",
+        "Why the page is never quite yours",
+        "What a website does that a Facebook page can't",
+        "Use them together",
+        "Checks you can run on your phone today",
+        "How we'd build it",
+        "Want this done for you?"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-website-or-facebook-page.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN Need a Website If You Have a Facebook Page? A Facebook page suits customers who already know you. Here's what a website adds for people searching Google, and checks you can run on your phone today. November 2026 · 4 min read",
+          "href": "https://www.positionxero.com/blog/website-or-facebook-page",
+          "visible": true
+        },
+        {
+          "from": "/blog/does-blogging-help-seo",
+          "label": "Facebook page is enough without a website",
+          "href": "https://www.positionxero.com/blog/website-or-facebook-page",
+          "visible": true
+        },
+        {
+          "from": "/south-africa-small-business-website-statistics",
+          "label": "a website or social media",
+          "href": "https://www.positionxero.com/blog/website-or-facebook-page",
+          "visible": true
+        },
+        {
+          "from": "/blog/website-or-facebook-page",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/website-or-facebook-page#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/website-redesign-without-losing-rankings",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/website-redesign-without-losing-rankings",
+      "localUrl": "https://www.positionxero.com/blog/website-redesign-without-losing-rankings",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Website Redesign SEO: Keep Your Rankings | Position Xero",
+      "observedHeadings": [
+        "How do you rebuild your website without losing your Google rankings?",
+        "List the pages Google already sends people to",
+        "Redirect every address that changes, straight to its new home",
+        "Carry the words across, as well as the look",
+        "Make sure the new site isn't hiding from Google on launch day",
+        "After launch: submit the sitemap and watch Search Console",
+        "Whoever rebuilds it, ask for the list",
+        "Related articles"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-website-redesign-without-losing-rankings.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/seo",
+          "label": "",
+          "href": "https://www.positionxero.com/blog/website-redesign-without-losing-rankings",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN Website Redesign SEO: Keep Your Rankings Rebuilding your website? List the pages Google sends people to, redirect every changed address, and check the new site isn't hidden from Google at launch. November 2026 · 5 min read",
+          "href": "https://www.positionxero.com/blog/website-redesign-without-losing-rankings",
+          "visible": true
+        },
+        {
+          "from": "/blog/website-redesign-without-losing-rankings",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/website-redesign-without-losing-rankings#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/move-website-domain-email",
+          "label": "rebuilding without losing your Google rankings",
+          "href": "https://www.positionxero.com/blog/website-redesign-without-losing-rankings",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/website-visitors-no-enquiries",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/website-visitors-no-enquiries",
+      "localUrl": "https://www.positionxero.com/blog/website-visitors-no-enquiries",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Visitors but No Enquiries? Where to Look | Position Xero",
+      "observedHeadings": [
+        "Why does my website get visitors but no enquiries?",
+        "Make sure enquiries really aren't arriving",
+        "Find out who the visitors are",
+        "Open your site on a phone as a stranger would",
+        "Give people a reason to trust you before they reach out",
+        "Give every page a clear next step",
+        "How we look at a site like this",
+        "Related articles"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-website-visitors-no-enquiries.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/experience",
+          "label": "WEB DESIGN Visitors but No Enquiries? Where to Look Your site gets visits and the phone stays quiet. How to check who is arriving, whether they can reach you on a phone, and whether enquiries are counted. Read the guide →",
+          "href": "https://www.positionxero.com/blog/website-visitors-no-enquiries",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN Visitors but No Enquiries? Where to Look Your site gets visits and the phone stays quiet. How to check who is arriving, whether they can reach you on a phone, and whether enquiries are counted. November 2026 · 5 min read",
+          "href": "https://www.positionxero.com/blog/website-visitors-no-enquiries",
+          "visible": true
+        },
+        {
+          "from": "/blog/website-visitors-no-enquiries",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/website-visitors-no-enquiries#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "more visitors won't turn into more work",
+          "href": "https://www.positionxero.com/blog/website-visitors-no-enquiries",
+          "visible": true
+        },
+        {
+          "from": "/blog/website-redesign-without-losing-rankings",
+          "label": "Why does my website get visitors but no enquiries? Your site gets visits and the phone stays quiet. How to check who is arriving, whether they can reach you on a phone, and whether enquiries are counted.",
+          "href": "https://www.positionxero.com/blog/website-visitors-no-enquiries",
+          "visible": true
+        },
+        {
+          "from": "/blog/local-vs-remote-agency",
+          "label": "Why does my website get visitors but no enquiries? Your site gets visits and the phone stays quiet. How to check who is arriving, whether they can reach you on a phone, and whether enquiries are counted.",
+          "href": "https://www.positionxero.com/blog/website-visitors-no-enquiries",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/what-is-a-landing-page",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/what-is-a-landing-page",
+      "localUrl": "https://www.positionxero.com/blog/what-is-a-landing-page",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "What Is a Landing Page? A Simple Guide | Position Xero",
+      "observedHeadings": [
+        "What Is a Landing Page? Why It Matters for Lead Generation",
+        "What is a landing page?",
+        "Landing page vs homepage: what actually changes",
+        "Landing page conversion rate benchmarks",
+        "Fix the page before you raise the budget",
+        "The anatomy of a high-converting landing page",
+        "1. Headline",
+        "2. Subheadline"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-what-is-a-landing-page.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/blog/",
+          "label": "WEB DESIGN What Is a Landing Page and Why Does It Matter for Lead Gen? What makes a landing page convert, and why you need one for paid ads. Anatomy, benchmarks and examples. June 2026 · 8 min read",
+          "href": "https://www.positionxero.com/blog/what-is-a-landing-page",
+          "visible": true
+        },
+        {
+          "from": "/blog/conversion-tracking-for-lead-generation",
+          "label": "what a landing page is",
+          "href": "https://www.positionxero.com/blog/what-is-a-landing-page",
+          "visible": true
+        },
+        {
+          "from": "/blog/website-visitors-no-enquiries",
+          "label": "What is a landing page? What a landing page is, and why it matters when you pay for the visit.",
+          "href": "https://www.positionxero.com/blog/what-is-a-landing-page",
+          "visible": true
+        },
+        {
+          "from": "/blog/hand-built-website-vs-wordpress",
+          "label": "what a landing page is",
+          "href": "https://www.positionxero.com/blog/what-is-a-landing-page",
+          "visible": true
+        },
+        {
+          "from": "/blog/hand-built-website-vs-wordpress",
+          "label": "What is a landing page? What a landing page is, and what makes one turn a visitor into an enquiry.",
+          "href": "https://www.positionxero.com/blog/what-is-a-landing-page",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "what a landing page is",
+          "href": "https://www.positionxero.com/blog/what-is-a-landing-page",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-a-landing-page",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/what-is-a-landing-page#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/what-is-ai-seo",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/what-is-ai-seo",
+      "localUrl": "https://www.positionxero.com/blog/what-is-ai-seo",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "What Is AI SEO? A Plain Guide for South African Businesses",
+      "observedHeadings": [
+        "What is AI SEO, and what can a South African business do about it?",
+        "AI SEO, GEO, AEO: one job, several labels",
+        "Where AI answers come from",
+        "Six things to do, in order",
+        "Does llms.txt do anything?",
+        "How to measure it",
+        "Mistakes to avoid",
+        "What it looks like for a South African small business"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-what-is-ai-seo.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/experience",
+          "label": "AI SEO What Is AI SEO? A Plain Guide What Google, OpenAI and Perplexity say they need, how to measure it, and what a South African business can do now. Read the analysis →",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "AI SEO What Is AI SEO? A Plain Guide What Google, OpenAI and Perplexity say they need, how to measure it, and what a South African business can do now. Read the analysis →",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo",
+          "visible": true
+        },
+        {
+          "from": "/ai-seo-south-africa",
+          "label": "What AI SEO is",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "AI SEO What Is AI SEO? A Plain Guide AI SEO in plain English: what it is, what Google, OpenAI and Perplexity say they need, how to measure it, and what a South African business can do now. November 2026 · 6 min read",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-ai-seo",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/local-seo-for-service-businesses",
+          "label": "what AI SEO is and how to get cited",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "what AI SEO is",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/track-ai-traffic-google-analytics",
+          "label": "what AI SEO is and how to measure it",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/track-ai-traffic-google-analytics",
+          "label": "What Is AI SEO? The vocabulary, the surfaces, and why citation share cannot be measured free.",
+          "href": "https://www.positionxero.com/blog/what-is-ai-seo",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/what-is-position-zero",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/what-is-position-zero",
+      "localUrl": "https://www.positionxero.com/blog/what-is-position-zero",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "What Is Position Zero on Google? | Position Xero",
+      "observedHeadings": [
+        "What is position zero on Google, and is it still worth winning?",
+        "Where the answer box shows up",
+        "How Google picks the page",
+        "Is it still worth winning now that AI Overviews sit beside it?",
+        "Writing a page Google could quote",
+        "Check you haven't switched it off by accident",
+        "How this fits into our SEO work",
+        "Related articles"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-what-is-position-zero.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/ai-seo-south-africa",
+          "label": "What position zero is",
+          "href": "https://www.positionxero.com/blog/what-is-position-zero",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "SEO What Is Position Zero on Google? Position zero is Google's featured snippet, the answer box at the top of the results. How Google picks it, and how to write a page that could earn it. November 2026 · 5 min read",
+          "href": "https://www.positionxero.com/blog/what-is-position-zero",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-ai-seo",
+          "label": "What position zero is",
+          "href": "https://www.positionxero.com/blog/what-is-position-zero",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-to-rank-in-google-ai-overviews",
+          "label": "snippets allowed",
+          "href": "https://www.positionxero.com/blog/what-is-position-zero",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-position-zero",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/what-is-position-zero#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/what-is-seo",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/what-is-seo",
+      "localUrl": "https://www.positionxero.com/blog/what-is-seo",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "What Is SEO and Will It Help My Business? | Position Xero",
+      "observedHeadings": [
+        "What is SEO, and how does it help a South African business?",
+        "What SEO means, in plain words",
+        "Where SEO can get you on Google",
+        "How SEO helps your business",
+        "Is SEO worth it for a small business?",
+        "Can you do SEO yourself?",
+        "What a good SEO does, and the warning signs",
+        "How we approach SEO"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-what-is-seo.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/seo-south-africa",
+          "label": "What SEO is, and whether it will help",
+          "href": "https://www.positionxero.com/blog/what-is-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "SEO What Is SEO and Will It Help My Business? What is SEO? A plain answer for South African business owners: how Google finds and ranks sites, when SEO is worth it, and what you can do yourself. October 2026 · 6 min read",
+          "href": "https://www.positionxero.com/blog/what-is-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/does-blogging-help-seo",
+          "label": "what SEO is and how it helps a South African business",
+          "href": "https://www.positionxero.com/blog/what-is-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/hand-built-website-vs-wordpress",
+          "label": "What is SEO? How Google finds and ranks sites, and when SEO is worth it.",
+          "href": "https://www.positionxero.com/blog/what-is-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/what-is-seo#main",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-long-does-seo-take",
+          "label": "What Is SEO and Will It Help My Business? What is SEO? A plain answer for South African business owners: how Google finds and ranks sites, when SEO is worth it, and what you can do yourself.",
+          "href": "https://www.positionxero.com/blog/what-is-seo",
+          "visible": true
+        },
+        {
+          "from": "/blog/why-competitor-ranks-higher",
+          "label": "SEO is the wrong spend for you right now",
+          "href": "https://www.positionxero.com/blog/what-is-seo",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/blog/why-competitor-ranks-higher",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/blog/why-competitor-ranks-higher",
+      "localUrl": "https://www.positionxero.com/blog/why-competitor-ranks-higher",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Why a Competitor Ranks Above You on Google | Position Xero",
+      "observedHeadings": [
+        "Why does a competitor show above my business on Google?",
+        "Make sure you're seeing what your customers see",
+        "Put their page and yours side by side",
+        "If they beat you on the map",
+        "Why copying their page won't close the gap",
+        "How we look at the gap",
+        "Related articles",
+        "How to get your business on Google"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/blog-why-competitor-ranks-higher.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/seo-johannesburg",
+          "label": "Why a competitor ranks above you",
+          "href": "https://www.positionxero.com/blog/why-competitor-ranks-higher",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "SEO Why a Competitor Ranks Above You on Google A competitor shows above you on Google? Check what your customers really see, then compare their page with yours, check by check, before changing anything. November 2026 · 5 min read",
+          "href": "https://www.positionxero.com/blog/why-competitor-ranks-higher",
+          "visible": true
+        },
+        {
+          "from": "/blog/what-is-seo",
+          "label": "competitor mapping",
+          "href": "https://www.positionxero.com/blog/why-competitor-ranks-higher",
+          "visible": true
+        },
+        {
+          "from": "/blog/how-long-does-seo-take",
+          "label": "competitor tracking",
+          "href": "https://www.positionxero.com/blog/why-competitor-ranks-higher",
+          "visible": true
+        },
+        {
+          "from": "/blog/why-competitor-ranks-higher",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/blog/why-competitor-ranks-higher#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/careers",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/careers",
+      "localUrl": "https://www.positionxero.com/careers",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Remote Marketing & Sales Jobs | Position Xero",
+      "observedHeadings": [
+        "Careers at Position Xero",
+        "Founder-led, and still hands-on",
+        "What you actually get",
+        "The Founders Are Reachable",
+        "Real Ownership From Day One",
+        "The Numbers Are Open",
+        "Month-to-Month Keeps Everyone Honest",
+        "More Than One Market"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/careers.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "Careers",
+          "href": "https://www.positionxero.com/careers",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/careers/ads-manager",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/careers/ads-manager",
+      "localUrl": "https://www.positionxero.com/careers/ads-manager",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Remote Ads Manager Job (Google & Meta) | Position Xero",
+      "observedHeadings": [
+        "Google & Meta Ads Manager (Remote)",
+        "The role, honestly",
+        "What you will actually do",
+        "Campaign builds",
+        "Optimise inside 48 hours",
+        "Conversion tracking",
+        "The budget",
+        "The reporting"
+      ],
+      "controlsCount": 22,
+      "formCount": 1,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/careers-ads-manager.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/careers",
+          "label": "MARKETING Google Ads & Meta Ads Manager Own live Google Ads and Meta accounts from first build through to optimisation. Cost per qualified lead is the number you are judged on. Full-time·Remote worldwide Read the Role →",
+          "href": "https://www.positionxero.com/careers/ads-manager",
+          "visible": true
+        },
+        {
+          "from": "/careers/ads-manager",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/careers/ads-manager#main",
+          "visible": true
+        },
+        {
+          "from": "/careers/sales-closer",
+          "label": "MARKETING Google & Meta Ads Manager Own live Google Ads and Meta accounts, judged on cost per qualified lead rather than impressions. Full-time, remote worldwide.",
+          "href": "https://www.positionxero.com/careers/ads-manager",
+          "visible": true
+        },
+        {
+          "from": "/careers/full-stack-developer",
+          "label": "MARKETING Google & Meta Ads Manager Owns live Google Ads and Meta accounts, and is judged on cost per qualified lead rather than impressions. Full-time, remote worldwide.",
+          "href": "https://www.positionxero.com/careers/ads-manager",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/careers/full-stack-developer",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/careers/full-stack-developer",
+      "localUrl": "https://www.positionxero.com/careers/full-stack-developer",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Remote Full Stack Developer Job | Position Xero",
+      "observedHeadings": [
+        "Full Stack Developer (Remote)",
+        "The job, described honestly",
+        "What you'll actually do",
+        "Build the Pages Campaigns Run On",
+        "Implement the Tracking",
+        "Own Structured Data and the Plumbing",
+        "Keep Core Web Vitals Honest",
+        "Make Every Form Accessible"
+      ],
+      "controlsCount": 22,
+      "formCount": 1,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/careers-full-stack-developer.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/careers",
+          "label": "DEVELOPMENT Full Stack Developer Build the landing pages, sites and tracking that campaigns run on. HTML, CSS and JavaScript coded by hand, structured data, and real Core Web Vitals discipline. Full-time·Remote worldwide Read the Role →",
+          "href": "https://www.positionxero.com/careers/full-stack-developer",
+          "visible": true
+        },
+        {
+          "from": "/careers/ads-manager",
+          "label": "DEVELOPMENT Full Stack Developer Build the landing pages, sites and tracking the campaigns run on. HTML, CSS and JavaScript coded by hand, structured data, Core Web Vitals. Full-time.",
+          "href": "https://www.positionxero.com/careers/full-stack-developer",
+          "visible": true
+        },
+        {
+          "from": "/careers/sales-closer",
+          "label": "DEVELOPMENT Full Stack Developer Build the landing pages, sites and tracking our campaigns run on. HTML, CSS and JavaScript coded by hand, structured data, Core Web Vitals. Full-time, remote worldwide.",
+          "href": "https://www.positionxero.com/careers/full-stack-developer",
+          "visible": true
+        },
+        {
+          "from": "/careers/full-stack-developer",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/careers/full-stack-developer#main",
+          "visible": true
+        },
+        {
+          "from": "/careers/full-stack-developer",
+          "label": "Apply for This Role →",
+          "href": "https://www.positionxero.com/careers/full-stack-developer#apply",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/careers/sales-closer",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/careers/sales-closer",
+      "localUrl": "https://www.positionxero.com/careers/sales-closer",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Remote Sales Closer Job | Uncapped Commission",
+      "observedHeadings": [
+        "Remote Sales Closer (Commission-Based)",
+        "Commission only. You build your own pipeline.",
+        "What you'll actually do",
+        "Build Your Own Pipeline From Cold",
+        "Diagnose Before You Pitch",
+        "Match the Prospect to the Right Package",
+        "Close Monthly Packages",
+        "Say No Out Loud"
+      ],
+      "controlsCount": 22,
+      "formCount": 1,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/careers-sales-closer.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/careers",
+          "label": "SALES Sales Closer Build your own pipeline through cold calling and cold outreach, then close our website packages: the website built free, then from $49.90 a month. Warm enquiries from the site come on top of what you build. Diagnosis comes first, because an oversold client cancels inside thirty days. Commission-based·Remote worldwide Read the Role →",
+          "href": "https://www.positionxero.com/careers/sales-closer",
+          "visible": true
+        },
+        {
+          "from": "/careers/ads-manager",
+          "label": "SALES Remote Sales Closer Run consultative, diagnosis-first strategy calls and close month-to-month retainers. Commission-based contract.",
+          "href": "https://www.positionxero.com/careers/sales-closer",
+          "visible": true
+        },
+        {
+          "from": "/careers/sales-closer",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/careers/sales-closer#main",
+          "visible": true
+        },
+        {
+          "from": "/careers/sales-closer",
+          "label": "Apply for This Role →",
+          "href": "https://www.positionxero.com/careers/sales-closer#apply",
+          "visible": true
+        },
+        {
+          "from": "/careers/full-stack-developer",
+          "label": "SALES Sales Closer Runs consultative, diagnosis-first sales calls and closes month-to-month retainers. Commission-based contract, remote worldwide.",
+          "href": "https://www.positionxero.com/careers/sales-closer",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/cognexa",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/cognexa",
+      "localUrl": "https://www.positionxero.com/cognexa",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Cognexa: AI Business Solutions | Position Xero",
+      "observedHeadings": [
+        "Cognexa",
+        "AI search optimisation",
+        "Automation",
+        "Custom AI builds"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": false,
+      "screenshot": "research/reference/phase-2/desktop/cognexa.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Cognexa",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "COGNEXA",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Cognexa",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Cognexa",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "COGNEXA",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Cognexa",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Cognexa",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Cognexa",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Cognexa",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Cognexa",
+          "href": "https://www.positionxero.com/cognexa",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/contact",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/contact",
+      "localUrl": "https://www.positionxero.com/contact",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Contact Position Xero: WhatsApp, Call or Email",
+      "observedHeadings": [
+        "Talk to us about your website",
+        "Prefer a form?",
+        "What happens next",
+        "Where we are",
+        "Email"
+      ],
+      "controlsCount": 16,
+      "formCount": 1,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/contact.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Contact",
+          "href": "https://www.positionxero.com/contact",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Talk through your numbers →",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Work With Us →",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Contact",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Contact",
+          "href": "https://www.positionxero.com/contact",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Talk through your numbers →",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Work With Us →",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Contact",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Contact us",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Contact",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Or call or email us",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Contact",
+          "href": "https://www.positionxero.com/contact",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/experience",
+      "priority": "P0",
+      "referenceUrl": "https://www.positionxero.com/experience",
+      "localUrl": "https://www.positionxero.com/experience",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "What We Can Build | Position Xero",
+      "observedHeadings": [
+        "Web design and SEO for South African businesses",
+        "Cognexa",
+        "Tiny Homes SA",
+        "Otaku Kulture",
+        "Cajee Botes",
+        "Vital Socks",
+        "Austek Engineering",
+        "Peak Leads"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": false,
+      "screenshot": "research/reference/phase-2/desktop/experience.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": false
+        },
+        {
+          "from": "/",
+          "label": "See our immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Explore our immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": false
+        },
+        {
+          "from": "/",
+          "label": "See our immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Explore our immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Our immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/experience#main",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Our immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": false
+        },
+        {
+          "from": "/work",
+          "label": "See our immersive showcase",
+          "href": "https://www.positionxero.com/experience",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/faq",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/faq",
+      "localUrl": "https://www.positionxero.com/faq",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Website Package Questions, Answered | Position Xero",
+      "observedHeadings": [
+        "Questions about our website packages",
+        "Built free, and the monthly price",
+        "What stays yours",
+        "Getting started",
+        "SEO and AI search",
+        "Let’s get your website live"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/faq.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "More questions",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "More questions",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "FAQ",
+          "href": "https://www.positionxero.com/faq",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/free-website-vs-website-builder",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/free-website-vs-website-builder",
+      "localUrl": "https://www.positionxero.com/free-website-vs-website-builder",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Free Website Builder South Africa vs a Coded Site at R499/mo",
+      "observedHeadings": [
+        "Wix, Google Sites or a website built for you: what does free really cost?",
+        "What a free builder plan gives you",
+        "What Wix, Squarespace and 1-grid cost on your own domain",
+        "Can you still get a free website from Google My Business?",
+        "What you get with us, from R499 a month",
+        "Side by side",
+        "When a free builder is the better choice",
+        "When R499 a month makes more sense"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/free-website-vs-website-builder.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "Free builder or coded site",
+          "href": "https://www.positionxero.com/free-website-vs-website-builder",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/get-started",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/get-started",
+      "localUrl": "https://www.positionxero.com/get-started",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Get Started With Your Website | Position Xero",
+      "observedHeadings": [
+        "Tell us about your business",
+        "Your package",
+        "You and your business",
+        "That's the must-haves done",
+        "How customers reach you",
+        "About the business",
+        "Domain and website",
+        "Email"
+      ],
+      "controlsCount": 120,
+      "formCount": 1,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/get-started.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Send us your details",
+          "href": "https://www.positionxero.com/get-started",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "Send us your details",
+          "href": "https://www.positionxero.com/get-started",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "Send us your details",
+          "href": "https://www.positionxero.com/get-started",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "Send us your details",
+          "href": "https://www.positionxero.com/get-started",
+          "visible": false
+        },
+        {
+          "from": "/get-started",
+          "label": "Skip to the form",
+          "href": "https://www.positionxero.com/get-started#gsForm",
+          "visible": true
+        },
+        {
+          "from": "/get-started",
+          "label": "Skip to the end and send",
+          "href": "https://www.positionxero.com/get-started#gs-finish",
+          "visible": true
+        },
+        {
+          "from": "/sign-up",
+          "label": "Send us your details",
+          "href": "https://www.positionxero.com/get-started",
+          "visible": false
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/how-we-work",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/how-we-work",
+      "localUrl": "https://www.positionxero.com/how-we-work",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "How We Build Your Website in 7 Days | Position Xero",
+      "observedHeadings": [
+        "From a 15-minute call to a live website in 7 days",
+        "How it works",
+        "What you need to send us",
+        "Every month after launch",
+        "What we promise you",
+        "We work online",
+        "You deal with the person doing the work",
+        "Ronnie James Botes"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/how-we-work.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "How we work",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "here’s your first 90 days",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "How We Work",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "How we work",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "here’s your first 90 days",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "How We Work",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "How we work",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "how we build your website in 7 days",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "How we work",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "How we work",
+          "href": "https://www.positionxero.com/how-we-work",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/packages",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/packages",
+      "localUrl": "https://www.positionxero.com/packages",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Pay Monthly Websites South Africa: Free Build, From R499/mo",
+      "observedHeadings": [
+        "Website packages: your site built free, then from $49.90 a month",
+        "Built free, then a monthly price",
+        "Standard",
+        "Looking for something more?",
+        "Everything in each package",
+        "How a pay-monthly website works: hosting and maintenance included",
+        "Pay monthly or once-off?",
+        "Pay for 11 months, get 12"
+      ],
+      "controlsCount": 14,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/packages.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "See what’s in each package",
+          "href": "https://www.positionxero.com/packages",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Website packages",
+          "href": "https://www.positionxero.com/packages",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "PACKAGES",
+          "href": "https://www.positionxero.com/packages",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/packages",
+          "visible": false
+        },
+        {
+          "from": "/",
+          "label": "See what’s in each package",
+          "href": "https://www.positionxero.com/packages",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Website packages",
+          "href": "https://www.positionxero.com/packages",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "PACKAGES",
+          "href": "https://www.positionxero.com/packages",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/packages",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/packages#more",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Your website built free: see the packages",
+          "href": "https://www.positionxero.com/packages",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "See the packages",
+          "href": "https://www.positionxero.com/packages",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Something bigger Online stores, bigger or multi-location websites and immersive builds, priced on your brief. Tell us what you need →",
+          "href": "https://www.positionxero.com/packages#more",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/privacy",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/privacy",
+      "localUrl": "https://www.positionxero.com/privacy",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Privacy Policy | Position Xero",
+      "observedHeadings": [
+        "Privacy Policy",
+        "1. Who we are",
+        "2. Information we collect",
+        "Information you provide to us",
+        "When you sign up and pay",
+        "Information collected automatically",
+        "3. How we use your information",
+        "4. How we share your information"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/privacy.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Privacy Policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Privacy Policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Privacy Policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Privacy Policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Privacy Policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Privacy Policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "privacy policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Privacy Policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "privacy policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Privacy Policy",
+          "href": "https://www.positionxero.com/privacy",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/seo",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/seo",
+      "localUrl": "https://www.positionxero.com/seo",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "SEO Packages South Africa: What R999 to R4,999 Buys",
+      "observedHeadings": [
+        "SEO packages for small businesses: what each one includes",
+        "Standard: $99.90 a month",
+        "Growth: $149.90 a month",
+        "Full House: $499.90 a month",
+        "What a month looks like on Standard",
+        "SEO pricing in South Africa: what it costs elsewhere, and how to compare",
+        "Where AI search fits",
+        "How to start"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/seo.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "SEO packages",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "AI & traditional SEO Search work for Google results and the answers ChatGPT, Perplexity and Gemini give, so the people searching for what you do can find you. Explore SEO →",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "LLM SEO Optimise your brand to appear in AI-generated answers, so it’s the one the assistant recommends. Explore LLM SEO →",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "SEO Packages",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "SEO packages",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "AI & traditional SEO Search work for Google results and the answers ChatGPT, Perplexity and Gemini give, so the people searching for what you do can find you. Explore SEO →",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "LLM SEO Optimise your brand to appear in AI-generated answers, so it’s the one the assistant recommends. Explore LLM SEO →",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "SEO Packages",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "SEO packages",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "SEO packages",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "SEO packages",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "SEO packages",
+          "href": "https://www.positionxero.com/seo",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/seo-johannesburg",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/seo-johannesburg",
+      "localUrl": "https://www.positionxero.com/seo-johannesburg",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "SEO Johannesburg & Sandton: Local SEO From R999/Month",
+      "observedHeadings": [
+        "Competitors showing up first in Johannesburg? SEO for Johannesburg and Sandton businesses",
+        "Why the same competitors keep showing up first",
+        "What people in Johannesburg and Sandton type into Google",
+        "Two Sandton businesses we do SEO for",
+        "What you get each month",
+        "Based in Centurion, working with you online",
+        "Questions people ask",
+        "Let’s get your SEO started"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/seo-johannesburg.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "SEO Johannesburg",
+          "href": "https://www.positionxero.com/seo-johannesburg",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/seo-pretoria",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/seo-pretoria",
+      "localUrl": "https://www.positionxero.com/seo-pretoria",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "SEO Pretoria & Centurion: Local SEO From R999/Month",
+      "observedHeadings": [
+        "Not showing up in Pretoria searches? SEO for Pretoria and Centurion businesses",
+        "Why your business doesn't show up when people nearby search",
+        "How people in Pretoria and Centurion search",
+        "SEO we do for Centurion businesses",
+        "What our SEO packages include",
+        "Based in Centurion, working online",
+        "Questions people ask",
+        "Let’s get your SEO started"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/seo-pretoria.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "SEO Pretoria & Centurion",
+          "href": "https://www.positionxero.com/seo-pretoria",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/seo-south-africa",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/seo-south-africa",
+      "localUrl": "https://www.positionxero.com/seo-south-africa",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "SEO Company South Africa: SEO Services From R999/Month",
+      "observedHeadings": [
+        "SEO for South African businesses, included in our website packages",
+        "What our local SEO services in South Africa include",
+        "How Google picks local businesses",
+        "SEO and AI search",
+        "Questions to ask any SEO company in South Africa",
+        "What it costs",
+        "Questions people ask",
+        "Let’s get your website live"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/seo-south-africa.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "SEO company South Africa",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "SEO, South Africa Local SEO for South African service businesses, how to read an SEO quote, and how AI answers pick which businesses to name. See SA SEO →",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "SEO South Africa",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "SEO company South Africa",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "SEO, South Africa Local SEO for South African service businesses, how to read an SEO quote, and how AI answers pick which businesses to name. See SA SEO →",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "SEO South Africa",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "SEO company South Africa",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "SEO company South Africa",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "SEO company South Africa",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "SEO company South Africa",
+          "href": "https://www.positionxero.com/seo-south-africa",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/services",
+      "priority": "P2-secondary",
+      "referenceUrl": "https://www.positionxero.com/services",
+      "localUrl": "https://www.positionxero.com/services",
+      "source": "phase-2-brief",
+      "observedStatus": null,
+      "observedTitle": null,
+      "observedHeadings": [],
+      "controlsCount": null,
+      "formCount": null,
+      "hasDarkToggle": null,
+      "screenshot": null,
+      "queryVariants": [],
+      "incoming": [],
+      "status": "pending-implementation",
+      "verifiedInCrawl": false,
+      "evidenceIds": [
+        "P2-E002"
+      ],
+      "notes": "Secondary route named in Phase 2 brief; not reached by BFS from / and /experience."
+    },
+    {
+      "path": "/sign-up",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/sign-up",
+      "localUrl": "https://www.positionxero.com/sign-up",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Sign Up for a Website Package | Position Xero",
+      "observedHeadings": [
+        "Sign up for your website",
+        "Signing up from outside South Africa?",
+        "Your package",
+        "You and your business",
+        "The agreement, in short",
+        "You're signed up",
+        "How it works",
+        "Questions first?"
+      ],
+      "controlsCount": 15,
+      "formCount": 1,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/sign-up-package-minimum-billing-monthly.jpg",
+      "queryVariants": [
+        "?package=full-house&billing=monthly",
+        "?package=growth&billing=monthly",
+        "?package=minimum&billing=monthly",
+        "?package=standard&billing=monthly"
+      ],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Christmas special Minimum $49.90 /month $59.90 Ends 31 December. Sign up now to lock in $49.90. Your website, built and looked after. Sign up for Minimum",
+          "href": "https://www.positionxero.com/sign-up?package=minimum&billing=monthly",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Recommended Christmas special Standard $99.90 /month $129.90 Ends 31 December. Sign up now to lock in $99.90. Your website, plus the work to help it get found on Google. Sign up for Standard",
+          "href": "https://www.positionxero.com/sign-up?package=standard&billing=monthly",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Christmas special Growth $149.90 /month $199.90 Ends 31 December. Sign up now to lock in $149.90. More posts, call tracking and help getting reviews. Sign up for Growth",
+          "href": "https://www.positionxero.com/sign-up?package=growth&billing=monthly",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Christmas special Full House $499.90 /month $699.90 Ends 31 December. Sign up now to lock in $499.90. Everything, with full SEO and same-day changes. Sign up for Full House",
+          "href": "https://www.positionxero.com/sign-up?package=full-house&billing=monthly",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Christmas special Minimum $49.90 /month $59.90 Ends 31 December. Sign up now to lock in $49.90. Your website, built and looked after. Sign up for Minimum",
+          "href": "https://www.positionxero.com/sign-up?package=minimum&billing=monthly",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Recommended Christmas special Standard $99.90 /month $129.90 Ends 31 December. Sign up now to lock in $99.90. Your website, plus the work to help it get found on Google. Sign up for Standard",
+          "href": "https://www.positionxero.com/sign-up?package=standard&billing=monthly",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Christmas special Growth $149.90 /month $199.90 Ends 31 December. Sign up now to lock in $149.90. More posts, call tracking and help getting reviews. Sign up for Growth",
+          "href": "https://www.positionxero.com/sign-up?package=growth&billing=monthly",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Christmas special Full House $499.90 /month $699.90 Ends 31 December. Sign up now to lock in $499.90. Everything, with full SEO and same-day changes. Sign up for Full House",
+          "href": "https://www.positionxero.com/sign-up?package=full-house&billing=monthly",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Skip to the form",
+          "href": "https://www.positionxero.com/sign-up?package=minimum&billing=monthly#suForm",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "Skip to the form",
+          "href": "https://www.positionxero.com/sign-up?package=standard&billing=monthly#suForm",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "Skip to the form",
+          "href": "https://www.positionxero.com/sign-up?package=growth&billing=monthly#suForm",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "Skip to the form",
+          "href": "https://www.positionxero.com/sign-up?package=full-house&billing=monthly#suForm",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/south-africa-small-business-website-statistics",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+      "localUrl": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "South African Small Business Website Statistics (2026)",
+      "observedHeadings": [
+        "Small businesses online in South Africa: statistics with sources, 2026 edition",
+        "The short version",
+        "Who's online in South Africa",
+        "Phones come first",
+        "How South Africans search",
+        "Small businesses: how many, and how many use a website",
+        "What a website costs",
+        "How we put this together"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/south-africa-small-business-website-statistics.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/web-design-south-africa",
+          "label": "South African small business website statistics",
+          "href": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+          "visible": true
+        },
+        {
+          "from": "/web-design-prices-south-africa",
+          "label": "small business website statistics",
+          "href": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+          "visible": true
+        },
+        {
+          "from": "/web-design-prices-south-africa",
+          "label": "Small business website statistics",
+          "href": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+          "visible": true
+        },
+        {
+          "from": "/free-website-vs-website-builder",
+          "label": "small business website statistics",
+          "href": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+          "visible": true
+        },
+        {
+          "from": "/free-website-vs-website-builder",
+          "label": "Small business website statistics",
+          "href": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+          "visible": true
+        },
+        {
+          "from": "/website-cost-calculator-south-africa",
+          "label": "Small business website statistics",
+          "href": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+          "visible": true
+        },
+        {
+          "from": "/blog/",
+          "label": "DATA South African small business website statistics Sourced figures on internet and phone use, search habits, how many small businesses use a website, and what a website costs. November 2026",
+          "href": "https://www.positionxero.com/south-africa-small-business-website-statistics",
+          "visible": true
+        },
+        {
+          "from": "/south-africa-small-business-website-statistics",
+          "label": "Skip to content",
+          "href": "https://www.positionxero.com/south-africa-small-business-website-statistics#main",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/subscription-agreement",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/subscription-agreement",
+      "localUrl": "https://www.positionxero.com/subscription-agreement",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Website Package Subscription Agreement | Position Xero",
+      "observedHeadings": [
+        "Subscription agreement",
+        "1. Your package",
+        "2. Paying",
+        "3. Your price",
+        "4. What we do",
+        "5. What you do",
+        "6. Changes to your website",
+        "7. Missed payments"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/subscription-agreement.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Read the full subscription agreement",
+          "href": "https://www.positionxero.com/subscription-agreement",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "subscription agreement",
+          "href": "https://www.positionxero.com/subscription-agreement",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "Read the full subscription agreement",
+          "href": "https://www.positionxero.com/subscription-agreement",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "subscription agreement",
+          "href": "https://www.positionxero.com/subscription-agreement",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "Read the full subscription agreement",
+          "href": "https://www.positionxero.com/subscription-agreement",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "subscription agreement",
+          "href": "https://www.positionxero.com/subscription-agreement",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "Read the full subscription agreement",
+          "href": "https://www.positionxero.com/subscription-agreement",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "subscription agreement",
+          "href": "https://www.positionxero.com/subscription-agreement",
+          "visible": false
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/terms",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/terms",
+      "localUrl": "https://www.positionxero.com/terms",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Terms of Service | Position Xero",
+      "observedHeadings": [
+        "Terms of Service",
+        "1. Acceptance of terms",
+        "2. About our services",
+        "3. Eligibility",
+        "4. Acceptable use",
+        "5. Intellectual property",
+        "6. Client engagements are governed by a separate agreement",
+        "7. Client asset ownership"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/terms.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "terms",
+          "href": "https://www.positionxero.com/terms#packages",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "terms",
+          "href": "https://www.positionxero.com/terms#packages",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": false
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Terms",
+          "href": "https://www.positionxero.com/terms",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/web-design-johannesburg",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/web-design-johannesburg",
+      "localUrl": "https://www.positionxero.com/web-design-johannesburg",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Web Design Johannesburg: Free Build, Then From R499/Month",
+      "observedHeadings": [
+        "Web design for Johannesburg, Sandton and East Rand businesses",
+        "Sites we've built in Johannesburg and the East Rand",
+        "What a Johannesburg website has to do",
+        "Why we work online",
+        "What it costs",
+        "Why this page exists",
+        "Questions people ask",
+        "Let’s get your website live"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/web-design-johannesburg.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Web design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Johannesburg & East Rand Websites for Johannesburg, Sandton and East Rand businesses, built free, then from $49.90 a month. See the Johannesburg page →",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web Design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Web design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Johannesburg & East Rand Websites for Johannesburg, Sandton and East Rand businesses, built free, then from $49.90 a month. See the Johannesburg page →",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web Design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Web design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Web design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Web design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Web design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "Web design Johannesburg",
+          "href": "https://www.positionxero.com/web-design-johannesburg",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/web-design-pretoria",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/web-design-pretoria",
+      "localUrl": "https://www.positionxero.com/web-design-pretoria",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Web Design Pretoria & Centurion: Free Build, From R499/Month",
+      "observedHeadings": [
+        "Web design and web developers for Pretoria and Centurion",
+        "Sites we've built close to home",
+        "What your customers check before they call",
+        "Getting found when people nearby search",
+        "What it costs",
+        "How it works",
+        "Why there's one page for Pretoria and Centurion",
+        "Questions people ask"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/web-design-pretoria.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Web design Pretoria & Centurion",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Pretoria & Centurion Websites built in code for Pretoria and Centurion businesses, built free, then from $49.90 a month. See the Pretoria page →",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web Design Pretoria",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Web design Pretoria & Centurion",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Pretoria & Centurion Websites built in code for Pretoria and Centurion businesses, built free, then from $49.90 a month. See the Pretoria page →",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web Design Pretoria",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Web design Pretoria & Centurion",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "web design in Pretoria and Centurion",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Web design Pretoria & Centurion",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Web design Pretoria & Centurion",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Web design Pretoria & Centurion",
+          "href": "https://www.positionxero.com/web-design-pretoria",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/web-design-prices-south-africa",
+      "priority": "P2",
+      "referenceUrl": "https://www.positionxero.com/web-design-prices-south-africa",
+      "localUrl": "https://www.positionxero.com/web-design-prices-south-africa",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Web Design Prices in South Africa (2026), in Rand",
+      "observedHeadings": [
+        "What a website costs in South Africa: once-off quotes vs monthly packages",
+        "Website design prices: what once-off builds cost",
+        "What our packages cost",
+        "Three years, side by side",
+        "What pushes a once-off quote up",
+        "What a website costs each month: hosting, maintenance and changes",
+        "How to compare quotes",
+        "Questions people ask"
+      ],
+      "controlsCount": 2,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/web-design-prices-south-africa.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Web design prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "GUIDE What a Website Costs in South Africa Once-off quotes and monthly packages side by side, with sourced rand prices and the three-year totals. Read the breakdown →",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web Design Prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Web design prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "GUIDE What a Website Costs in South Africa Once-off quotes and monthly packages side by side, with sourced rand prices and the three-year totals. Read the breakdown →",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web Design Prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Web design prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Web design prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Web design prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Web design prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "Web design prices",
+          "href": "https://www.positionxero.com/web-design-prices-south-africa",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/web-design-south-africa",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/web-design-south-africa",
+      "localUrl": "https://www.positionxero.com/web-design-south-africa",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Web Developers in South Africa: Sites Built in Code",
+      "observedHeadings": [
+        "Web developers for South African businesses, with every package site built in code",
+        "Sites we've built",
+        "What the best web developers do, and how to check us against it",
+        "Why we build in code",
+        "What it costs",
+        "How it works",
+        "Web developers near you",
+        "Questions people ask"
+      ],
+      "controlsCount": 4,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/web-design-south-africa.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Web developers South Africa",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Web development & landing pages Websites built in code and landing pages that load fast, say what you do in the first screen, and turn visitors into calls and form fills. Explore Web Development →",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web developers, South Africa Every package site coded by hand from our own designs, built free, then from $49.90 a month, live in 7 days. See the South Africa page →",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Web developers South Africa",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Web development & landing pages Websites built in code and landing pages that load fast, say what you do in the first screen, and turn visitors into calls and form fills. Explore Web Development →",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web developers, South Africa Every package site coded by hand from our own designs, built free, then from $49.90 a month, live in 7 days. See the South Africa page →",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Web Design South Africa",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Web developers South Africa",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "web developers in South Africa",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Web developers South Africa",
+          "href": "https://www.positionxero.com/web-design-south-africa",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/website-cost-calculator-south-africa",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/website-cost-calculator-south-africa",
+      "localUrl": "https://www.positionxero.com/website-cost-calculator-south-africa",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Website Cost Calculator South Africa (2026), in Rand",
+      "observedHeadings": [
+        "How much will a website cost your business? Work it out in rand",
+        "What does your website need?",
+        "What it adds up to",
+        "Your first year, itemised",
+        "First year, three ways",
+        "Our own four packages, to compare",
+        "How the calculator works",
+        "Build it yourself"
+      ],
+      "controlsCount": 28,
+      "formCount": 1,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/website-cost-calculator-south-africa.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/work",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/about",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/contact",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=minimum&billing=monthly",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=standard&billing=monthly",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=growth&billing=monthly",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        },
+        {
+          "from": "/sign-up?package=full-house&billing=monthly",
+          "label": "Website cost calculator",
+          "href": "https://www.positionxero.com/website-cost-calculator-south-africa",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "/work",
+      "priority": "P1",
+      "referenceUrl": "https://www.positionxero.com/work",
+      "localUrl": "https://www.positionxero.com/work",
+      "source": "crawl-bfs",
+      "observedStatus": 200,
+      "observedTitle": "Our Work: Websites We Built in South Africa | Position Xero",
+      "observedHeadings": [
+        "Our work",
+        "The Vault SA",
+        "Vital Socks",
+        "Otaku TCG",
+        "Cognexa",
+        "Tiny Homes SA",
+        "Dynamic Auctioneers",
+        "Austek Engineering"
+      ],
+      "controlsCount": 14,
+      "formCount": 0,
+      "hasDarkToggle": true,
+      "screenshot": "research/reference/phase-2/desktop/work.jpg",
+      "queryVariants": [],
+      "incoming": [
+        {
+          "from": "/",
+          "label": "Work",
+          "href": "https://www.positionxero.com/work",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Our work",
+          "href": "https://www.positionxero.com/work",
+          "visible": false
+        },
+        {
+          "from": "/",
+          "label": "See all our work",
+          "href": "https://www.positionxero.com/work",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "WORK",
+          "href": "https://www.positionxero.com/work",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Work",
+          "href": "https://www.positionxero.com/work",
+          "visible": true
+        },
+        {
+          "from": "/",
+          "label": "Our work",
+          "href": "https://www.positionxero.com/work",
+          "visible": false
+        },
+        {
+          "from": "/",
+          "label": "See all our work",
+          "href": "https://www.positionxero.com/work",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "WORK",
+          "href": "https://www.positionxero.com/work",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "",
+          "href": "https://www.positionxero.com/work",
+          "visible": false
+        },
+        {
+          "from": "/experience",
+          "label": "Tiny Homes SA",
+          "href": "https://www.positionxero.com/work#tiny-homes-sa",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Otaku Kulture",
+          "href": "https://www.positionxero.com/work#otaku-kulture",
+          "visible": true
+        },
+        {
+          "from": "/experience",
+          "label": "Cajee Botes",
+          "href": "https://www.positionxero.com/work#cajee-botes",
+          "visible": true
+        }
+      ],
+      "status": "pending-implementation",
+      "verifiedInCrawl": true,
+      "evidenceIds": [
+        "P2-E001"
+      ],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "capturedAt": "2026-12-29T21:56:19.811Z",
+  "smoothScroll": {
+    "startY": 0,
+    "wheelDown": {
+      "deltaY": 600,
+      "firstKickoffAtMs": 31,
+      "finalY": 1200,
+      "samples": [
+        {
+          "t": 31,
+          "y": 59
+        },
+        {
+          "t": 33,
+          "y": 59
+        },
+        {
+          "t": 50,
+          "y": 167
+        },
+        {
+          "t": 101,
+          "y": 435
+        },
+        {
+          "t": 151,
+          "y": 634
+        },
+        {
+          "t": 201,
+          "y": 780
+        },
+        {
+          "t": 301,
+          "y": 970
+        },
+        {
+          "t": 402,
+          "y": 1073
+        },
+        {
+          "t": 601,
+          "y": 1162
+        },
+        {
+          "t": 801,
+          "y": 1189
+        },
+        {
+          "t": 1002,
+          "y": 1197
+        },
+        {
+          "t": 1302,
+          "y": 1200
+        },
+        {
+          "t": 1600,
+          "y": 1200
+        },
+        {
+          "t": 2001,
+          "y": 1200
+        },
+        {
+          "t": 2502,
+          "y": 1200
+        }
+      ],
+      "htmlClass": "js intro-seen px-cur px-usd px-cur-on lenis lenis-scrolling"
+    },
+    "wheelReverse": {
+      "deltaY": -800,
+      "firstKickoffAtMs": 35,
+      "finalY": 0,
+      "samples": [
+        {
+          "t": 35,
+          "y": 1142
+        },
+        {
+          "t": 51,
+          "y": 1038
+        },
+        {
+          "t": 101,
+          "y": 765
+        },
+        {
+          "t": 201,
+          "y": 420
+        },
+        {
+          "t": 301,
+          "y": 231
+        },
+        {
+          "t": 502,
+          "y": 70
+        },
+        {
+          "t": 801,
+          "y": 12
+        },
+        {
+          "t": 1202,
+          "y": 1
+        },
+        {
+          "t": 1601,
+          "y": 0
+        },
+        {
+          "t": 2001,
+          "y": 0
+        }
+      ]
+    },
+    "rapidWheel": {
+      "events": 8,
+      "deltaYEach": 800,
+      "intervalMs": 35,
+      "samples": [
+        {
+          "t": 532,
+          "y": 9179
+        },
+        {
+          "t": 534,
+          "y": 9179
+        },
+        {
+          "t": 535,
+          "y": 9179
+        },
+        {
+          "t": 1001,
+          "y": 12580
+        },
+        {
+          "t": 1501,
+          "y": 12789
+        },
+        {
+          "t": 2001,
+          "y": 12800
+        },
+        {
+          "t": 2502,
+          "y": 12993
+        },
+        {
+          "t": 3001,
+          "y": 13060
+        }
+      ]
+    }
+  },
+  "calculator": {
+    "meta": {
+      "ranges": [
+        {
+          "id": "calc-worth",
+          "min": "250",
+          "max": "20000",
+          "step": "250",
+          "value": "2500",
+          "label": "What’s a new customer worth to you?"
+        },
+        {
+          "id": "calc-leads",
+          "min": "5",
+          "max": "100",
+          "step": "1",
+          "value": "30",
+          "label": "How many qualified leads a month?"
+        },
+        {
+          "id": "calc-close",
+          "min": "1",
+          "max": "50",
+          "step": "1",
+          "value": "15",
+          "label": "What share of those do you close?"
+        }
+      ],
+      "note": "This is arithmetic on the three numbers you set above (customer value × leads × close rate), not a projection of what we would deliver. If you don’t know your close rate yet, that’s the first thing worth measuring. See how to count your enquiries for realistic starting inputs.",
+      "ctaText": "Talk through your numbers →",
+      "visibleAt": {
+        "calcOpacity": "0.999426",
+        "scrollY": 13062
+      }
+    },
+    "cases": {
+      "default": {
+        "worth": "2500",
+        "leads": "30",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "30",
+        "closeOut": "15%",
+        "annual": "R135,000",
+        "monthly": "R11,250",
+        "customers": "4.5",
+        "resultSub": "R11,250/mo · 4.5 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "min": {
+        "worth": "250",
+        "leads": "5",
+        "close": "1",
+        "worthOut": "R250",
+        "leadsOut": "5",
+        "closeOut": "1%",
+        "annual": "R150",
+        "monthly": "R13",
+        "customers": "0.1",
+        "resultSub": "R13/mo · 0.1 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "max": {
+        "worth": "20000",
+        "leads": "100",
+        "close": "50",
+        "worthOut": "R20,000",
+        "leadsOut": "100",
+        "closeOut": "50%",
+        "annual": "R12,000,000",
+        "monthly": "R1,000,000",
+        "customers": "50",
+        "resultSub": "R1,000,000/mo · 50 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "intermediate": {
+        "worth": "4250",
+        "leads": "47",
+        "close": "23",
+        "worthOut": "R4,250",
+        "leadsOut": "47",
+        "closeOut": "23%",
+        "annual": "R551,310",
+        "monthly": "R45,943",
+        "customers": "11",
+        "resultSub": "R45,943/mo · 11 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "customerRounding10Plus": {
+        "worth": "2500",
+        "leads": "47",
+        "close": "23",
+        "worthOut": "R2,500",
+        "leadsOut": "47",
+        "closeOut": "23%",
+        "annual": "R324,300",
+        "monthly": "R27,025",
+        "customers": "11",
+        "resultSub": "R27,025/mo · 11 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "customerRoundingUnder10": {
+        "worth": "2500",
+        "leads": "33",
+        "close": "23",
+        "worthOut": "R2,500",
+        "leadsOut": "33",
+        "closeOut": "23%",
+        "annual": "R227,700",
+        "monthly": "R18,975",
+        "customers": "7.6",
+        "resultSub": "R18,975/mo · 7.6 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "customerRoundingBoundary": {
+        "worth": "2500",
+        "leads": "44",
+        "close": "23",
+        "worthOut": "R2,500",
+        "leadsOut": "44",
+        "closeOut": "23%",
+        "annual": "R303,600",
+        "monthly": "R25,300",
+        "customers": "10",
+        "resultSub": "R25,300/mo · 10 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      }
+    },
+    "keyboard": {
+      "focused": {
+        "worth": "2500",
+        "leads": "30",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "30",
+        "closeOut": "15%",
+        "annual": "R135,000",
+        "monthly": "R11,250",
+        "customers": "4.5",
+        "resultSub": "R11,250/mo · 4.5 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "arrowRight": {
+        "worth": "2500",
+        "leads": "31",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "31",
+        "closeOut": "15%",
+        "annual": "R139,500",
+        "monthly": "R11,625",
+        "customers": "4.6",
+        "resultSub": "R11,625/mo · 4.6 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "end": {
+        "worth": "2500",
+        "leads": "100",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "100",
+        "closeOut": "15%",
+        "annual": "R450,000",
+        "monthly": "R37,500",
+        "customers": "15",
+        "resultSub": "R37,500/mo · 15 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "home": {
+        "worth": "2500",
+        "leads": "5",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "5",
+        "closeOut": "15%",
+        "annual": "R22,500",
+        "monthly": "R1,875",
+        "customers": "0.8",
+        "resultSub": "R1,875/mo · 0.8 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "arrowLeftAtMin": {
+        "worth": "2500",
+        "leads": "5",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "5",
+        "closeOut": "15%",
+        "annual": "R22,500",
+        "monthly": "R1,875",
+        "customers": "0.8",
+        "resultSub": "R1,875/mo · 0.8 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      }
+    }
+  }
+}

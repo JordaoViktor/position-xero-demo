@@ -1,0 +1,246 @@
+{
+  "samples": [
+    {
+      "id": "desktop",
+      "vw": 1440,
+      "vh": 900,
+      "doc": 32149,
+      "headerNav": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "1"
+      },
+      "hamburger": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "rail": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "0"
+      },
+      "news": {
+        "disp": "block",
+        "vis": "visible",
+        "op": "1"
+      },
+      "sideMenu": {
+        "disp": "block",
+        "vis": "hidden",
+        "op": "1"
+      },
+      "h1": [
+        "63.36px",
+        "64.6272px",
+        "700"
+      ],
+      "header": [
+        121
+      ]
+    },
+    {
+      "id": "compact",
+      "vw": 1100,
+      "vh": 800,
+      "doc": 29190,
+      "headerNav": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "1"
+      },
+      "hamburger": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "rail": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "0"
+      },
+      "news": {
+        "disp": "block",
+        "vis": "visible",
+        "op": "1"
+      },
+      "sideMenu": {
+        "disp": "block",
+        "vis": "hidden",
+        "op": "1"
+      },
+      "h1": [
+        "48.4px",
+        "49.368px",
+        "700"
+      ],
+      "header": [
+        121
+      ]
+    },
+    {
+      "id": "tablet-landscape",
+      "vw": 1024,
+      "vh": 768,
+      "doc": 28437,
+      "headerNav": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "1"
+      },
+      "hamburger": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "rail": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "0"
+      },
+      "news": {
+        "disp": "block",
+        "vis": "visible",
+        "op": "1"
+      },
+      "sideMenu": {
+        "disp": "block",
+        "vis": "hidden",
+        "op": "1"
+      },
+      "h1": [
+        "45.056px",
+        "45.9571px",
+        "700"
+      ],
+      "header": [
+        121
+      ],
+      "conclusion": "At 1024px full desktop nav, rail and news HUD are visible."
+    },
+    {
+      "id": "tablet",
+      "vw": 768,
+      "vh": 1024,
+      "doc": 38861,
+      "headerNav": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "hamburger": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "1"
+      },
+      "rail": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "0"
+      },
+      "news": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "sideMenu": {
+        "disp": "block",
+        "vis": "hidden",
+        "op": "1"
+      },
+      "h1": [
+        "34px",
+        "34.68px",
+        "700"
+      ],
+      "header": [
+        91
+      ],
+      "conclusion": "At 768px header nav, rail and news HUD are hidden; hamburger visible."
+    },
+    {
+      "id": "mobile",
+      "vw": 390,
+      "vh": 844,
+      "doc": 37160,
+      "headerNav": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "hamburger": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "1"
+      },
+      "rail": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "0"
+      },
+      "news": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "sideMenu": {
+        "disp": "block",
+        "vis": "hidden",
+        "op": "1"
+      },
+      "h1": [
+        "34px",
+        "34.68px",
+        "700"
+      ],
+      "header": [
+        90
+      ]
+    },
+    {
+      "id": "mobile-small",
+      "vw": 360,
+      "vh": 800,
+      "doc": 36330,
+      "headerNav": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "hamburger": {
+        "disp": "flex",
+        "vis": "visible",
+        "op": "1"
+      },
+      "rail": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "0"
+      },
+      "news": {
+        "disp": "none",
+        "vis": "visible",
+        "op": "1"
+      },
+      "sideMenu": {
+        "disp": "block",
+        "vis": "hidden",
+        "op": "1"
+      },
+      "h1": [
+        "34px",
+        "34.68px",
+        "700"
+      ],
+      "header": [
+        90
+      ]
+    }
+  ],
+  "binarySearch": {
+    "maxWidthCollapsed": 768,
+    "minWidthExpanded": 769,
+    "verified": true,
+    "note": "Header nav and rail switch from none/flex to flex/none between 768 and 769 CSS px."
+  }
+}

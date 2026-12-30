@@ -1,0 +1,1536 @@
+{
+  "routes": {
+    "home": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          66
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO WhatsApp"
+      },
+      "h1": {
+        "rect": [
+          20,
+          129,
+          350,
+          85
+        ],
+        "size": "40.95px",
+        "line": "42.588px",
+        "weight": "600",
+        "tracking": "-0.819px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "We build your website for free."
+      },
+      "lede": {
+        "rect": [
+          20,
+          272,
+          350,
+          55
+        ],
+        "size": "19px",
+        "line": "27.55px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 22px",
+        "text": "Then from $49.90 a month to host it and look after"
+      },
+      "hero": {
+        "rect": [
+          0,
+          66,
+          390,
+          486
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "27px 0px 43px",
+        "margin": "0px",
+        "text": "Free website design · South Africa We build your w"
+      },
+      "buttons": [
+        {
+          "rect": [
+            20,
+            349,
+            189,
+            54
+          ],
+          "size": "17px",
+          "line": "19.55px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgb(242, 234, 30)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "999px",
+          "padding": "0px 26px",
+          "margin": "0px",
+          "text": "WhatsApp us"
+        },
+        {
+          "rect": [
+            20,
+            415,
+            288,
+            54
+          ],
+          "size": "17px",
+          "line": "19.55px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgba(98, 167, 234, 0.25)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "999px",
+          "padding": "0px 26px",
+          "margin": "0px",
+          "text": "See our immersive showcase"
+        }
+      ],
+      "sections": [
+        {
+          "rect": [
+            0,
+            66,
+            390,
+            486
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "27px 0px 43px",
+          "margin": "0px",
+          "text": "Free website design · South Africa We build your w"
+        },
+        {
+          "rect": [
+            0,
+            552,
+            390,
+            733
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(12, 27, 72)",
+          "color": "rgb(237, 244, 255)",
+          "radius": "0px",
+          "padding": "62px 0px",
+          "margin": "0px",
+          "text": "How it works 1 Pick a package Sign up and pay by c"
+        },
+        {
+          "rect": [
+            0,
+            1286,
+            390,
+            3153
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "ONE MONTHLY PRICE Built free, then from R499 a mon"
+        }
+      ]
+    },
+    "packages": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          128,
+          358,
+          152
+        ],
+        "size": "50.7px",
+        "line": "48.165px",
+        "weight": "600",
+        "tracking": "-1.2675px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "Website packages: your site built free, then from "
+      },
+      "lede": {
+        "rect": [
+          16,
+          298,
+          358,
+          114
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "We build your website, host it and look after it, "
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          469
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Home / Website packages Website packages: your sit"
+      },
+      "buttons": [
+        {
+          "rect": [
+            16,
+            428,
+            199,
+            58
+          ],
+          "size": "18px",
+          "line": "20.7px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgb(242, 234, 30)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "WhatsApp us"
+        }
+      ],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            469
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Home / Website packages Website packages: your sit"
+        },
+        {
+          "rect": [
+            0,
+            530,
+            390,
+            2415
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "Built free, then a monthly price Each package has "
+        },
+        {
+          "rect": [
+            0,
+            2945,
+            390,
+            1141
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(169, 205, 243)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "EVERYTHING IN EACH PACKAGE Compare the four packag"
+        }
+      ]
+    },
+    "sign-up": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          87,
+          358,
+          80
+        ],
+        "size": "40.56px",
+        "line": "39.7488px",
+        "weight": "600",
+        "tracking": "-1.014px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "Sign up for your website"
+      },
+      "lede": {
+        "rect": [
+          16,
+          185,
+          358,
+          114
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "Pick your package, agree to the terms and pay by c"
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          298
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Sign up for your website Pick your package, agree "
+      },
+      "buttons": [],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            298
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Sign up for your website Pick your package, agree "
+        },
+        {
+          "rect": [
+            0,
+            359,
+            390,
+            2053
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "0px 0px 40px",
+          "margin": "0px",
+          "text": "No real card payment here. In the real sign-up, Pa"
+        },
+        {
+          "rect": [
+            0,
+            2412,
+            390,
+            570
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(169, 205, 243)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "1. Choose and sign up Select your package, billing"
+        }
+      ]
+    },
+    "get-started": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          87,
+          358,
+          80
+        ],
+        "size": "40.56px",
+        "line": "39.7488px",
+        "weight": "600",
+        "tracking": "-1.014px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "Tell us about your business"
+      },
+      "lede": {
+        "rect": [
+          16,
+          185,
+          358,
+          86
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "Your website goes live within 7 days of us getting"
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          269
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Tell us about your business Your website goes live"
+      },
+      "buttons": [],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            269
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Tell us about your business Your website goes live"
+        },
+        {
+          "rect": [
+            0,
+            330,
+            390,
+            9365
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "0px 0px 40px",
+          "margin": "0px",
+          "text": "Never type a password into this form. When we need"
+        }
+      ]
+    },
+    "work": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          128,
+          358,
+          48
+        ],
+        "size": "50.7px",
+        "line": "48.165px",
+        "weight": "600",
+        "tracking": "-1.2675px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "Our work"
+      },
+      "lede": {
+        "rect": [
+          16,
+          194,
+          358,
+          171
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "Websites we built or rebuilt for South African bus"
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          364
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Home / Our work Our work Websites we built or rebu"
+      },
+      "buttons": [],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            364
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Home / Our work Our work Websites we built or rebu"
+        },
+        {
+          "rect": [
+            0,
+            495,
+            390,
+            9012
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "DETAILING STUDIO INTERFACE STUDY · ORIGINAL DEMO V"
+        },
+        {
+          "rect": [
+            0,
+            9507,
+            390,
+            326
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(12, 27, 72)",
+          "color": "rgb(237, 244, 255)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "THE IMMERSIVE VERSION Want the full scroll-driven "
+        }
+      ]
+    },
+    "about": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          128,
+          358,
+          159
+        ],
+        "size": "40.56px",
+        "line": "39.7488px",
+        "weight": "600",
+        "tracking": "-1.014px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "About Position Xero: web developers in Centurion"
+      },
+      "lede": {
+        "rect": [
+          16,
+          305,
+          358,
+          200
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "Position Xero is a founder-led web development and"
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          503
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Home / About About Position Xero: web developers i"
+      },
+      "buttons": [
+        {
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": "18px",
+          "line": "20.7px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgb(12, 27, 72)",
+          "color": "rgb(255, 255, 255)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "See the packages"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": "18px",
+          "line": "20.7px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "Talk to us"
+        }
+      ],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            503
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Home / About About Position Xero: web developers i"
+        },
+        {
+          "rect": [
+            0,
+            564,
+            390,
+            510
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "OUR STORY Why Position Xero exists We start where "
+        },
+        {
+          "rect": [
+            0,
+            1074,
+            390,
+            926
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(12, 27, 72)",
+          "color": "rgb(237, 244, 255)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "HOW WE WORK WITH YOU Three principles that shape e"
+        }
+      ]
+    },
+    "contact": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          128,
+          358,
+          80
+        ],
+        "size": "40.56px",
+        "line": "39.7488px",
+        "weight": "600",
+        "tracking": "-1.014px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "Talk to us about your website"
+      },
+      "lede": {
+        "rect": [
+          16,
+          225,
+          358,
+          171
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "WhatsApp is the quickest way to reach us. Send you"
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          523
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Home / Contact Talk to us about your website Whats"
+      },
+      "buttons": [
+        {
+          "rect": [
+            16,
+            412,
+            306,
+            58
+          ],
+          "size": "18px",
+          "line": "20.7px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgb(242, 234, 30)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "WhatsApp +27 66 241 2155"
+        },
+        {
+          "rect": [
+            16,
+            482,
+            223,
+            58
+          ],
+          "size": "18px",
+          "line": "20.7px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "Call +27 66 241 2155"
+        }
+      ],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            523
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Home / Contact Talk to us about your website Whats"
+        },
+        {
+          "rect": [
+            0,
+            584,
+            390,
+            1437
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "PREFER A FORM? Fill this in and we’ll reply within"
+        },
+        {
+          "rect": [
+            0,
+            2022,
+            390,
+            434
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(12, 27, 72)",
+          "color": "rgb(237, 244, 255)",
+          "radius": "0px",
+          "padding": "46px 0px",
+          "margin": "0px",
+          "text": "NEXT STEP Rather start with the numbers? Compare t"
+        }
+      ]
+    },
+    "faq": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          128,
+          358,
+          119
+        ],
+        "size": "40.56px",
+        "line": "39.7488px",
+        "weight": "600",
+        "tracking": "-1.014px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "Questions about our website packages"
+      },
+      "lede": {
+        "rect": [
+          16,
+          265,
+          358,
+          114
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "Your website is built free, then from $49.90 a mon"
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          506
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Home / FAQ Questions about our website packages Yo"
+      },
+      "buttons": [
+        {
+          "rect": [
+            16,
+            395,
+            199,
+            58
+          ],
+          "size": "18px",
+          "line": "20.7px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgb(242, 234, 30)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "WhatsApp us"
+        },
+        {
+          "rect": [
+            16,
+            465,
+            209,
+            58
+          ],
+          "size": "18px",
+          "line": "20.7px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "See the packages"
+        }
+      ],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            506
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Home / FAQ Questions about our website packages Yo"
+        },
+        {
+          "rect": [
+            0,
+            567,
+            390,
+            1554
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "Built free, and the monthly price Prices in ZAR US"
+        },
+        {
+          "rect": [
+            0,
+            2121,
+            390,
+            434
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(12, 27, 72)",
+          "color": "rgb(237, 244, 255)",
+          "radius": "0px",
+          "padding": "46px 0px",
+          "margin": "0px",
+          "text": "NEXT STEP Still unsure which package fits? Use the"
+        }
+      ]
+    },
+    "blog": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          128,
+          358,
+          80
+        ],
+        "size": "40.56px",
+        "line": "39.7488px",
+        "weight": "600",
+        "tracking": "-1.014px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "Website, SEO and AI SEO guides"
+      },
+      "lede": {
+        "rect": [
+          16,
+          225,
+          358,
+          114
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "Plain-English guides for South African small busin"
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          338
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Home / Blog Website, SEO and AI SEO guides Plain-E"
+      },
+      "buttons": [],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            338
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Home / Blog Website, SEO and AI SEO guides Plain-E"
+        },
+        {
+          "rect": [
+            0,
+            399,
+            390,
+            5928
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "Websites What a website costs, how to choose betwe"
+        },
+        {
+          "rect": [
+            0,
+            6327,
+            390,
+            400
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(12, 27, 72)",
+          "color": "rgb(237, 244, 255)",
+          "radius": "0px",
+          "padding": "46px 0px",
+          "margin": "0px",
+          "text": "NEXT STEP Let’s get your website live Turn the rea"
+        }
+      ]
+    },
+    "cost-calculator": {
+      "header": {
+        "rect": [
+          0,
+          0,
+          390,
+          61
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(98, 167, 234, 0.95)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px",
+        "text": "POSITION XERO"
+      },
+      "h1": {
+        "rect": [
+          16,
+          128,
+          358,
+          159
+        ],
+        "size": "40.56px",
+        "line": "39.7488px",
+        "weight": "600",
+        "tracking": "-1.014px",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 18px",
+        "text": "How much will a website cost your business? Work i"
+      },
+      "lede": {
+        "rect": [
+          16,
+          305,
+          358,
+          228
+        ],
+        "size": "19px",
+        "line": "28.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(20, 39, 95)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 16px",
+        "text": "Pick what your site needs and who builds it. You g"
+      },
+      "hero": {
+        "rect": [
+          0,
+          61,
+          390,
+          730
+        ],
+        "size": "17px",
+        "line": "25.5px",
+        "weight": "400",
+        "tracking": "normal",
+        "bg": "rgb(98, 167, 234)",
+        "color": "rgb(12, 27, 72)",
+        "radius": "0px",
+        "padding": "26px 0px 44px",
+        "margin": "0px",
+        "text": "Home / Cost calculator How much will a website cos"
+      },
+      "buttons": [
+        {
+          "rect": [
+            16,
+            549,
+            175,
+            58
+          ],
+          "size": "18px",
+          "line": "18px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgba(169, 205, 243, 0.28)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "The calculator"
+        },
+        {
+          "rect": [
+            203,
+            549,
+            164,
+            58
+          ],
+          "size": "18px",
+          "line": "18px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgba(169, 205, 243, 0.28)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "How it works"
+        },
+        {
+          "rect": [
+            16,
+            619,
+            200,
+            58
+          ],
+          "size": "18px",
+          "line": "18px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgba(169, 205, 243, 0.28)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "The prices it uses"
+        },
+        {
+          "rect": [
+            16,
+            689,
+            184,
+            58
+          ],
+          "size": "18px",
+          "line": "18px",
+          "weight": "600",
+          "tracking": "normal",
+          "bg": "rgba(169, 205, 243, 0.28)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "14px",
+          "padding": "0px 28px",
+          "margin": "0px",
+          "text": "Cite or link to it"
+        }
+      ],
+      "sections": [
+        {
+          "rect": [
+            0,
+            61,
+            390,
+            730
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "26px 0px 44px",
+          "margin": "0px",
+          "text": "Home / Cost calculator How much will a website cos"
+        },
+        {
+          "rect": [
+            0,
+            791,
+            390,
+            290
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "56px 0px 30px",
+          "margin": "0px",
+          "text": "THE SHORT ANSWER It depends most on who builds it."
+        },
+        {
+          "rect": [
+            0,
+            1081,
+            390,
+            3337
+          ],
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "tracking": "normal",
+          "bg": "rgb(98, 167, 234)",
+          "color": "rgb(12, 27, 72)",
+          "radius": "0px",
+          "padding": "40px 0px",
+          "margin": "0px",
+          "text": "SIX QUESTIONS What does your website need? The ans"
+        }
+      ]
+    }
+  }
+}

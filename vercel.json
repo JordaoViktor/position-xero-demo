@@ -1,0 +1,23 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/experience",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/experience/",
+      "destination": "/index.html"
+    }
+  ]
+}

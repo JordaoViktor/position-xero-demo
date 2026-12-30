@@ -1,0 +1,2097 @@
+{
+  "startedAt": "2026-12-30T15:49:13.126Z",
+  "base": "http://127.0.0.1:4192",
+  "method": "Playwright BFS from / and /experience on the local production preview; no form submissions, no external navigation.",
+  "expectedRoutes": 54,
+  "pages": {
+    "/": {
+      "status": 200,
+      "title": "What We Can Build | Position Xero",
+      "h1": "Web design and SEO\nfor South African businesses",
+      "contentChars": 12361,
+      "noindex": true,
+      "ok": true
+    },
+    "/about": {
+      "status": 200,
+      "title": "About Position Xero: founder-led web development | Position Xero Demo",
+      "h1": "About Position Xero: web developers in Centurion",
+      "contentChars": 2077,
+      "noindex": true,
+      "ok": true
+    },
+    "/ai-seo-south-africa": {
+      "status": 200,
+      "title": "AI SEO services for South African businesses, from R999 per month | Position Xero Demo",
+      "h1": "AI SEO services for South African businesses, from R999 per month",
+      "contentChars": 1257,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/": {
+      "status": 200,
+      "title": "Website, SEO and AI SEO guides for South African businesses | Position Xero Demo",
+      "h1": "Website, SEO and AI SEO guides",
+      "contentChars": 4625,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/co-za-or-com": {
+      "status": 200,
+      "title": ".co.za or .com: Which Domain Should You Use? | Position Xero Demo",
+      "h1": ".co.za or .com: Which Domain Should You Use?",
+      "contentChars": 1289,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/conversion-tracking-for-lead-generation": {
+      "status": 200,
+      "title": "Conversion Tracking for Lead Generation | Position Xero Demo",
+      "h1": "Conversion Tracking for Lead Generation",
+      "contentChars": 1266,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/does-blogging-help-seo": {
+      "status": 200,
+      "title": "Does Blogging Help SEO for a Small Business? | Position Xero Demo",
+      "h1": "Does Blogging Help SEO for a Small Business?",
+      "contentChars": 1278,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/hand-built-website-vs-wordpress": {
+      "status": 200,
+      "title": "Custom Website vs WordPress: Which Fits You? | Position Xero Demo",
+      "h1": "Custom Website vs WordPress: Which Fits You?",
+      "contentChars": 1383,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/how-long-does-seo-take": {
+      "status": 200,
+      "title": "How Long Does SEO Take to Work? | Position Xero Demo",
+      "h1": "How Long Does SEO Take to Work?",
+      "contentChars": 1294,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/how-to-get-your-business-on-google": {
+      "status": 200,
+      "title": "How to Get Your Business on Google | Position Xero Demo",
+      "h1": "How to Get Your Business on Google",
+      "contentChars": 1330,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/how-to-rank-in-google-ai-overviews": {
+      "status": 200,
+      "title": "How to Rank in Google AI Overviews | Position Xero Demo",
+      "h1": "How to Rank in Google AI Overviews",
+      "contentChars": 1253,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/local-or-national-seo": {
+      "status": 200,
+      "title": "Local SEO or National SEO: Which Fits Your Business? | Position Xero Demo",
+      "h1": "Local SEO or National SEO: Which Fits Your Business?",
+      "contentChars": 1317,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/local-seo-for-service-businesses": {
+      "status": 200,
+      "title": "Local SEO for Service Businesses: How to Rank in Your City | Position Xero Demo",
+      "h1": "Local SEO for Service Businesses: How to Rank in Your City",
+      "contentChars": 1354,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/local-vs-remote-agency": {
+      "status": 200,
+      "title": "Local vs Remote Agency: Does It Matter? | Position Xero Demo",
+      "h1": "Local vs Remote Agency: Does It Matter?",
+      "contentChars": 1370,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/move-website-domain-email": {
+      "status": 200,
+      "title": "Changing Web Designer? How to Move Your Site | Position Xero Demo",
+      "h1": "Changing Web Designer? How to Move Your Site",
+      "contentChars": 1267,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/pay-monthly-website-south-africa": {
+      "status": 200,
+      "title": "Pay Monthly Websites in South Africa: What to Check | Position Xero Demo",
+      "h1": "Pay Monthly Websites in South Africa: What to Check",
+      "contentChars": 1404,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/track-ai-traffic-google-analytics": {
+      "status": 200,
+      "title": "Track ChatGPT Traffic in Google Analytics 4 | Position Xero Demo",
+      "h1": "Track ChatGPT Traffic in Google Analytics 4",
+      "contentChars": 1339,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/website-or-facebook-page": {
+      "status": 200,
+      "title": "Need a Website If You Have a Facebook Page? | Position Xero Demo",
+      "h1": "Need a Website If You Have a Facebook Page?",
+      "contentChars": 1287,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/website-redesign-without-losing-rankings": {
+      "status": 200,
+      "title": "Website Redesign SEO: Keep Your Rankings | Position Xero Demo",
+      "h1": "Website Redesign SEO: Keep Your Rankings",
+      "contentChars": 1385,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/website-visitors-no-enquiries": {
+      "status": 200,
+      "title": "Visitors but No Enquiries? Where to Look | Position Xero Demo",
+      "h1": "Visitors but No Enquiries? Where to Look",
+      "contentChars": 1390,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/what-is-a-landing-page": {
+      "status": 200,
+      "title": "What Is a Landing Page and Why Does It Matter for Lead Gen? | Position Xero Demo",
+      "h1": "What Is a Landing Page and Why Does It Matter for Lead Gen?",
+      "contentChars": 1334,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/what-is-ai-seo": {
+      "status": 200,
+      "title": "What Is AI SEO? A Plain Guide | Position Xero Demo",
+      "h1": "What Is AI SEO? A Plain Guide",
+      "contentChars": 1313,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/what-is-position-zero": {
+      "status": 200,
+      "title": "What Is Position Zero on Google? | Position Xero Demo",
+      "h1": "What Is Position Zero on Google?",
+      "contentChars": 1253,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/what-is-seo": {
+      "status": 200,
+      "title": "What Is SEO and Will It Help My Business? | Position Xero Demo",
+      "h1": "What Is SEO and Will It Help My Business?",
+      "contentChars": 1460,
+      "noindex": true,
+      "ok": true
+    },
+    "/blog/why-competitor-ranks-higher": {
+      "status": 200,
+      "title": "Why a Competitor Ranks Above You on Google | Position Xero Demo",
+      "h1": "Why a Competitor Ranks Above You on Google",
+      "contentChars": 1221,
+      "noindex": true,
+      "ok": true
+    },
+    "/careers": {
+      "status": 200,
+      "title": "Careers at Position Xero — remote roles | Position Xero Demo",
+      "h1": "Careers at Position Xero",
+      "contentChars": 2452,
+      "noindex": true,
+      "ok": true
+    },
+    "/careers/ads-manager": {
+      "status": 200,
+      "title": "Google & Meta Ads Manager — remote role (demo) | Position Xero Demo",
+      "h1": "Google & Meta Ads Manager",
+      "contentChars": 1948,
+      "noindex": true,
+      "ok": true
+    },
+    "/careers/full-stack-developer": {
+      "status": 200,
+      "title": "Full Stack Developer (Remote) — remote role (demo) | Position Xero Demo",
+      "h1": "Full Stack Developer (Remote)",
+      "contentChars": 2265,
+      "noindex": true,
+      "ok": true
+    },
+    "/careers/sales-closer": {
+      "status": 200,
+      "title": "Remote Sales Closer — remote role (demo) | Position Xero Demo",
+      "h1": "Remote Sales Closer",
+      "contentChars": 1913,
+      "noindex": true,
+      "ok": true
+    },
+    "/cognexa": {
+      "status": 200,
+      "title": "Cognexa — AI business solutions and automation | Position Xero Demo",
+      "h1": "Cognexa",
+      "contentChars": 1046,
+      "noindex": true,
+      "ok": true
+    },
+    "/contact": {
+      "status": 200,
+      "title": "Contact Position Xero — demo form and safe external previews | Position Xero Demo",
+      "h1": "Talk to us about your website",
+      "contentChars": 2040,
+      "noindex": true,
+      "ok": true
+    },
+    "/experience": {
+      "status": 200,
+      "title": "What We Can Build | Position Xero",
+      "h1": "Web design and SEO\nfor South African businesses",
+      "contentChars": 12361,
+      "noindex": true,
+      "ok": true
+    },
+    "/faq": {
+      "status": 200,
+      "title": "FAQ — website packages, SEO and ownership | Position Xero Demo",
+      "h1": "Questions about our website packages",
+      "contentChars": 996,
+      "noindex": true,
+      "ok": true
+    },
+    "/free-website-vs-website-builder": {
+      "status": 200,
+      "title": "Free website builder or a coded site: what does free really cost? | Position Xero Demo",
+      "h1": "Free website builder or a coded site: what does free really cost?",
+      "contentChars": 1487,
+      "noindex": true,
+      "ok": true
+    },
+    "/get-started": {
+      "status": 200,
+      "title": "Get started with your website | Position Xero Demo",
+      "h1": "Tell us about your business",
+      "contentChars": 3758,
+      "noindex": true,
+      "ok": true
+    },
+    "/home": {
+      "status": 200,
+      "title": "Free website design South Africa, from R499/month | Position Xero Demo",
+      "h1": "We build your website for free.",
+      "contentChars": 5238,
+      "noindex": true,
+      "ok": true
+    },
+    "/how-we-work": {
+      "status": 200,
+      "title": "How we build your website in 7 days | Position Xero Demo",
+      "h1": "From a 15-minute call to a live website in 7 days",
+      "contentChars": 3275,
+      "noindex": true,
+      "ok": true
+    },
+    "/packages": {
+      "status": 200,
+      "title": "Website packages from R499/month | Position Xero Demo",
+      "h1": "Website packages:\nyour site built free, then from R499 a month",
+      "contentChars": 4979,
+      "noindex": true,
+      "ok": true
+    },
+    "/privacy": {
+      "status": 200,
+      "title": "Privacy Policy | Position Xero Demo",
+      "h1": "Privacy Policy",
+      "contentChars": 2464,
+      "noindex": true,
+      "ok": true
+    },
+    "/seo": {
+      "status": 200,
+      "title": "SEO packages for small businesses: what each one includes | Position Xero Demo",
+      "h1": "SEO packages for small businesses: what each one includes",
+      "contentChars": 2307,
+      "noindex": true,
+      "ok": true
+    },
+    "/seo-johannesburg": {
+      "status": 200,
+      "title": "SEO Johannesburg & Sandton: local search from R999 per month | Position Xero Demo",
+      "h1": "SEO Johannesburg & Sandton: local search from R999 per month",
+      "contentChars": 1161,
+      "noindex": true,
+      "ok": true
+    },
+    "/seo-pretoria": {
+      "status": 200,
+      "title": "SEO Pretoria & Centurion: local search from R999 per month | Position Xero Demo",
+      "h1": "SEO Pretoria & Centurion: local search from R999 per month",
+      "contentChars": 1160,
+      "noindex": true,
+      "ok": true
+    },
+    "/seo-south-africa": {
+      "status": 200,
+      "title": "SEO for South African businesses, included in our website packages | Position Xero Demo",
+      "h1": "SEO for South African businesses, included in our website packages",
+      "contentChars": 1250,
+      "noindex": true,
+      "ok": true
+    },
+    "/services": {
+      "status": 200,
+      "title": "Websites, search and AI visibility, joined up | Position Xero Demo",
+      "h1": "Websites, search and AI visibility, joined up",
+      "contentChars": 1359,
+      "noindex": true,
+      "ok": true
+    },
+    "/sign-up": {
+      "status": 200,
+      "title": "Sign up for a website package | Position Xero Demo",
+      "h1": "Sign up for your website",
+      "contentChars": 2297,
+      "noindex": true,
+      "ok": true
+    },
+    "/south-africa-small-business-website-statistics": {
+      "status": 200,
+      "title": "South African small business website statistics | Position Xero Demo",
+      "h1": "South African small business website statistics",
+      "contentChars": 1611,
+      "noindex": true,
+      "ok": true
+    },
+    "/subscription-agreement": {
+      "status": 200,
+      "title": "Subscription agreement | Position Xero Demo",
+      "h1": "Subscription agreement",
+      "contentChars": 2645,
+      "noindex": true,
+      "ok": true
+    },
+    "/terms": {
+      "status": 200,
+      "title": "Terms of Service | Position Xero Demo",
+      "h1": "Terms of Service",
+      "contentChars": 2507,
+      "noindex": true,
+      "ok": true
+    },
+    "/web-design-johannesburg": {
+      "status": 200,
+      "title": "Web design Johannesburg: a free build, then from R499 per month | Position Xero Demo",
+      "h1": "Web design Johannesburg: a free build, then from R499 per month",
+      "contentChars": 1084,
+      "noindex": true,
+      "ok": true
+    },
+    "/web-design-pretoria": {
+      "status": 200,
+      "title": "Web design Pretoria & Centurion: free build, from R499 per month | Position Xero Demo",
+      "h1": "Web design Pretoria & Centurion: free build, from R499 per month",
+      "contentChars": 1188,
+      "noindex": true,
+      "ok": true
+    },
+    "/web-design-prices-south-africa": {
+      "status": 200,
+      "title": "What a website costs in South Africa: once-off quotes vs monthly packages | Position Xero Demo",
+      "h1": "What a website costs in South Africa: once-off quotes vs monthly packages",
+      "contentChars": 1497,
+      "noindex": true,
+      "ok": true
+    },
+    "/web-design-south-africa": {
+      "status": 200,
+      "title": "Web developers for South African businesses, with every package site built in code | Position Xero Demo",
+      "h1": "Web developers for South African businesses, with every package site built in code",
+      "contentChars": 1481,
+      "noindex": true,
+      "ok": true
+    },
+    "/website-cost-calculator-south-africa": {
+      "status": 200,
+      "title": "Website cost calculator South Africa (demo) | Position Xero Demo",
+      "h1": "How much will a website cost your business? Work it out in rand",
+      "contentChars": 5166,
+      "noindex": true,
+      "ok": true
+    },
+    "/work": {
+      "status": 200,
+      "title": "Our work — websites and SEO for South African businesses | Position Xero Demo",
+      "h1": "Our work",
+      "contentChars": 5278,
+      "noindex": true,
+      "ok": true
+    }
+  },
+  "brokenInternalLinks": [],
+  "placeholderLinks": [],
+  "unknownInternalLinks": [],
+  "externalLinks": [
+    {
+      "from": "/",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us\nWhatsApp us"
+    },
+    {
+      "from": "/",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/",
+      "href": "https://www.instagram.com/positionxero",
+      "host": "www.instagram.com",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/",
+      "href": "https://www.facebook.com/profile.php?id=61596318826336",
+      "host": "www.facebook.com",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/",
+      "href": "https://www.tiktok.com/@positionxero",
+      "host": "www.tiktok.com",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/",
+      "href": "https://www.linkedin.com/company/position-xero/",
+      "host": "www.linkedin.com",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "Cognexa"
+    },
+    {
+      "from": "/",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "Cognexa"
+    },
+    {
+      "from": "/",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "cognexa.co.za"
+    },
+    {
+      "from": "/",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "Cognexa"
+    },
+    {
+      "from": "/",
+      "href": "https://www.seoptimer.com/",
+      "host": "www.seoptimer.com",
+      "protocol": "https:",
+      "label": "SEOptimer"
+    },
+    {
+      "from": "/",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us →"
+    },
+    {
+      "from": "/",
+      "href": "tel:+27662412155",
+      "host": "",
+      "protocol": "tel:",
+      "label": "+27 66 241 2155"
+    },
+    {
+      "from": "/",
+      "href": "tel:+27662412155",
+      "host": "",
+      "protocol": "tel:",
+      "label": "+27 66 241 2155"
+    },
+    {
+      "from": "/",
+      "href": "https://www.instagram.com/positionxero",
+      "host": "www.instagram.com",
+      "protocol": "https:",
+      "label": "Instagram"
+    },
+    {
+      "from": "/",
+      "href": "https://www.facebook.com/profile.php?id=61596318826336",
+      "host": "www.facebook.com",
+      "protocol": "https:",
+      "label": "Facebook"
+    },
+    {
+      "from": "/",
+      "href": "https://www.tiktok.com/@positionxero",
+      "host": "www.tiktok.com",
+      "protocol": "https:",
+      "label": "TikTok"
+    },
+    {
+      "from": "/",
+      "href": "https://www.linkedin.com/company/position-xero/",
+      "host": "www.linkedin.com",
+      "protocol": "https:",
+      "label": "LinkedIn"
+    },
+    {
+      "from": "/",
+      "href": "https://www.sortlist.com/agency/position-xero",
+      "host": "www.sortlist.com",
+      "protocol": "https:",
+      "label": "Sortlist"
+    },
+    {
+      "from": "/experience",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us\nWhatsApp us"
+    },
+    {
+      "from": "/experience",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.instagram.com/positionxero",
+      "host": "www.instagram.com",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.facebook.com/profile.php?id=61596318826336",
+      "host": "www.facebook.com",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.tiktok.com/@positionxero",
+      "host": "www.tiktok.com",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.linkedin.com/company/position-xero/",
+      "host": "www.linkedin.com",
+      "protocol": "https:",
+      "label": ""
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "Cognexa"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "Cognexa"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "cognexa.co.za"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "Cognexa"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.seoptimer.com/",
+      "host": "www.seoptimer.com",
+      "protocol": "https:",
+      "label": "SEOptimer"
+    },
+    {
+      "from": "/experience",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us →"
+    },
+    {
+      "from": "/experience",
+      "href": "tel:+27662412155",
+      "host": "",
+      "protocol": "tel:",
+      "label": "+27 66 241 2155"
+    },
+    {
+      "from": "/experience",
+      "href": "tel:+27662412155",
+      "host": "",
+      "protocol": "tel:",
+      "label": "+27 66 241 2155"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.instagram.com/positionxero",
+      "host": "www.instagram.com",
+      "protocol": "https:",
+      "label": "Instagram"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.facebook.com/profile.php?id=61596318826336",
+      "host": "www.facebook.com",
+      "protocol": "https:",
+      "label": "Facebook"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.tiktok.com/@positionxero",
+      "host": "www.tiktok.com",
+      "protocol": "https:",
+      "label": "TikTok"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.linkedin.com/company/position-xero/",
+      "host": "www.linkedin.com",
+      "protocol": "https:",
+      "label": "LinkedIn"
+    },
+    {
+      "from": "/experience",
+      "href": "https://www.sortlist.com/agency/position-xero",
+      "host": "www.sortlist.com",
+      "protocol": "https:",
+      "label": "Sortlist"
+    },
+    {
+      "from": "/packages",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/packages",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/packages",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20to%20understand%20the%20website%20packages.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us"
+    },
+    {
+      "from": "/packages",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/work",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/work",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/work",
+      "href": "https://thevaultppf.co.za/",
+      "host": "thevaultppf.co.za",
+      "protocol": "https:",
+      "label": "Open thevaultppf.co.za (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://vitalsocks.co.za/",
+      "host": "vitalsocks.co.za",
+      "protocol": "https:",
+      "label": "Open vitalsocks.co.za (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://otakutcg.co.za/",
+      "host": "otakutcg.co.za",
+      "protocol": "https:",
+      "label": "Open otakutcg.co.za (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "Open cognexa.co.za (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://tinyhomesa.com/",
+      "host": "tinyhomesa.com",
+      "protocol": "https:",
+      "label": "Open tinyhomesa.com (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://dynamicauctioneers.co.za/",
+      "host": "dynamicauctioneers.co.za",
+      "protocol": "https:",
+      "label": "Open dynamicauctioneers.co.za (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://austekengineering.co.za/",
+      "host": "austekengineering.co.za",
+      "protocol": "https:",
+      "label": "Open austekengineering.co.za (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://cajeebotes.com/",
+      "host": "cajeebotes.com",
+      "protocol": "https:",
+      "label": "Open cajeebotes.com (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://peakleads.agency/",
+      "host": "peakleads.agency",
+      "protocol": "https:",
+      "label": "Open peakleads.agency (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://otakukulture.co.za/",
+      "host": "otakukulture.co.za",
+      "protocol": "https:",
+      "label": "Open otakukulture.co.za (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://dndlux.com/",
+      "host": "dndlux.com",
+      "protocol": "https:",
+      "label": "Open dndlux.com (demo guard)"
+    },
+    {
+      "from": "/work",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/about",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/about",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/about",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/cognexa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/cognexa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/cognexa",
+      "href": "https://www.cognexa.co.za/",
+      "host": "www.cognexa.co.za",
+      "protocol": "https:",
+      "label": "Visit cognexa.co.za (demo guard)"
+    },
+    {
+      "from": "/cognexa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/how-we-work",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/how-we-work",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/how-we-work",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/web-design-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/web-design-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/web-design-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/seo-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/seo-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/seo-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/local-or-national-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/local-or-national-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/local-or-national-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/does-blogging-help-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/does-blogging-help-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/does-blogging-help-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/pay-monthly-website-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/pay-monthly-website-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/pay-monthly-website-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/conversion-tracking-for-lead-generation",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/conversion-tracking-for-lead-generation",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/conversion-tracking-for-lead-generation",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/contact",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/contact",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/contact",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp +27 66 241 2155"
+    },
+    {
+      "from": "/contact",
+      "href": "tel:+27662412155",
+      "host": "",
+      "protocol": "tel:",
+      "label": "Call +27 66 241 2155"
+    },
+    {
+      "from": "/contact",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/contact",
+      "href": "https://wa.me/27662412155",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp without prefill"
+    },
+    {
+      "from": "/contact",
+      "href": "tel:+27662412155",
+      "host": "",
+      "protocol": "tel:",
+      "label": "+27 66 241 2155"
+    },
+    {
+      "from": "/contact",
+      "href": "mailto:hello@positionxero.com",
+      "host": "",
+      "protocol": "mailto:",
+      "label": "hello@positionxero.com"
+    },
+    {
+      "from": "/contact",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/web-design-pretoria",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/web-design-pretoria",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/web-design-pretoria",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/web-design-johannesburg",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/web-design-johannesburg",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/web-design-johannesburg",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/ai-seo-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/ai-seo-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/ai-seo-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/website-visitors-no-enquiries",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/website-visitors-no-enquiries",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/website-visitors-no-enquiries",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/web-design-prices-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/web-design-prices-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/web-design-prices-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/what-is-ai-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/what-is-ai-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/what-is-ai-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/faq",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/faq",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/faq",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us"
+    },
+    {
+      "from": "/faq",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/privacy",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/privacy",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/privacy",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/terms",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/terms",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/terms",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/home",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/home",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/home",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us"
+    },
+    {
+      "from": "/home",
+      "href": "tel:+27662412155",
+      "host": "",
+      "protocol": "tel:",
+      "label": "066 241 2155"
+    },
+    {
+      "from": "/home",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/services",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/services",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/services",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/careers",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/careers",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/careers",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/website-cost-calculator-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/website-cost-calculator-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/website-cost-calculator-south-africa",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/free-website-vs-website-builder",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/free-website-vs-website-builder",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/free-website-vs-website-builder",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/sign-up",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/sign-up",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/sign-up",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27m%20outside%20South%20Africa%20and%20would%20like%20to%20sign%20up.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us"
+    },
+    {
+      "from": "/get-started",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/get-started",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/subscription-agreement",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/subscription-agreement",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/subscription-agreement",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/south-africa-small-business-website-statistics",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/south-africa-small-business-website-statistics",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/south-africa-small-business-website-statistics",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/move-website-domain-email",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/move-website-domain-email",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/move-website-domain-email",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/website-or-facebook-page",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/website-or-facebook-page",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/website-or-facebook-page",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/co-za-or-com",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/co-za-or-com",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/co-za-or-com",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/local-vs-remote-agency",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/local-vs-remote-agency",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/local-vs-remote-agency",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/website-redesign-without-losing-rankings",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/website-redesign-without-losing-rankings",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/website-redesign-without-losing-rankings",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/hand-built-website-vs-wordpress",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/hand-built-website-vs-wordpress",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/hand-built-website-vs-wordpress",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/what-is-a-landing-page",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/what-is-a-landing-page",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/what-is-a-landing-page",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/what-is-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/what-is-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/what-is-seo",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/how-long-does-seo-take",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/how-long-does-seo-take",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/how-long-does-seo-take",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/local-seo-for-service-businesses",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/local-seo-for-service-businesses",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/local-seo-for-service-businesses",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/how-to-get-your-business-on-google",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/how-to-get-your-business-on-google",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/how-to-get-your-business-on-google",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/why-competitor-ranks-higher",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/why-competitor-ranks-higher",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/why-competitor-ranks-higher",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/what-is-position-zero",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/what-is-position-zero",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/what-is-position-zero",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/how-to-rank-in-google-ai-overviews",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/how-to-rank-in-google-ai-overviews",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/how-to-rank-in-google-ai-overviews",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/track-ai-traffic-google-analytics",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/blog/track-ai-traffic-google-analytics",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/blog/track-ai-traffic-google-analytics",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/seo-pretoria",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/seo-pretoria",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/seo-pretoria",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/seo-johannesburg",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/seo-johannesburg",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/seo-johannesburg",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/careers/ads-manager",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/careers/ads-manager",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/careers/ads-manager",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/careers/sales-closer",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/careers/sales-closer",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/careers/sales-closer",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/careers/full-stack-developer",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp"
+    },
+    {
+      "from": "/careers/full-stack-developer",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    },
+    {
+      "from": "/careers/full-stack-developer",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "host": "wa.me",
+      "protocol": "https:",
+      "label": "WhatsApp us (demo)"
+    }
+  ],
+  "reachability": {
+    "fromRoots": [
+      "/",
+      "/about",
+      "/ai-seo-south-africa",
+      "/blog/",
+      "/blog/co-za-or-com",
+      "/blog/conversion-tracking-for-lead-generation",
+      "/blog/does-blogging-help-seo",
+      "/blog/hand-built-website-vs-wordpress",
+      "/blog/how-long-does-seo-take",
+      "/blog/how-to-get-your-business-on-google",
+      "/blog/how-to-rank-in-google-ai-overviews",
+      "/blog/local-or-national-seo",
+      "/blog/local-seo-for-service-businesses",
+      "/blog/local-vs-remote-agency",
+      "/blog/move-website-domain-email",
+      "/blog/pay-monthly-website-south-africa",
+      "/blog/track-ai-traffic-google-analytics",
+      "/blog/website-or-facebook-page",
+      "/blog/website-redesign-without-losing-rankings",
+      "/blog/website-visitors-no-enquiries",
+      "/blog/what-is-a-landing-page",
+      "/blog/what-is-ai-seo",
+      "/blog/what-is-position-zero",
+      "/blog/what-is-seo",
+      "/blog/why-competitor-ranks-higher",
+      "/careers",
+      "/careers/ads-manager",
+      "/careers/full-stack-developer",
+      "/careers/sales-closer",
+      "/cognexa",
+      "/contact",
+      "/experience",
+      "/faq",
+      "/free-website-vs-website-builder",
+      "/get-started",
+      "/home",
+      "/how-we-work",
+      "/packages",
+      "/privacy",
+      "/seo",
+      "/seo-johannesburg",
+      "/seo-pretoria",
+      "/seo-south-africa",
+      "/services",
+      "/sign-up",
+      "/south-africa-small-business-website-statistics",
+      "/subscription-agreement",
+      "/terms",
+      "/web-design-johannesburg",
+      "/web-design-pretoria",
+      "/web-design-prices-south-africa",
+      "/web-design-south-africa",
+      "/website-cost-calculator-south-africa",
+      "/work"
+    ],
+    "count": 54,
+    "expectedCount": 54
+  },
+  "coverage": {
+    "expected": [
+      "/",
+      "/about",
+      "/ai-seo-south-africa",
+      "/blog/",
+      "/blog/co-za-or-com",
+      "/blog/conversion-tracking-for-lead-generation",
+      "/blog/does-blogging-help-seo",
+      "/blog/hand-built-website-vs-wordpress",
+      "/blog/how-long-does-seo-take",
+      "/blog/how-to-get-your-business-on-google",
+      "/blog/how-to-rank-in-google-ai-overviews",
+      "/blog/local-or-national-seo",
+      "/blog/local-seo-for-service-businesses",
+      "/blog/local-vs-remote-agency",
+      "/blog/move-website-domain-email",
+      "/blog/pay-monthly-website-south-africa",
+      "/blog/track-ai-traffic-google-analytics",
+      "/blog/website-or-facebook-page",
+      "/blog/website-redesign-without-losing-rankings",
+      "/blog/website-visitors-no-enquiries",
+      "/blog/what-is-a-landing-page",
+      "/blog/what-is-ai-seo",
+      "/blog/what-is-position-zero",
+      "/blog/what-is-seo",
+      "/blog/why-competitor-ranks-higher",
+      "/careers",
+      "/careers/ads-manager",
+      "/careers/full-stack-developer",
+      "/careers/sales-closer",
+      "/cognexa",
+      "/contact",
+      "/experience",
+      "/faq",
+      "/free-website-vs-website-builder",
+      "/get-started",
+      "/home",
+      "/how-we-work",
+      "/packages",
+      "/privacy",
+      "/seo",
+      "/seo-johannesburg",
+      "/seo-pretoria",
+      "/seo-south-africa",
+      "/services",
+      "/sign-up",
+      "/south-africa-small-business-website-statistics",
+      "/subscription-agreement",
+      "/terms",
+      "/web-design-johannesburg",
+      "/web-design-pretoria",
+      "/web-design-prices-south-africa",
+      "/web-design-south-africa",
+      "/website-cost-calculator-south-africa",
+      "/work"
+    ],
+    "implemented": 54,
+    "verified": 54,
+    "reachableFromRoots": 54,
+    "unverifiedRoutes": [],
+    "missingFromRootReachability": [],
+    "blocked": [],
+    "intentionallyExternal": [
+      "",
+      "austekengineering.co.za",
+      "cajeebotes.com",
+      "dndlux.com",
+      "dynamicauctioneers.co.za",
+      "otakukulture.co.za",
+      "otakutcg.co.za",
+      "peakleads.agency",
+      "thevaultppf.co.za",
+      "tinyhomesa.com",
+      "vitalsocks.co.za",
+      "wa.me",
+      "www.cognexa.co.za",
+      "www.facebook.com",
+      "www.instagram.com",
+      "www.linkedin.com",
+      "www.seoptimer.com",
+      "www.sortlist.com",
+      "www.tiktok.com"
+    ],
+    "runtimeErrors": []
+  },
+  "finishedAt": "2026-12-30T15:49:25.396Z"
+}

@@ -1,0 +1,5578 @@
+{
+  "title": "What We Can Build | Position Xero",
+  "lang": "en",
+  "viewport": {
+    "w": 360,
+    "h": 800,
+    "dpr": 1,
+    "screen": [
+      360,
+      800
+    ]
+  },
+  "scroll": {
+    "docHeight": 36331,
+    "bodyHeight": 36331,
+    "mainHeight": 22260,
+    "maxScroll": 35531,
+    "scrollY": 0
+  },
+  "backgrounds": {
+    "html": "rgb(5, 7, 10)",
+    "body": "rgb(5, 7, 10)"
+  },
+  "header": {
+    "tag": "HEADER",
+    "id": null,
+    "cls": "header",
+    "rect": [
+      0,
+      0,
+      360,
+      90
+    ],
+    "text": "POSITION XERO",
+    "display": "flex",
+    "position": "fixed",
+    "opacity": "1",
+    "visibility": "visible",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(242, 245, 247)",
+    "border": "rgb(242, 245, 247)",
+    "style": {
+      "font": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "line": "normal",
+      "tracking": "normal",
+      "transform": "none",
+      "color": "rgb(242, 245, 247)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "border": "rgb(242, 245, 247)",
+      "radius": "0px",
+      "padding": "30px 16px",
+      "margin": "0px",
+      "display": "flex",
+      "position": "fixed",
+      "zIndex": "99",
+      "opacity": "1",
+      "overflow": "visible"
+    }
+  },
+  "footer": {
+    "tag": "FOOTER",
+    "id": null,
+    "cls": "footer",
+    "rect": [
+      0,
+      35492.57,
+      360,
+      838.09
+    ],
+    "text": "Home Packages Blog Work SEO Packages About Cognexa Contact How We Work FAQ Markets Web Design South Africa Web Design Pretoria SEO South Africa Web Design Johannesburg +27 66 241 2",
+    "display": "block",
+    "position": "relative",
+    "opacity": "1",
+    "visibility": "visible",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "border": "rgb(255, 255, 255)"
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--kv",
+      "rect": [
+        0,
+        0,
+        360,
+        800
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 1,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--works-intro",
+      "rect": [
+        0,
+        900,
+        360,
+        2080
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 2,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--works",
+      "rect": [
+        0,
+        2980,
+        360,
+        5040
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": [
+        {
+          "tag": "DIV",
+          "id": null,
+          "cls": "works-scroll",
+          "rect": [
+            0,
+            2980,
+            360,
+            5040
+          ],
+          "text": "",
+          "display": "block",
+          "position": "static",
+          "opacity": "1",
+          "visibility": "visible",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(242, 245, 247)",
+          "border": "rgb(242, 245, 247)"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--works-outro",
+      "rect": [
+        0,
+        8020,
+        360,
+        1120
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 4,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--mission-in",
+      "rect": [
+        0,
+        9140,
+        360,
+        800
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 5,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--mission",
+      "rect": [
+        0,
+        9940,
+        360,
+        1680
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 6,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--calc",
+      "rect": [
+        0,
+        11620,
+        360,
+        2080
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 7,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--vision",
+      "rect": [
+        0,
+        13700,
+        360,
+        1440
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 8,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--vision-out",
+      "rect": [
+        0,
+        15140,
+        360,
+        1200
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 9,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--service-in",
+      "rect": [
+        0,
+        16340,
+        360,
+        800
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    },
+    {
+      "index": 10,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--service",
+      "rect": [
+        0,
+        17140,
+        360,
+        3600
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": [
+        {
+          "tag": "DIV",
+          "id": null,
+          "cls": "service-scroll",
+          "rect": [
+            0,
+            17140,
+            360,
+            3600
+          ],
+          "text": "",
+          "display": "block",
+          "position": "static",
+          "opacity": "1",
+          "visibility": "visible",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(242, 245, 247)",
+          "border": "rgb(242, 245, 247)"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "tag": "SECTION",
+      "id": null,
+      "cls": "runway runway--cognexa",
+      "rect": [
+        0,
+        20740,
+        360,
+        1520
+      ],
+      "text": "",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)",
+      "children": []
+    }
+  ],
+  "sectionsByIndex": [
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    },
+    {
+      "heading": []
+    }
+  ],
+  "ledger": [
+    {
+      "tag": "SECTION",
+      "id": null,
+      "cls": "ledger",
+      "rect": [
+        0,
+        22260,
+        360,
+        12432.57
+      ],
+      "text": "WHO YOU’RE WORKING WITH Founder-led, with open-book reporting 100% Open-book reporting on every rand 24h To reply to every enquiry 0 Long-term contracts required 7 days To a live p",
+      "display": "block",
+      "position": "relative",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgb(5, 7, 10)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "SECTION",
+      "id": "founders",
+      "cls": "ledger__section",
+      "rect": [
+        21.59,
+        22340,
+        316.81,
+        2498.34
+      ],
+      "text": "WHO YOU’RE WORKING WITH Founder-led, with open-book reporting 100% Open-book reporting on every rand 24h To reply to every enquiry 0 Long-term contracts required 7 days To a live p",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "SECTION",
+      "id": null,
+      "cls": "ledger__section",
+      "rect": [
+        21.59,
+        24910.34,
+        316.81,
+        1047.87
+      ],
+      "text": "THE PROBLEM Where the leads go missing 01 \"Website looks great but doesn’t convert\" A site can look beautiful, cost a lot and still bring in no leads. We build pages engineered to ",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "SECTION",
+      "id": null,
+      "cls": "ledger__section",
+      "rect": [
+        21.59,
+        26030.2,
+        316.81,
+        1975.73
+      ],
+      "text": "WHAT WE DO The website and the search come first Your leads land on your website and find it through search, so that’s where we start. Lead generation runs on both, and Google and ",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "SECTION",
+      "id": null,
+      "cls": "ledger__section",
+      "rect": [
+        21.59,
+        28077.93,
+        316.81,
+        947.78
+      ],
+      "text": "WHY POSITION XERO Why businesses work with us Measured in leads and revenue We measure cost per lead, return on ad spend and revenue rather than impressions and reach, so every con",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "SECTION",
+      "id": null,
+      "cls": "ledger__section",
+      "rect": [
+        21.59,
+        29097.71,
+        316.81,
+        1119.31
+      ],
+      "text": "OUR PROCESS Up and running in 3 steps There’s no long onboarding. This is what happens between your first message and your site going live. 01 Say hello on WhatsApp Tell us about y",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "SECTION",
+      "id": null,
+      "cls": "ledger__section",
+      "rect": [
+        21.59,
+        30289.02,
+        316.81,
+        705.08
+      ],
+      "text": "INDUSTRIES Industries we serve The kinds of businesses we already build for, from the sites on our work page. Service businesses & trades Healthcare practices Online stores Industr",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "SECTION",
+      "id": null,
+      "cls": "ledger__section",
+      "rect": [
+        21.59,
+        31066.1,
+        316.81,
+        1837.55
+      ],
+      "text": "MARKETS Where we work We work with businesses across South Africa, and we’re based in Centurion. Everything happens online, over WhatsApp and video, so where you are in the country",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "SECTION",
+      "id": "latest-insights",
+      "cls": "ledger__section",
+      "rect": [
+        21.59,
+        32975.65,
+        316.81,
+        1652.92
+      ],
+      "text": "FROM THE BLOG Latest posts Plain answers to the questions businesses ask before they spend on a website or SEO. WEB DESIGN Visitors but No Enquiries? Where to Look Your site gets v",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    }
+  ],
+  "fixed": [
+    {
+      "tag": "CANVAS",
+      "id": "loading-canvas",
+      "cls": "loading__canvas",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text": "",
+      "display": "block",
+      "position": "static",
+      "opacity": "1",
+      "visibility": "hidden",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "CANVAS",
+      "id": null,
+      "cls": "",
+      "rect": [
+        0,
+        0,
+        360,
+        800
+      ],
+      "text": "",
+      "display": "block",
+      "position": "absolute",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "HEADER",
+      "id": null,
+      "cls": "header",
+      "rect": [
+        0,
+        0,
+        360,
+        90
+      ],
+      "text": "POSITION XERO",
+      "display": "flex",
+      "position": "fixed",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "DIV",
+      "id": null,
+      "cls": "side-menu",
+      "rect": [
+        0,
+        0,
+        360,
+        800
+      ],
+      "text": "",
+      "display": "block",
+      "position": "fixed",
+      "opacity": "1",
+      "visibility": "hidden",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "ASIDE",
+      "id": null,
+      "cls": "news-hud",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text": "News 2026 12.16 Local SEO or national SEO: which does your business need? 2026 12.09 Does blogging still help SEO for a small business website? 2026 12.08 Paying for your website m",
+      "display": "none",
+      "position": "fixed",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(5, 7, 10, 0.78)",
+      "color": "rgb(163, 174, 184)",
+      "border": "rgb(163, 174, 184) rgb(163, 174, 184) rgb(163, 174, 184) rgb(26, 33, 41)"
+    },
+    {
+      "tag": "DIV",
+      "id": null,
+      "cls": "kv-intro",
+      "rect": [
+        21.59,
+        461.2,
+        316.8,
+        238.8
+      ],
+      "text": "SPECIALISTS IN Web design and SEO. Websites that bring in enquiries, and search work that gets you found. See the packages",
+      "display": "block",
+      "position": "fixed",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "DIV",
+      "id": null,
+      "cls": "scroll-hint",
+      "rect": [
+        93.81,
+        707,
+        172.38,
+        73
+      ],
+      "text": "SCROLL TO EXPLORE",
+      "display": "flex",
+      "position": "fixed",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(214, 221, 227)",
+      "border": "rgb(214, 221, 227)"
+    },
+    {
+      "tag": "CANVAS",
+      "id": null,
+      "cls": "binary-trail",
+      "rect": [
+        0,
+        0,
+        360,
+        800
+      ],
+      "text": "",
+      "display": "block",
+      "position": "fixed",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "CANVAS",
+      "id": "outro-glow",
+      "cls": "outro__glow",
+      "rect": [
+        0,
+        34692.57,
+        360,
+        800
+      ],
+      "text": "",
+      "display": "block",
+      "position": "absolute",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    },
+    {
+      "tag": "CANVAS",
+      "id": "outro-canvas",
+      "cls": "outro__lottie",
+      "rect": [
+        0,
+        34692.57,
+        360,
+        800
+      ],
+      "text": "",
+      "display": "block",
+      "position": "absolute",
+      "opacity": "1",
+      "visibility": "visible",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(242, 245, 247)",
+      "border": "rgb(242, 245, 247)"
+    }
+  ],
+  "controlsAll": [
+    {
+      "i": 0,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "skip-link",
+      "text": "Skip to content",
+      "aria": null,
+      "href": "#main",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        16,
+        -48,
+        140,
+        36
+      ],
+      "visible": true
+    },
+    {
+      "i": 1,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "POSITION XERO",
+      "aria": "Position Xero home",
+      "href": "/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        16,
+        22.5,
+        182.06,
+        45
+      ],
+      "visible": true
+    },
+    {
+      "i": 2,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Packages",
+      "aria": null,
+      "href": "/packages",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 3,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Blog",
+      "aria": null,
+      "href": "/blog/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 4,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Work",
+      "aria": null,
+      "href": "/work",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 5,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "About",
+      "aria": null,
+      "href": "/about",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 6,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Cognexa",
+      "aria": null,
+      "href": "/cognexa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 7,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "btn-contact",
+      "text": "WhatsApp us WhatsApp us",
+      "aria": null,
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 8,
+      "tag": "BUTTON",
+      "type": "submit",
+      "id": null,
+      "name": null,
+      "cls": "hamburger",
+      "text": "Open menu",
+      "aria": "Open menu",
+      "href": null,
+      "value": "",
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": false,
+      "section": null,
+      "rect": [
+        307,
+        23,
+        44,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "i": 9,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        110,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 10,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/packages",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        151.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 11,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/how-we-work",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        193,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 12,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/web-design-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        234.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 13,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/seo-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        276,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 14,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/packages#more",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        317.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 15,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/packages#more",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        359,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 16,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/blog/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        400.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 17,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/work",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        442,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 18,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/about",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        483.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 19,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/cognexa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        525,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 20,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        566.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 21,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "/blog/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        656.5,
+        33.6,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 22,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "https://www.instagram.com/positionxero",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        153.01,
+        656.5,
+        75.6,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 23,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "https://www.facebook.com/profile.php?id=61596318826336",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        695,
+        67.2,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 24,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "https://www.tiktok.com/@positionxero",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        186.61,
+        695,
+        50.41,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 25,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "",
+      "aria": null,
+      "href": "https://www.linkedin.com/company/position-xero/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        99.41,
+        733.5,
+        67.2,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 26,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "hero__cta",
+      "text": "Your website built free: see the packages",
+      "aria": null,
+      "href": "/packages",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        623,
+        316.8,
+        65
+      ],
+      "visible": true
+    },
+    {
+      "i": 27,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Local SEO or national SEO: which does your business need?",
+      "aria": null,
+      "href": "/blog/local-or-national-seo",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 28,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Does blogging still help SEO for a small business website?",
+      "aria": null,
+      "href": "/blog/does-blogging-help-seo",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 29,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Paying for your website monthly: what to check before you sign",
+      "aria": null,
+      "href": "/blog/pay-monthly-website-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "i": 30,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "kv-intro__cta",
+      "text": "See the packages",
+      "aria": null,
+      "href": "/packages",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        656,
+        191.84,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "i": 31,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Cognexa",
+      "aria": "Cognexa",
+      "href": "https://www.cognexa.co.za",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        191.5,
+        121.59,
+        33
+      ],
+      "visible": true
+    },
+    {
+      "i": 32,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Tiny Homes SA",
+      "aria": "Tiny Homes SA",
+      "href": "/work#tiny-homes-sa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        191.5,
+        205.78,
+        33
+      ],
+      "visible": true
+    },
+    {
+      "i": 33,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Otaku Kulture",
+      "aria": "Otaku Kulture",
+      "href": "/work#otaku-kulture",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        191.5,
+        184.06,
+        33
+      ],
+      "visible": true
+    },
+    {
+      "i": 34,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Cajee Botes",
+      "aria": "Cajee Botes",
+      "href": "/work#cajee-botes",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        191.5,
+        162.16,
+        33
+      ],
+      "visible": true
+    },
+    {
+      "i": 35,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Vital Socks",
+      "aria": "Vital Socks",
+      "href": "/work#vital-socks",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        191.5,
+        149.33,
+        33
+      ],
+      "visible": true
+    },
+    {
+      "i": 36,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Austek Engineering",
+      "aria": "Austek Engineering",
+      "href": "/work#austek-engineering",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        191.5,
+        263.3,
+        33
+      ],
+      "visible": true
+    },
+    {
+      "i": 37,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Peak Leads",
+      "aria": "Peak Leads",
+      "href": "/work#peak-leads",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        191.5,
+        156.04,
+        33
+      ],
+      "visible": true
+    },
+    {
+      "i": 38,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "SELECTED WORK",
+      "aria": null,
+      "href": "/work",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        100,
+        145.45,
+        21
+      ],
+      "visible": true
+    },
+    {
+      "i": 39,
+      "tag": "INPUT",
+      "type": "range",
+      "id": "calc-worth",
+      "name": null,
+      "cls": "calc-field__range",
+      "text": "",
+      "aria": null,
+      "href": null,
+      "value": "2500",
+      "min": "250",
+      "max": "20000",
+      "step": "250",
+      "checked": false,
+      "disabled": false,
+      "section": null,
+      "rect": [
+        21.6,
+        288.87,
+        316.8,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "i": 40,
+      "tag": "INPUT",
+      "type": "range",
+      "id": "calc-leads",
+      "name": null,
+      "cls": "calc-field__range",
+      "text": "",
+      "aria": null,
+      "href": null,
+      "value": "30",
+      "min": "5",
+      "max": "100",
+      "step": "1",
+      "checked": false,
+      "disabled": false,
+      "section": null,
+      "rect": [
+        21.6,
+        358.37,
+        316.8,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "i": 41,
+      "tag": "INPUT",
+      "type": "range",
+      "id": "calc-close",
+      "name": null,
+      "cls": "calc-field__range",
+      "text": "",
+      "aria": null,
+      "href": null,
+      "value": "15",
+      "min": "1",
+      "max": "50",
+      "step": "1",
+      "checked": false,
+      "disabled": false,
+      "section": null,
+      "rect": [
+        21.6,
+        427.87,
+        316.8,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "i": 42,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "calc__note-link",
+      "text": "how to count your enquiries",
+      "aria": null,
+      "href": "/blog/conversion-tracking-for-lead-generation",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        163.18,
+        638.74,
+        173.23,
+        15.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 43,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "calc__cta-link",
+      "text": "Talk through your numbers →",
+      "aria": null,
+      "href": "/contact",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        51.46,
+        674.93,
+        257.07,
+        35.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 44,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "cognexa__logo",
+      "text": "Cognexa",
+      "aria": "Visit cognexa.co.za",
+      "href": "https://www.cognexa.co.za",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        20,
+        319.82,
+        252.05,
+        45.35
+      ],
+      "visible": true
+    },
+    {
+      "i": 45,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "cognexa__link",
+      "text": "cognexa.co.za",
+      "aria": null,
+      "href": "https://www.cognexa.co.za",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        143.45,
+        411.18,
+        99.02,
+        18
+      ],
+      "visible": true
+    },
+    {
+      "i": 46,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Cognexa",
+      "aria": null,
+      "href": "https://www.cognexa.co.za/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        95.76,
+        24025.95,
+        63.74,
+        18
+      ],
+      "visible": true
+    },
+    {
+      "i": 47,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "SEOptimer",
+      "aria": null,
+      "href": "https://www.seoptimer.com",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        166.54,
+        24280.45,
+        76.33,
+        18
+      ],
+      "visible": true
+    },
+    {
+      "i": 48,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "here’s your first 90 days",
+      "aria": null,
+      "href": "/how-we-work",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        24673.45,
+        173.05,
+        18
+      ],
+      "visible": true
+    },
+    {
+      "i": 49,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger__btn",
+      "text": "Our Full Story →",
+      "aria": null,
+      "href": "/about",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        24718.95,
+        203.95,
+        52.7
+      ],
+      "visible": true
+    },
+    {
+      "i": 50,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger__btn ledger__btn--solid",
+      "text": "Work With Us →",
+      "aria": null,
+      "href": "/contact",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        24785.64,
+        184.71,
+        52.7
+      ],
+      "visible": true
+    },
+    {
+      "i": 51,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "Web development & landing pages Websites built in code and landing pages that load fast, say what you do in the first screen, and turn visit",
+      "aria": null,
+      "href": "/web-design-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        26316.36,
+        316.81,
+        256.38
+      ],
+      "visible": true
+    },
+    {
+      "i": 52,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "AI & traditional SEO Search work for Google results and the answers ChatGPT, Perplexity and Gemini give, so the people searching for what yo",
+      "aria": null,
+      "href": "/seo",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        26604.73,
+        316.81,
+        259.27
+      ],
+      "visible": true
+    },
+    {
+      "i": 53,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "LLM SEO Optimise your brand to appear in AI-generated answers, so it’s the one the assistant recommends. Explore LLM SEO →",
+      "aria": null,
+      "href": "/seo",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        26896.01,
+        316.81,
+        204.88
+      ],
+      "visible": true
+    },
+    {
+      "i": 54,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "Something bigger Online stores, bigger or multi-location websites and immersive builds, priced on your brief. Tell us what you need →",
+      "aria": null,
+      "href": "/packages#more",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        27132.89,
+        316.81,
+        204.88
+      ],
+      "visible": true
+    },
+    {
+      "i": 55,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "Google Ads Search, Display, Shopping and YouTube for when you need leads sooner than SEO can bring them, sent to a page built to convert. Pr",
+      "aria": null,
+      "href": "/packages#more",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        27369.77,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "i": 56,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "Meta Ads Facebook & Instagram campaigns that target your exact buyer persona and turn scrollers into qualified leads. Priced on your brief →",
+      "aria": null,
+      "href": "/packages#more",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        27633.85,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "i": 57,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger__btn",
+      "text": "See the packages →",
+      "aria": null,
+      "href": "/packages",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        27901.93,
+        223.19,
+        45
+      ],
+      "visible": true
+    },
+    {
+      "i": 58,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger__btn ledger__btn--solid",
+      "text": "WhatsApp us →",
+      "aria": null,
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        27960.93,
+        175.09,
+        45
+      ],
+      "visible": true
+    },
+    {
+      "i": 59,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "SEO, South Africa Local SEO for South African service businesses, how to read an SEO quote, and how AI answers pick which businesses to name",
+      "aria": null,
+      "href": "/seo-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        31351.18,
+        316.81,
+        259.27
+      ],
+      "visible": true
+    },
+    {
+      "i": 60,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "Web developers, South Africa Every package site coded by hand from our own designs, built free, then from $49.90 a month, live in 7 days. Se",
+      "aria": null,
+      "href": "/web-design-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        31642.45,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "i": 61,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "Click-to-WhatsApp ads WhatsApp is how South Africa does business. Meta campaigns that open a chat instead of asking for a form fill. Priced ",
+      "aria": null,
+      "href": "/packages#more",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        31906.53,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "i": 62,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "Pretoria & Centurion Websites built in code for Pretoria and Centurion businesses, built free, then from $49.90 a month. See the Pretoria pa",
+      "aria": null,
+      "href": "/web-design-pretoria",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        32170.61,
+        316.81,
+        204.88
+      ],
+      "visible": true
+    },
+    {
+      "i": 63,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "Johannesburg & East Rand Websites for Johannesburg, Sandton and East Rand businesses, built free, then from $49.90 a month. See the Johannes",
+      "aria": null,
+      "href": "/web-design-johannesburg",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        32407.49,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "i": 64,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--link",
+      "text": "AI SEO, South Africa Getting your facts into ChatGPT, Google AI Overviews and Perplexity answers, in the packages from $99.90 a month. See A",
+      "aria": null,
+      "href": "/ai-seo-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        32671.57,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "i": 65,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--post",
+      "text": "WEB DESIGN Visitors but No Enquiries? Where to Look Your site gets visits and the phone stays quiet. How to check who is arriving, whether t",
+      "aria": null,
+      "href": "/blog/website-visitors-no-enquiries",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        33152.73,
+        316.81,
+        469.84
+      ],
+      "visible": true
+    },
+    {
+      "i": 66,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--post",
+      "text": "GUIDE What a Website Costs in South Africa Once-off quotes and monthly packages side by side, with sourced rand prices and the three-year to",
+      "aria": null,
+      "href": "/web-design-prices-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        33654.57,
+        316.81,
+        442.65
+      ],
+      "visible": true
+    },
+    {
+      "i": 67,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger-card ledger-card--post",
+      "text": "AI SEO What Is AI SEO? A Plain Guide What Google, OpenAI and Perplexity say they need, how to measure it, and what a South African business ",
+      "aria": null,
+      "href": "/blog/what-is-ai-seo",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        34129.22,
+        316.81,
+        418.35
+      ],
+      "visible": true
+    },
+    {
+      "i": 68,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "ledger__btn",
+      "text": "Read the blog →",
+      "aria": null,
+      "href": "/blog/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": "ledger__section",
+      "rect": [
+        21.59,
+        34583.57,
+        194.33,
+        45
+      ],
+      "visible": true
+    },
+    {
+      "i": 69,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "hero__cta",
+      "text": "See the packages",
+      "aria": null,
+      "href": "/packages",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        34978.68,
+        204.32,
+        46.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 70,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "+27 66 241 2155",
+      "aria": "Call Position Xero on +27 66 241 2155",
+      "href": "tel:+27662412155",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        93.28,
+        35033.18,
+        134.41,
+        52.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 71,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "See our packages",
+      "aria": null,
+      "href": "/packages",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        21.59,
+        35104.18,
+        143.37,
+        52.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 72,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Home",
+      "aria": null,
+      "href": "/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35542.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 73,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Packages",
+      "aria": null,
+      "href": "/packages",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35587.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 74,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Blog",
+      "aria": null,
+      "href": "/blog/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35631.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 75,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Work",
+      "aria": null,
+      "href": "/work",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35676.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 76,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "SEO Packages",
+      "aria": null,
+      "href": "/seo",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35720.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 77,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "About",
+      "aria": null,
+      "href": "/about",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35542.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 78,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Cognexa",
+      "aria": null,
+      "href": "/cognexa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35587.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 79,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Contact",
+      "aria": null,
+      "href": "/contact",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35631.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 80,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "How We Work",
+      "aria": null,
+      "href": "/how-we-work",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35676.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 81,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "FAQ",
+      "aria": null,
+      "href": "/faq",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35720.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 82,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "Web Design South Africa",
+      "aria": null,
+      "href": "/web-design-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35812.57,
+        156,
+        63
+      ],
+      "visible": true
+    },
+    {
+      "i": 83,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "Web Design Pretoria",
+      "aria": null,
+      "href": "/web-design-pretoria",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35875.57,
+        156,
+        63
+      ],
+      "visible": true
+    },
+    {
+      "i": 84,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "SEO South Africa",
+      "aria": null,
+      "href": "/seo-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35938.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 85,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "Web Design Johannesburg",
+      "aria": null,
+      "href": "/web-design-johannesburg",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        35983.07,
+        156,
+        63
+      ],
+      "visible": true
+    },
+    {
+      "i": 86,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "+27 66 241 2155",
+      "aria": "Call Position Xero on +27 66 241 2155",
+      "href": "tel:+27662412155",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        36046.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 87,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "Blog",
+      "aria": null,
+      "href": "/blog/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35812.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 88,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "Web Design Prices",
+      "aria": null,
+      "href": "/web-design-prices-south-africa",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35857.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 89,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "Instagram",
+      "aria": null,
+      "href": "https://www.instagram.com/positionxero",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35901.57,
+        78.13,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 90,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "Facebook",
+      "aria": null,
+      "href": "https://www.facebook.com/profile.php?id=61596318826336",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35946.07,
+        69.45,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 91,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "TikTok",
+      "aria": null,
+      "href": "https://www.tiktok.com/@positionxero",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        276.45,
+        35946.07,
+        52.09,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 92,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "LinkedIn",
+      "aria": null,
+      "href": "https://www.linkedin.com/company/position-xero/",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        35990.57,
+        69.45,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 93,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__sub",
+      "text": "Sortlist",
+      "aria": null,
+      "href": "https://www.sortlist.com/agency/position-xero",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        189,
+        36035.07,
+        69.45,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 94,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__contact-btn",
+      "text": "Contact",
+      "aria": null,
+      "href": "/contact",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        36124.57,
+        98.8,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "i": 95,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "footer__contact-btn",
+      "text": "Contact us",
+      "aria": null,
+      "href": "/contact",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        135.8,
+        36124.57,
+        124,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "i": 96,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Privacy Policy",
+      "aria": null,
+      "href": "/privacy",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        15,
+        36178.57,
+        117.6,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "i": 97,
+      "tag": "A",
+      "type": null,
+      "id": null,
+      "name": null,
+      "cls": "",
+      "text": "Terms",
+      "aria": null,
+      "href": "/terms",
+      "value": null,
+      "min": null,
+      "max": null,
+      "step": null,
+      "checked": null,
+      "disabled": null,
+      "section": null,
+      "rect": [
+        148.6,
+        36178.57,
+        42,
+        44.5
+      ],
+      "visible": true
+    }
+  ],
+  "ranges": [
+    {
+      "id": "calc-worth",
+      "name": null,
+      "min": "250",
+      "max": "20000",
+      "step": "250",
+      "value": "2500",
+      "label": "What’s a new customer worth to you?",
+      "aria": null,
+      "style": {
+        "font": "Arial",
+        "size": "13.3333px",
+        "weight": "400",
+        "line": "normal",
+        "tracking": "normal",
+        "transform": "none",
+        "color": "rgb(16, 16, 16)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "rgb(16, 16, 16)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "-13px 0px",
+        "display": "block",
+        "position": "relative",
+        "zIndex": "1",
+        "opacity": "1",
+        "overflow": "visible"
+      }
+    },
+    {
+      "id": "calc-leads",
+      "name": null,
+      "min": "5",
+      "max": "100",
+      "step": "1",
+      "value": "30",
+      "label": "How many qualified leads a month?",
+      "aria": null,
+      "style": {
+        "font": "Arial",
+        "size": "13.3333px",
+        "weight": "400",
+        "line": "normal",
+        "tracking": "normal",
+        "transform": "none",
+        "color": "rgb(16, 16, 16)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "rgb(16, 16, 16)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "-13px 0px",
+        "display": "block",
+        "position": "relative",
+        "zIndex": "1",
+        "opacity": "1",
+        "overflow": "visible"
+      }
+    },
+    {
+      "id": "calc-close",
+      "name": null,
+      "min": "1",
+      "max": "50",
+      "step": "1",
+      "value": "15",
+      "label": "What share of those do you close?",
+      "aria": null,
+      "style": {
+        "font": "Arial",
+        "size": "13.3333px",
+        "weight": "400",
+        "line": "normal",
+        "tracking": "normal",
+        "transform": "none",
+        "color": "rgb(16, 16, 16)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "rgb(16, 16, 16)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "-13px 0px",
+        "display": "block",
+        "position": "relative",
+        "zIndex": "1",
+        "opacity": "1",
+        "overflow": "visible"
+      }
+    }
+  ],
+  "inputs": [],
+  "buttons": [
+    {
+      "tag": "A",
+      "text": "POSITION XERO",
+      "href": "/",
+      "cls": "",
+      "rect": [
+        16,
+        22.5,
+        182.06,
+        45
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Packages",
+      "href": "/packages",
+      "cls": "",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "tag": "A",
+      "text": "Blog",
+      "href": "/blog/",
+      "cls": "",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "tag": "A",
+      "text": "Work",
+      "href": "/work",
+      "cls": "",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "tag": "A",
+      "text": "About",
+      "href": "/about",
+      "cls": "",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "tag": "A",
+      "text": "Cognexa",
+      "href": "/cognexa",
+      "cls": "",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "tag": "A",
+      "text": "WhatsApp us WhatsApp us",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "cls": "btn-contact",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Open menu",
+      "href": null,
+      "cls": "hamburger",
+      "rect": [
+        307,
+        23,
+        44,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/",
+      "cls": "",
+      "rect": [
+        99.41,
+        110,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/packages",
+      "cls": "",
+      "rect": [
+        99.41,
+        151.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/how-we-work",
+      "cls": "",
+      "rect": [
+        99.41,
+        193,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/web-design-south-africa",
+      "cls": "",
+      "rect": [
+        99.41,
+        234.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/seo-south-africa",
+      "cls": "",
+      "rect": [
+        99.41,
+        276,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/packages#more",
+      "cls": "",
+      "rect": [
+        99.41,
+        317.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/packages#more",
+      "cls": "",
+      "rect": [
+        99.41,
+        359,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/blog/",
+      "cls": "",
+      "rect": [
+        99.41,
+        400.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/work",
+      "cls": "",
+      "rect": [
+        99.41,
+        442,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/about",
+      "cls": "",
+      "rect": [
+        99.41,
+        483.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/cognexa",
+      "cls": "",
+      "rect": [
+        99.41,
+        525,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "cls": "",
+      "rect": [
+        99.41,
+        566.5,
+        212.59,
+        41.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "/blog/",
+      "cls": "",
+      "rect": [
+        99.41,
+        656.5,
+        33.6,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "https://www.instagram.com/positionxero",
+      "cls": "",
+      "rect": [
+        153.01,
+        656.5,
+        75.6,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "https://www.facebook.com/profile.php?id=61596318826336",
+      "cls": "",
+      "rect": [
+        99.41,
+        695,
+        67.2,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "https://www.tiktok.com/@positionxero",
+      "cls": "",
+      "rect": [
+        186.61,
+        695,
+        50.41,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "href": "https://www.linkedin.com/company/position-xero/",
+      "cls": "",
+      "rect": [
+        99.41,
+        733.5,
+        67.2,
+        18.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Your website built free: see the packages",
+      "href": "/packages",
+      "cls": "hero__cta",
+      "rect": [
+        21.59,
+        623,
+        316.8,
+        65
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "See the packages",
+      "href": "/packages",
+      "cls": "kv-intro__cta",
+      "rect": [
+        21.59,
+        656,
+        191.84,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Cognexa",
+      "href": "https://www.cognexa.co.za/",
+      "cls": "",
+      "rect": [
+        95.76,
+        24025.95,
+        63.74,
+        18
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "SEOptimer",
+      "href": "https://www.seoptimer.com",
+      "cls": "",
+      "rect": [
+        166.54,
+        24280.45,
+        76.33,
+        18
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "here’s your first 90 days",
+      "href": "/how-we-work",
+      "cls": "",
+      "rect": [
+        21.59,
+        24673.45,
+        173.05,
+        18
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Our Full Story →",
+      "href": "/about",
+      "cls": "ledger__btn",
+      "rect": [
+        21.59,
+        24718.95,
+        203.95,
+        52.7
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Work With Us →",
+      "href": "/contact",
+      "cls": "ledger__btn ledger__btn--solid",
+      "rect": [
+        21.59,
+        24785.64,
+        184.71,
+        52.7
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Web development & landing pages Websites built in code and landing pages that load fast, s",
+      "href": "/web-design-south-africa",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        26316.36,
+        316.81,
+        256.38
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "AI & traditional SEO Search work for Google results and the answers ChatGPT, Perplexity an",
+      "href": "/seo",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        26604.73,
+        316.81,
+        259.27
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "LLM SEO Optimise your brand to appear in AI-generated answers, so it’s the one the assista",
+      "href": "/seo",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        26896.01,
+        316.81,
+        204.88
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Something bigger Online stores, bigger or multi-location websites and immersive builds, pr",
+      "href": "/packages#more",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        27132.89,
+        316.81,
+        204.88
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Google Ads Search, Display, Shopping and YouTube for when you need leads sooner than SEO c",
+      "href": "/packages#more",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        27369.77,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Meta Ads Facebook & Instagram campaigns that target your exact buyer persona and turn scro",
+      "href": "/packages#more",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        27633.85,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "See the packages →",
+      "href": "/packages",
+      "cls": "ledger__btn",
+      "rect": [
+        21.59,
+        27901.93,
+        223.19,
+        45
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "WhatsApp us →",
+      "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.",
+      "cls": "ledger__btn ledger__btn--solid",
+      "rect": [
+        21.59,
+        27960.93,
+        175.09,
+        45
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "SEO, South Africa Local SEO for South African service businesses, how to read an SEO quote",
+      "href": "/seo-south-africa",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        31351.18,
+        316.81,
+        259.27
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Web developers, South Africa Every package site coded by hand from our own designs, built ",
+      "href": "/web-design-south-africa",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        31642.45,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Click-to-WhatsApp ads WhatsApp is how South Africa does business. Meta campaigns that open",
+      "href": "/packages#more",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        31906.53,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Pretoria & Centurion Websites built in code for Pretoria and Centurion businesses, built f",
+      "href": "/web-design-pretoria",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        32170.61,
+        316.81,
+        204.88
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Johannesburg & East Rand Websites for Johannesburg, Sandton and East Rand businesses, buil",
+      "href": "/web-design-johannesburg",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        32407.49,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "AI SEO, South Africa Getting your facts into ChatGPT, Google AI Overviews and Perplexity a",
+      "href": "/ai-seo-south-africa",
+      "cls": "ledger-card ledger-card--link",
+      "rect": [
+        21.59,
+        32671.57,
+        316.81,
+        232.08
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "WEB DESIGN Visitors but No Enquiries? Where to Look Your site gets visits and the phone st",
+      "href": "/blog/website-visitors-no-enquiries",
+      "cls": "ledger-card ledger-card--post",
+      "rect": [
+        21.59,
+        33152.73,
+        316.81,
+        469.84
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "GUIDE What a Website Costs in South Africa Once-off quotes and monthly packages side by si",
+      "href": "/web-design-prices-south-africa",
+      "cls": "ledger-card ledger-card--post",
+      "rect": [
+        21.59,
+        33654.57,
+        316.81,
+        442.65
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "AI SEO What Is AI SEO? A Plain Guide What Google, OpenAI and Perplexity say they need, how",
+      "href": "/blog/what-is-ai-seo",
+      "cls": "ledger-card ledger-card--post",
+      "rect": [
+        21.59,
+        34129.22,
+        316.81,
+        418.35
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Read the blog →",
+      "href": "/blog/",
+      "cls": "ledger__btn",
+      "rect": [
+        21.59,
+        34583.57,
+        194.33,
+        45
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "See the packages",
+      "href": "/packages",
+      "cls": "hero__cta",
+      "rect": [
+        21.59,
+        34978.68,
+        204.32,
+        46.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "See our packages",
+      "href": "/packages",
+      "cls": "",
+      "rect": [
+        21.59,
+        35104.18,
+        143.37,
+        52.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Home",
+      "href": "/",
+      "cls": "",
+      "rect": [
+        15,
+        35542.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Packages",
+      "href": "/packages",
+      "cls": "",
+      "rect": [
+        15,
+        35587.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Blog",
+      "href": "/blog/",
+      "cls": "",
+      "rect": [
+        15,
+        35631.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Work",
+      "href": "/work",
+      "cls": "",
+      "rect": [
+        15,
+        35676.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "SEO Packages",
+      "href": "/seo",
+      "cls": "",
+      "rect": [
+        15,
+        35720.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "About",
+      "href": "/about",
+      "cls": "",
+      "rect": [
+        189,
+        35542.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Cognexa",
+      "href": "/cognexa",
+      "cls": "",
+      "rect": [
+        189,
+        35587.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Contact",
+      "href": "/contact",
+      "cls": "",
+      "rect": [
+        189,
+        35631.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "How We Work",
+      "href": "/how-we-work",
+      "cls": "",
+      "rect": [
+        189,
+        35676.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "FAQ",
+      "href": "/faq",
+      "cls": "",
+      "rect": [
+        189,
+        35720.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Web Design South Africa",
+      "href": "/web-design-south-africa",
+      "cls": "footer__sub",
+      "rect": [
+        15,
+        35812.57,
+        156,
+        63
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Web Design Pretoria",
+      "href": "/web-design-pretoria",
+      "cls": "footer__sub",
+      "rect": [
+        15,
+        35875.57,
+        156,
+        63
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "SEO South Africa",
+      "href": "/seo-south-africa",
+      "cls": "footer__sub",
+      "rect": [
+        15,
+        35938.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Web Design Johannesburg",
+      "href": "/web-design-johannesburg",
+      "cls": "footer__sub",
+      "rect": [
+        15,
+        35983.07,
+        156,
+        63
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "+27 66 241 2155",
+      "href": "tel:+27662412155",
+      "cls": "footer__sub",
+      "rect": [
+        15,
+        36046.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Blog",
+      "href": "/blog/",
+      "cls": "footer__sub",
+      "rect": [
+        189,
+        35812.57,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Web Design Prices",
+      "href": "/web-design-prices-south-africa",
+      "cls": "footer__sub",
+      "rect": [
+        189,
+        35857.07,
+        156,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Instagram",
+      "href": "https://www.instagram.com/positionxero",
+      "cls": "footer__sub",
+      "rect": [
+        189,
+        35901.57,
+        78.13,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Facebook",
+      "href": "https://www.facebook.com/profile.php?id=61596318826336",
+      "cls": "footer__sub",
+      "rect": [
+        189,
+        35946.07,
+        69.45,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "TikTok",
+      "href": "https://www.tiktok.com/@positionxero",
+      "cls": "footer__sub",
+      "rect": [
+        276.45,
+        35946.07,
+        52.09,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "LinkedIn",
+      "href": "https://www.linkedin.com/company/position-xero/",
+      "cls": "footer__sub",
+      "rect": [
+        189,
+        35990.57,
+        69.45,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Sortlist",
+      "href": "https://www.sortlist.com/agency/position-xero",
+      "cls": "footer__sub",
+      "rect": [
+        189,
+        36035.07,
+        69.45,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Contact",
+      "href": "/contact",
+      "cls": "footer__contact-btn",
+      "rect": [
+        15,
+        36124.57,
+        98.8,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Contact us",
+      "href": "/contact",
+      "cls": "footer__contact-btn",
+      "rect": [
+        135.8,
+        36124.57,
+        124,
+        44
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Privacy Policy",
+      "href": "/privacy",
+      "cls": "",
+      "rect": [
+        15,
+        36178.57,
+        117.6,
+        44.5
+      ],
+      "visible": true
+    },
+    {
+      "tag": "A",
+      "text": "Terms",
+      "href": "/terms",
+      "cls": "",
+      "rect": [
+        148.6,
+        36178.57,
+        42,
+        44.5
+      ],
+      "visible": true
+    }
+  ],
+  "media": [
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": false
+    },
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        16,
+        35.5,
+        22,
+        19
+      ],
+      "visible": false
+    },
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        155.04,
+        102.5,
+        12,
+        12
+      ],
+      "visible": false
+    },
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        18,
+        120,
+        200.88,
+        20.29
+      ],
+      "visible": false
+    },
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        18,
+        120,
+        239.76,
+        19.91
+      ],
+      "visible": false
+    },
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        239.65,
+        330.35,
+        32.4,
+        24.3
+      ],
+      "visible": false
+    },
+    {
+      "tag": "IMG",
+      "cls": "",
+      "alt": "Ronnie James Botes and Keegan Shane Haumann, co-founders of Position Xero",
+      "src": "/img/founders.jpg",
+      "rect": [
+        21.59,
+        22944.14,
+        316.81,
+        567.62
+      ],
+      "visible": true
+    },
+    {
+      "tag": "IMG",
+      "cls": "ledger-card__thumb",
+      "alt": "Two people in business shirts shaking hands in an office",
+      "src": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=420&fit=crop&q=80&auto=format",
+      "rect": [
+        22.59,
+        33153.73,
+        314.81,
+        165.27
+      ],
+      "visible": true
+    },
+    {
+      "tag": "IMG",
+      "cls": "ledger-card__thumb",
+      "alt": "A calculator, euro banknotes and printed bar charts on a desk",
+      "src": "https://images.unsplash.com/photo-1725258080098-727051947997?w=800&h=420&fit=crop&q=80&auto=format",
+      "rect": [
+        22.59,
+        33655.57,
+        314.81,
+        165.27
+      ],
+      "visible": true
+    },
+    {
+      "tag": "IMG",
+      "cls": "ledger-card__thumb",
+      "alt": "A laptop on a glass desk showing an analytics dashboard with charts",
+      "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=420&fit=crop&q=80&auto=format",
+      "rect": [
+        22.59,
+        34130.22,
+        314.81,
+        165.27
+      ],
+      "visible": true
+    },
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        180,
+        35373.84,
+        81.38,
+        70.73
+      ],
+      "visible": false
+    },
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        92.8,
+        36140.57,
+        12,
+        12
+      ],
+      "visible": false
+    },
+    {
+      "tag": "svg",
+      "cls": "",
+      "alt": null,
+      "src": null,
+      "rect": [
+        238.8,
+        36140.57,
+        12,
+        12
+      ],
+      "visible": false
+    }
+  ],
+  "headings": {
+    "h1": {
+      "text": "Web design and SEO for South African businesses",
+      "rect": [
+        21.59,
+        137.78,
+        316.8,
+        138.72
+      ],
+      "style": {
+        "font": "Archivo, \"Helvetica Neue\", Arial, sans-serif",
+        "size": "34px",
+        "weight": "700",
+        "line": "34.68px",
+        "tracking": "-0.68px",
+        "transform": "none",
+        "color": "rgb(242, 245, 247)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "rgb(242, 245, 247)",
+        "radius": "0px",
+        "padding": "0px",
+        "margin": "0px 0px 22px",
+        "display": "block",
+        "position": "static",
+        "zIndex": "auto",
+        "opacity": "1",
+        "overflow": "visible"
+      }
+    },
+    "h2": [
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "works-item__title",
+        "rect": [
+          21.59,
+          193,
+          121.59,
+          30
+        ],
+        "text": "Cognexa",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "works-item__title",
+        "rect": [
+          21.59,
+          193,
+          205.78,
+          30
+        ],
+        "text": "Tiny Homes SA",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "works-item__title",
+        "rect": [
+          21.59,
+          193,
+          184.06,
+          30
+        ],
+        "text": "Otaku Kulture",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "works-item__title",
+        "rect": [
+          21.59,
+          193,
+          162.16,
+          30
+        ],
+        "text": "Cajee Botes",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "works-item__title",
+        "rect": [
+          21.59,
+          193,
+          149.33,
+          30
+        ],
+        "text": "Vital Socks",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "works-item__title",
+        "rect": [
+          21.59,
+          193,
+          263.3,
+          30
+        ],
+        "text": "Austek Engineering",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "works-item__title",
+        "rect": [
+          21.59,
+          193,
+          156.04,
+          30
+        ],
+        "text": "Peak Leads",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "mv__heading",
+        "rect": [
+          18,
+          120,
+          324,
+          20.29
+        ],
+        "text": "Position zero POSITION ZERO",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "calc__title",
+        "rect": [
+          55.65,
+          158.57,
+          248.7,
+          41.8
+        ],
+        "text": "How much revenue are missed leads costing you?",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(16, 22, 28)",
+        "border": "rgb(16, 22, 28)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "mv__heading",
+        "rect": [
+          18,
+          120,
+          324,
+          19.91
+        ],
+        "text": "The first 90 days THE FIRST 90 DAYS",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "service-item__title",
+        "rect": [
+          21.59,
+          413.51,
+          316.8,
+          84
+        ],
+        "text": "Websites built for leads",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "service-item__title",
+        "rect": [
+          21.59,
+          334.76,
+          316.8,
+          84
+        ],
+        "text": "Search & AI visibility",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "cognexa__lead",
+        "rect": [
+          20,
+          269.82,
+          320,
+          34
+        ],
+        "text": "WHERE OUR AI SEARCH WORK COMES FROM",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(46, 230, 255)",
+        "border": "rgb(46, 230, 255)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "ledger__title",
+        "rect": [
+          21.59,
+          22371,
+          316.81,
+          56.16
+        ],
+        "text": "Founder-led, with open-book reporting",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "ledger__title",
+        "rect": [
+          21.59,
+          24941.34,
+          316.81,
+          56.16
+        ],
+        "text": "Where the leads go missing",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "ledger__title",
+        "rect": [
+          21.59,
+          26061.2,
+          316.81,
+          56.16
+        ],
+        "text": "The website and the search come first",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "ledger__title",
+        "rect": [
+          21.59,
+          28108.93,
+          316.81,
+          56.16
+        ],
+        "text": "Why businesses work with us",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "ledger__title",
+        "rect": [
+          21.59,
+          29128.71,
+          316.81,
+          28.08
+        ],
+        "text": "Up and running in 3 steps",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "ledger__title",
+        "rect": [
+          21.59,
+          30320.02,
+          316.81,
+          28.08
+        ],
+        "text": "Industries we serve",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "ledger__title",
+        "rect": [
+          21.59,
+          31097.1,
+          316.81,
+          28.08
+        ],
+        "text": "Where we work",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "ledger__title",
+        "rect": [
+          21.59,
+          33006.65,
+          316.81,
+          28.08
+        ],
+        "text": "Latest posts",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "cls": "",
+        "rect": [
+          21.59,
+          34788.57,
+          316.8,
+          59.36
+        ],
+        "text": "Your free website, built in code.",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      }
+    ],
+    "h3": [
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          25101.49,
+          262.81,
+          48.59
+        ],
+        "text": "\"Website looks great but doesn’t convert\"",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          25389.87,
+          262.81,
+          48.59
+        ],
+        "text": "\"Invisible on Google and AI search\"",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          25732.63,
+          262.81,
+          48.59
+        ],
+        "text": "\"Running ads but not getting leads\"",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          26345.36,
+          262.81,
+          48.59
+        ],
+        "text": "Web development & landing pages",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          26633.73,
+          262.81,
+          24.3
+        ],
+        "text": "AI & traditional SEO",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          26925.01,
+          262.81,
+          24.3
+        ],
+        "text": "LLM SEO",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          27161.89,
+          262.81,
+          24.3
+        ],
+        "text": "Something bigger",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          27398.77,
+          262.81,
+          24.3
+        ],
+        "text": "Google Ads",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          27662.85,
+          262.81,
+          24.3
+        ],
+        "text": "Meta Ads",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          28240.09,
+          262.81,
+          24.3
+        ],
+        "text": "Measured in leads and revenue",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          28558.55,
+          262.81,
+          24.3
+        ],
+        "text": "No lock-in contracts",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          28849.83,
+          262.81,
+          24.3
+        ],
+        "text": "Full transparency",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          29359.79,
+          262.81,
+          24.3
+        ],
+        "text": "Say hello on WhatsApp",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          29669.87,
+          262.81,
+          24.3
+        ],
+        "text": "Your plan, in writing",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          29979.95,
+          262.81,
+          24.3
+        ],
+        "text": "Live, then looked after",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          30507.95,
+          229.52,
+          24.3
+        ],
+        "text": "Service businesses & trades",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          30647.95,
+          166.99,
+          24.3
+        ],
+        "text": "Healthcare practices",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          30787.95,
+          107.86,
+          24.3
+        ],
+        "text": "Online stores",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          30927.95,
+          192.42,
+          24.3
+        ],
+        "text": "Industrial & engineering",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          31380.18,
+          262.81,
+          24.3
+        ],
+        "text": "SEO, South Africa",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          31671.45,
+          262.81,
+          24.3
+        ],
+        "text": "Web developers, South Africa",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          31935.53,
+          262.81,
+          24.3
+        ],
+        "text": "Click-to-WhatsApp ads",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          32199.61,
+          262.81,
+          24.3
+        ],
+        "text": "Pretoria & Centurion",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          32436.49,
+          262.81,
+          24.3
+        ],
+        "text": "Johannesburg & East Rand",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          32700.57,
+          262.81,
+          24.3
+        ],
+        "text": "AI SEO, South Africa",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          33374,
+          262.81,
+          48.59
+        ],
+        "text": "Visitors but No Enquiries? Where to Look",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          33875.84,
+          262.81,
+          48.59
+        ],
+        "text": "What a Website Costs in South Africa",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      },
+      {
+        "tag": "H3",
+        "id": null,
+        "cls": "ledger-card__title",
+        "rect": [
+          48.59,
+          34350.49,
+          262.81,
+          24.3
+        ],
+        "text": "What Is AI SEO? A Plain Guide",
+        "display": "block",
+        "position": "static",
+        "opacity": "1",
+        "visibility": "visible",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(242, 245, 247)",
+        "border": "rgb(242, 245, 247)"
+      }
+    ]
+  },
+  "canvas": [
+    {
+      "cls": "loading__canvas",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "attr": [
+        300,
+        150
+      ],
+      "pos": "static",
+      "z": "auto"
+    },
+    {
+      "cls": "",
+      "rect": [
+        0,
+        0,
+        360,
+        800
+      ],
+      "attr": [
+        360,
+        800
+      ],
+      "pos": "absolute",
+      "z": "auto"
+    },
+    {
+      "cls": "binary-trail",
+      "rect": [
+        0,
+        0,
+        360,
+        800
+      ],
+      "attr": [
+        360,
+        800
+      ],
+      "pos": "fixed",
+      "z": "5"
+    },
+    {
+      "cls": "outro__glow",
+      "rect": [
+        0,
+        34692.57,
+        360,
+        800
+      ],
+      "attr": [
+        180,
+        400
+      ],
+      "pos": "absolute",
+      "z": "auto"
+    },
+    {
+      "cls": "outro__lottie",
+      "rect": [
+        0,
+        34692.57,
+        360,
+        800
+      ],
+      "attr": [
+        180,
+        400
+      ],
+      "pos": "absolute",
+      "z": "auto"
+    }
+  ],
+  "bodyClasses": "js-enabled",
+  "viewportId": "mobile-small",
+  "viewportConfig": {
+    "width": 360,
+    "height": 800,
+    "dpr": 1,
+    "mobile": true
+  },
+  "capturedAt": "2026-12-29T21:38:44.113Z",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+}

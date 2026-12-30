@@ -1,0 +1,1725 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T22:13:58.145760+00:00",
+  "method": "Geometria absoluta em px por viewport; progressStart/End = posição / maxScroll * 100, limitado a 100. Faixas observedActiveProgress vêm de 201 amostras a 0.5% em desktop/mobile (limiar de opacidade > 0.05); viewports não primários não têm timeline de overlay a 0.5%.",
+  "chapters": [
+    {
+      "id": "kv",
+      "runwayClass": "runway runway--kv",
+      "label": "Abertura XERO / KV",
+      "visibleTextRoles": [
+        "marca POSITION XERO",
+        "kicker SPECIALISTS IN",
+        "headline Web design and SEO.",
+        "parágrafo de apoio",
+        "CTA See the packages",
+        "hint SCROLL TO EXPLORE",
+        "HUD NEWS (desktop)"
+      ],
+      "sceneDescription": "Ambiente quase preto (#05070A) com grade/corredor industrial, marca XERO gigante em blocos brancos e emblema X; luz fria azul/ciano, faíscas discretas e trilha binária em canvas fixo. No desktop há HUD de notícias no canto inferior direito.",
+      "cameraMotionDescription": "Aparente aproximação/atravessamento da parede tipográfica nos primeiros ~3%; a marca e o texto inicial dão lugar ao hero textual. FOV, distância e rig exatos: unknown.",
+      "objectMotionDescription": "Parede tipográfica, monograma e partículas binárias; movimento idle contínuo perceptível em capturas repetidas.",
+      "overlayTransitions": [
+        "0–0.5%: estado centrado kv-intro com headline e CTA.",
+        "0.5–3.5%: hero-layer textual à esquerda; scroll-hint e news-hud somem por volta de 1–1.5%.",
+        "3.5%+: hero ainda em fade até a seção seguinte."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe",
+        "keyboard-tab",
+        "skip-link"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-012",
+        "E-015",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 0,
+          "heightPx": 900,
+          "bottomPx": 900,
+          "progressStartRaw": 0.0,
+          "progressEndRaw": 2.88,
+          "progressStart": 0.0,
+          "progressEnd": 2.88
+        },
+        "desktop-small": {
+          "topPx": 0,
+          "heightPx": 720,
+          "bottomPx": 720,
+          "progressStartRaw": 0.0,
+          "progressEndRaw": 2.77,
+          "progressStart": 0.0,
+          "progressEnd": 2.77
+        },
+        "tablet": {
+          "topPx": 0,
+          "heightPx": 1024,
+          "bottomPx": 1024,
+          "progressStartRaw": 0.0,
+          "progressEndRaw": 2.71,
+          "progressStart": 0.0,
+          "progressEnd": 2.71
+        },
+        "mobile": {
+          "topPx": 0,
+          "heightPx": 844,
+          "bottomPx": 844,
+          "progressStartRaw": 0.0,
+          "progressEndRaw": 2.32,
+          "progressStart": 0.0,
+          "progressEnd": 2.32
+        },
+        "mobile-small": {
+          "topPx": 0,
+          "heightPx": 800,
+          "bottomPx": 800,
+          "progressStartRaw": 0.0,
+          "progressEndRaw": 2.25,
+          "progressStart": 0.0,
+          "progressEnd": 2.25
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "kv": [
+            [
+              0,
+              0.5
+            ]
+          ],
+          "hint": [
+            [
+              0,
+              1.5
+            ]
+          ],
+          "hud": [
+            [
+              0,
+              1
+            ]
+          ],
+          "rail": [
+            [
+              0.5,
+              67.5
+            ]
+          ],
+          "hero": [
+            [
+              0.5,
+              3.5
+            ]
+          ]
+        },
+        "mobile": {
+          "kv": [
+            [
+              0,
+              0
+            ]
+          ],
+          "hint": [
+            [
+              0,
+              1.5
+            ]
+          ],
+          "hud": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rail": [
+            [
+              0.5,
+              54.5
+            ]
+          ],
+          "hero": [
+            [
+              0.5,
+              2.5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "works-intro",
+      "runwayClass": "runway runway--works-intro",
+      "label": "Demanda / Stakes → início de Works",
+      "visibleTextRoles": [
+        "H1 Web design and SEO for South African businesses",
+        "subheadline para negócios sul-africanos",
+        "serviços WEB DEVELOPMENT / SEARCH & AI VISIBILITY / LEAD SYSTEMS",
+        "definição de position zero",
+        "CTA Your website built free: see the packages",
+        "3 frases de stakes + kicker POSITION ZERO IS WHERE THAT DECISION GETS MADE",
+        "SELECTED WORK"
+      ],
+      "sceneDescription": "Parede de tipografia WORKS repetida, grande X metálico/facetado e peças cromadas; luz azul-violeta com acentos âmbar. No fim do bloco surge um objeto metálico radial claro (leque de lâminas/prismas) que introduz os trabalhos.",
+      "cameraMotionDescription": "A câmera acompanha a mudança de escala do X e desloca o enquadramento para o objeto radial; câmera versus objeto não foi separado com precisão: inferred.",
+      "objectMotionDescription": "Letras WORKS, X facetado, lâminas metálicas e brilho especular; transição de estado escuro para a galeria.",
+      "overlayTransitions": [
+        "hero-layer ativo aproximadamente 0.5–3.5% (desktop) / 0.5–2.5% (mobile).",
+        "stakes-layer ~4.5–7.5% desktop / 3.5–6% mobile, com três linhas e kicker.",
+        "works-layer começa ~8% desktop / 6.5% mobile."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe",
+        "keyboard-tab"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-012",
+        "E-013",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 1000,
+          "heightPx": 2340,
+          "bottomPx": 3340,
+          "progressStartRaw": 3.2,
+          "progressEndRaw": 10.69,
+          "progressStart": 3.2,
+          "progressEnd": 10.69
+        },
+        "desktop-small": {
+          "topPx": 820,
+          "heightPx": 1872,
+          "bottomPx": 2692,
+          "progressStartRaw": 3.16,
+          "progressEndRaw": 10.37,
+          "progressStart": 3.16,
+          "progressEnd": 10.37
+        },
+        "tablet": {
+          "topPx": 1124,
+          "heightPx": 2662.4,
+          "bottomPx": 3786.4,
+          "progressStartRaw": 2.97,
+          "progressEndRaw": 10.01,
+          "progressStart": 2.97,
+          "progressEnd": 10.01
+        },
+        "mobile": {
+          "topPx": 944,
+          "heightPx": 2194.4,
+          "bottomPx": 3138.4,
+          "progressStartRaw": 2.6,
+          "progressEndRaw": 8.64,
+          "progressStart": 2.6,
+          "progressEnd": 8.64
+        },
+        "mobile-small": {
+          "topPx": 900,
+          "heightPx": 2080,
+          "bottomPx": 2980,
+          "progressStartRaw": 2.53,
+          "progressEndRaw": 8.39,
+          "progressStart": 2.53,
+          "progressEnd": 8.39
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "hero": [
+            [
+              0.5,
+              3.5
+            ]
+          ],
+          "stakes": [
+            [
+              4.5,
+              7.5
+            ]
+          ],
+          "works": [
+            [
+              8,
+              30.5
+            ]
+          ]
+        },
+        "mobile": {
+          "hero": [
+            [
+              0.5,
+              2.5
+            ]
+          ],
+          "stakes": [
+            [
+              3.5,
+              6
+            ]
+          ],
+          "works": [
+            [
+              6.5,
+              25
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "works",
+      "runwayClass": "runway runway--works",
+      "label": "Selected work / 7 projetos",
+      "visibleTextRoles": [
+        "rótulo de resultado por projeto",
+        "título/link do projeto",
+        "descrição",
+        "3 tags por projeto",
+        "link SELECTED WORK"
+      ],
+      "sceneDescription": "Galeria sequencial de sete peças visuais: Cognexa, Tiny Homes SA, Otaku Kulture, Cajee Botes, Vital Socks, Austek Engineering e Peak Leads. Cada projeto ocupa o fundo/3D com paleta e composição próprias; o texto fica à esquerda no desktop e sobre fundo escurecido no mobile.",
+      "cameraMotionDescription": "Painéis/imagens entram em sequência e deslizam pelo enquadramento; câmera e object motion não foram separados: unknown/inferred.",
+      "objectMotionDescription": "Sete painéis de projeto com rotação/inclinação, tipografia WORKS ao fundo e variação cromática por peça; overlay textual cruza em fade.",
+      "overlayTransitions": [
+        "works-layer ativo ~8–30.5% desktop / 6.5–25% mobile.",
+        "Itens 0–6 ativos em faixas consecutivas de ~2.5–3% cada (desktop) / ~2–2.5% (mobile).",
+        "SELECTED WORK permanece no canto inferior esquerdo durante a camada."
+      ],
+      "interactionIds": [
+        "works-item-link",
+        "selected-work-link",
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-013",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 3340,
+          "heightPx": 5670,
+          "bottomPx": 9010,
+          "progressStartRaw": 10.69,
+          "progressEndRaw": 28.83,
+          "progressStart": 10.69,
+          "progressEnd": 28.83
+        },
+        "desktop-small": {
+          "topPx": 2692,
+          "heightPx": 4536,
+          "bottomPx": 7228,
+          "progressStartRaw": 10.37,
+          "progressEndRaw": 27.86,
+          "progressStart": 10.37,
+          "progressEnd": 27.86
+        },
+        "tablet": {
+          "topPx": 3786.4,
+          "heightPx": 6451.16,
+          "bottomPx": 10237.56,
+          "progressStartRaw": 10.01,
+          "progressEndRaw": 27.06,
+          "progressStart": 10.01,
+          "progressEnd": 27.06
+        },
+        "mobile": {
+          "topPx": 3138.4,
+          "heightPx": 5317.16,
+          "bottomPx": 8455.56,
+          "progressStartRaw": 8.64,
+          "progressEndRaw": 23.28,
+          "progressStart": 8.64,
+          "progressEnd": 23.28
+        },
+        "mobile-small": {
+          "topPx": 2980,
+          "heightPx": 5040,
+          "bottomPx": 8020,
+          "progressStartRaw": 8.39,
+          "progressEndRaw": 22.57,
+          "progressStart": 8.39,
+          "progressEnd": 22.57
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "works": [
+            [
+              8,
+              30.5
+            ]
+          ],
+          "worksItems": [
+            [
+              [
+                9.5,
+                12.5
+              ]
+            ],
+            [
+              [
+                12,
+                15
+              ]
+            ],
+            [
+              [
+                14.5,
+                18
+              ]
+            ],
+            [
+              [
+                17.5,
+                20.5
+              ]
+            ],
+            [
+              [
+                20,
+                23
+              ]
+            ],
+            [
+              [
+                22.5,
+                25.5
+              ]
+            ],
+            [
+              [
+                25,
+                30.5
+              ]
+            ]
+          ]
+        },
+        "mobile": {
+          "works": [
+            [
+              6.5,
+              25
+            ]
+          ],
+          "worksItems": [
+            [
+              [
+                7.5,
+                10.5
+              ]
+            ],
+            [
+              [
+                10,
+                12.5
+              ]
+            ],
+            [
+              [
+                12,
+                14.5
+              ]
+            ],
+            [
+              [
+                14,
+                16.5
+              ]
+            ],
+            [
+              [
+                16,
+                18.5
+              ]
+            ],
+            [
+              [
+                18,
+                21
+              ]
+            ],
+            [
+              [
+                20.5,
+                25
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "works-outro",
+      "runwayClass": "runway runway--works-outro",
+      "label": "Transição X → Position Zero",
+      "visibleTextRoles": [
+        "continuação de SELECTED WORK",
+        "início de POSITION ZERO"
+      ],
+      "sceneDescription": "X monumental de lâminas/barras metálicas e diagonais, com luz âmbar/laranja e azul; em seguida uma cunha branca substitui o quadro escuro.",
+      "cameraMotionDescription": "Movimento de aproximação/rotação do X até o wipe branco; parâmetros exatos unknown.",
+      "objectMotionDescription": "Estrutura X, planos diagonais e varredura de luz; transição de alto contraste para o painel branco.",
+      "overlayTransitions": [
+        "works-layer até ~30.5% desktop / 25% mobile.",
+        "mission-layer começa ~30.5% desktop / 24.5% mobile e domina o branco em ~32–33%."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-013"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 9010,
+          "heightPx": 1260,
+          "bottomPx": 10270,
+          "progressStartRaw": 28.83,
+          "progressEndRaw": 32.87,
+          "progressStart": 28.83,
+          "progressEnd": 32.87
+        },
+        "desktop-small": {
+          "topPx": 7228,
+          "heightPx": 1008,
+          "bottomPx": 8236,
+          "progressStartRaw": 27.86,
+          "progressEndRaw": 31.74,
+          "progressStart": 27.86,
+          "progressEnd": 31.74
+        },
+        "tablet": {
+          "topPx": 10237.55,
+          "heightPx": 1433.59,
+          "bottomPx": 11671.14,
+          "progressStartRaw": 27.06,
+          "progressEndRaw": 30.85,
+          "progressStart": 27.06,
+          "progressEnd": 30.85
+        },
+        "mobile": {
+          "topPx": 8455.55,
+          "heightPx": 1181.59,
+          "bottomPx": 9637.14,
+          "progressStartRaw": 23.28,
+          "progressEndRaw": 26.54,
+          "progressStart": 23.28,
+          "progressEnd": 26.54
+        },
+        "mobile-small": {
+          "topPx": 8020,
+          "heightPx": 1120,
+          "bottomPx": 9140,
+          "progressStartRaw": 22.57,
+          "progressEndRaw": 25.72,
+          "progressStart": 22.57,
+          "progressEnd": 25.72
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "works": [
+            [
+              8,
+              30.5
+            ]
+          ],
+          "mission": [
+            [
+              30.5,
+              40
+            ]
+          ]
+        },
+        "mobile": {
+          "works": [
+            [
+              6.5,
+              25
+            ]
+          ],
+          "mission": [
+            [
+              24.5,
+              32.5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "mission-in",
+      "runwayClass": "runway runway--mission-in",
+      "label": "Position Zero — entrada branca",
+      "visibleTextRoles": [
+        "POSITION ZERO (wordmark)",
+        "transição de luz"
+      ],
+      "sceneDescription": "Painel branco do Position Zero em formação: cunha/ângulo escuro residual no topo e marcas de registro; a luz ambiente é branco-azulada.",
+      "cameraMotionDescription": "Sem corte de câmera distinto; a composição branca permanece fixa enquanto o conteúdo é revelado.",
+      "objectMotionDescription": "Camada branca com grade de pontos/marcas de registro e brilho ciano nas bordas.",
+      "overlayTransitions": [
+        "mission-layer já visível desde ~30.5% desktop / 24.5% mobile; branco consolidado no início desta runway."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-013"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 10270,
+          "heightPx": 900,
+          "bottomPx": 11170,
+          "progressStartRaw": 32.87,
+          "progressEndRaw": 35.75,
+          "progressStart": 32.87,
+          "progressEnd": 35.75
+        },
+        "desktop-small": {
+          "topPx": 8236,
+          "heightPx": 720,
+          "bottomPx": 8956,
+          "progressStartRaw": 31.74,
+          "progressEndRaw": 34.52,
+          "progressStart": 31.74,
+          "progressEnd": 34.52
+        },
+        "tablet": {
+          "topPx": 11671.15,
+          "heightPx": 1024,
+          "bottomPx": 12695.15,
+          "progressStartRaw": 30.85,
+          "progressEndRaw": 33.55,
+          "progressStart": 30.85,
+          "progressEnd": 33.55
+        },
+        "mobile": {
+          "topPx": 9637.15,
+          "heightPx": 844,
+          "bottomPx": 10481.15,
+          "progressStartRaw": 26.54,
+          "progressEndRaw": 28.86,
+          "progressStart": 26.54,
+          "progressEnd": 28.86
+        },
+        "mobile-small": {
+          "topPx": 9140,
+          "heightPx": 800,
+          "bottomPx": 9940,
+          "progressStartRaw": 25.72,
+          "progressEndRaw": 27.98,
+          "progressStart": 25.72,
+          "progressEnd": 27.98
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "mission": [
+            [
+              30.5,
+              40
+            ]
+          ]
+        },
+        "mobile": {
+          "mission": [
+            [
+              24.5,
+              32.5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "mission",
+      "runwayClass": "runway runway--mission",
+      "label": "Position Zero — proof statement",
+      "visibleTextRoles": [
+        "heading visual POSITION ZERO",
+        "03 Every enquiry is tracked.",
+        "02 Reports show cost per lead.",
+        "01 We judge the work by enquiries.",
+        "Position zero is the answer above the answers. That’s where we put service businesses."
+      ],
+      "sceneDescription": "Painel branco com grade pontilhada, cruzetas/marcas de registro e brilho ciano-azulado nas bordas; wordmark POSITION ZERO em SVG; três linhas numeradas à direita e frase em inglês no rodapé esquerdo.",
+      "cameraMotionDescription": "Estático/scrub vertical; a câmera não muda de forma evidente, mas a luz e a revelação das linhas acompanham o progresso.",
+      "objectMotionDescription": "Wordmark SVG, linhas de texto em Archivo 28.8px no desktop (15px no mobile), pontos e brilho de borda; a camada começa a sair quando a calculadora entra.",
+      "overlayTransitions": [
+        "mission-layer ativo ~30.5–40% desktop / 24.5–32.5% mobile.",
+        "Linhas 03/02/01 aparecem progressivamente; frase EN entra depois.",
+        "Saída em fade para o cartão da calculadora."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-012",
+        "E-013",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 11170,
+          "heightPx": 1890,
+          "bottomPx": 13060,
+          "progressStartRaw": 35.75,
+          "progressEndRaw": 41.79,
+          "progressStart": 35.75,
+          "progressEnd": 41.79
+        },
+        "desktop-small": {
+          "topPx": 8956,
+          "heightPx": 1512,
+          "bottomPx": 10468,
+          "progressStartRaw": 34.52,
+          "progressEndRaw": 40.34,
+          "progressStart": 34.52,
+          "progressEnd": 40.34
+        },
+        "tablet": {
+          "topPx": 12695.15,
+          "heightPx": 2150.4,
+          "bottomPx": 14845.55,
+          "progressStartRaw": 33.55,
+          "progressEndRaw": 39.23,
+          "progressStart": 33.55,
+          "progressEnd": 39.23
+        },
+        "mobile": {
+          "topPx": 10481.15,
+          "heightPx": 1772.4,
+          "bottomPx": 12253.55,
+          "progressStartRaw": 28.86,
+          "progressEndRaw": 33.74,
+          "progressStart": 28.86,
+          "progressEnd": 33.74
+        },
+        "mobile-small": {
+          "topPx": 9940,
+          "heightPx": 1680,
+          "bottomPx": 11620,
+          "progressStartRaw": 27.98,
+          "progressEndRaw": 32.7,
+          "progressStart": 27.98,
+          "progressEnd": 32.7
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "mission": [
+            [
+              30.5,
+              40
+            ]
+          ]
+        },
+        "mobile": {
+          "mission": [
+            [
+              24.5,
+              32.5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "calc",
+      "runwayClass": "runway runway--calc",
+      "label": "Calculadora de receita",
+      "visibleTextRoles": [
+        "FREE TOOL",
+        "How much revenue are missed leads costing you?",
+        "descrição da ferramenta",
+        "3 labels de slider",
+        "valores atuais",
+        "resultado anual",
+        "resultado mensal e clientes",
+        "nota aritmética",
+        "link how to count your enquiries",
+        "CTA Talk through your numbers →"
+      ],
+      "sceneDescription": "Cartão branco grande sobre campo de luz branco-azulada/ciano, com grade sutil e marcas de registro; texto escuro (#10161C/#46525C), sliders circulares e resultado anual em destaque.",
+      "cameraMotionDescription": "Overlay fixo; não há câmera 3D própria — o fundo claro permanece enquanto o cartão entra/sai em fade.",
+      "objectMotionDescription": "Três sliders HTML nativos estilizados, saídas formatadas em R$, total anual, subtítulo mensal e CTA laranja; layout muda para coluna no mobile.",
+      "overlayTransitions": [
+        "calc-layer ativo ~39.5–47.5% desktop / 32–38.5% mobile.",
+        "Entrada em fade junto ao fim de mission; saída em fade antes de First 90 days."
+      ],
+      "interactionIds": [
+        "calc-worth",
+        "calc-leads",
+        "calc-close",
+        "calc-keyboard",
+        "calc-note-link",
+        "calc-cta-link"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-012",
+        "E-013",
+        "E-015",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 13060,
+          "heightPx": 2340,
+          "bottomPx": 15400,
+          "progressStartRaw": 41.79,
+          "progressEndRaw": 49.28,
+          "progressStart": 41.79,
+          "progressEnd": 49.28
+        },
+        "desktop-small": {
+          "topPx": 10468,
+          "heightPx": 1872,
+          "bottomPx": 12340,
+          "progressStartRaw": 40.34,
+          "progressEndRaw": 47.56,
+          "progressStart": 40.34,
+          "progressEnd": 47.56
+        },
+        "tablet": {
+          "topPx": 14845.55,
+          "heightPx": 2662.4,
+          "bottomPx": 17507.95,
+          "progressStartRaw": 39.23,
+          "progressEndRaw": 46.27,
+          "progressStart": 39.23,
+          "progressEnd": 46.27
+        },
+        "mobile": {
+          "topPx": 12253.55,
+          "heightPx": 2194.4,
+          "bottomPx": 14447.95,
+          "progressStartRaw": 33.74,
+          "progressEndRaw": 39.78,
+          "progressStart": 33.74,
+          "progressEnd": 39.78
+        },
+        "mobile-small": {
+          "topPx": 11620,
+          "heightPx": 2080,
+          "bottomPx": 13700,
+          "progressStartRaw": 32.7,
+          "progressEndRaw": 38.56,
+          "progressStart": 32.7,
+          "progressEnd": 38.56
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "calc": [
+            [
+              39.5,
+              47.5
+            ]
+          ]
+        },
+        "mobile": {
+          "calc": [
+            [
+              32,
+              38.5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "vision",
+      "runwayClass": "runway runway--vision",
+      "label": "The first 90 days",
+      "visibleTextRoles": [
+        "THE FIRST 90 DAYS",
+        "01 / AUDIT + texto",
+        "02 / BUILD + texto",
+        "03 / COMPOUND + texto",
+        "Written down before you sign. No twelve-month lock-in."
+      ],
+      "sceneDescription": "Painel branco com wordmark THE FIRST 90 DAYS em SVG, cruzetas de registro, três colunas (Audit/Build/Compound) e linha final; luz ciano-esverdeada nas bordas.",
+      "cameraMotionDescription": "Estático; a saída dissolve em luz/bandas desfocadas.",
+      "objectMotionDescription": "Wordmark, três colunas de texto, marcas de registro e gradiente de luz; no mobile as colunas empilham.",
+      "overlayTransitions": [
+        "vision-layer ativo ~46.5–52.5% desktop / 38–42.5% mobile.",
+        "Saída em fade/lavagem clara; service-layer começa a surgir por volta de 52% desktop / 42% mobile."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-012",
+        "E-013",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 15400,
+          "heightPx": 1620,
+          "bottomPx": 17020,
+          "progressStartRaw": 49.28,
+          "progressEndRaw": 54.47,
+          "progressStart": 49.28,
+          "progressEnd": 54.47
+        },
+        "desktop-small": {
+          "topPx": 12340,
+          "heightPx": 1296,
+          "bottomPx": 13636,
+          "progressStartRaw": 47.56,
+          "progressEndRaw": 52.55,
+          "progressStart": 47.56,
+          "progressEnd": 52.55
+        },
+        "tablet": {
+          "topPx": 17507.95,
+          "heightPx": 1843.2,
+          "bottomPx": 19351.15,
+          "progressStartRaw": 46.27,
+          "progressEndRaw": 51.14,
+          "progressStart": 46.27,
+          "progressEnd": 51.14
+        },
+        "mobile": {
+          "topPx": 14447.95,
+          "heightPx": 1519.2,
+          "bottomPx": 15967.15,
+          "progressStartRaw": 39.78,
+          "progressEndRaw": 43.97,
+          "progressStart": 39.78,
+          "progressEnd": 43.97
+        },
+        "mobile-small": {
+          "topPx": 13700,
+          "heightPx": 1440,
+          "bottomPx": 15140,
+          "progressStartRaw": 38.56,
+          "progressEndRaw": 42.61,
+          "progressStart": 38.56,
+          "progressEnd": 42.61
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "vision": [
+            [
+              46.5,
+              52.5
+            ]
+          ]
+        },
+        "mobile": {
+          "vision": [
+            [
+              38,
+              42.5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "vision-out",
+      "runwayClass": "runway runway--vision-out",
+      "label": "Transição luminosa para serviços",
+      "visibleTextRoles": [
+        "transição visual sem texto principal"
+      ],
+      "sceneDescription": "Lavagem de luz branco-ciano com faixas/riscos desfocados no desktop (~55–56%) e campo verde-água no mobile (45%); em seguida o fundo volta ao escuro.",
+      "cameraMotionDescription": "Sem câmera de cena; transição de cor/luz e reorganização de camadas.",
+      "objectMotionDescription": "Brilho volumétrico/luzes lineares; não há objeto principal distinto.",
+      "overlayTransitions": [
+        "vision-layer até ~52.5% desktop / 42.5% mobile.",
+        "service-layer ensaia entrada em ~52–54% desktop / 42–46% mobile e consolida em ~58–59% / 46%."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-013"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 17020,
+          "heightPx": 1350,
+          "bottomPx": 18370,
+          "progressStartRaw": 54.47,
+          "progressEndRaw": 58.79,
+          "progressStart": 54.47,
+          "progressEnd": 58.79
+        },
+        "desktop-small": {
+          "topPx": 13636,
+          "heightPx": 1080,
+          "bottomPx": 14716,
+          "progressStartRaw": 52.55,
+          "progressEndRaw": 56.72,
+          "progressStart": 52.55,
+          "progressEnd": 56.72
+        },
+        "tablet": {
+          "topPx": 19351.14,
+          "heightPx": 1536,
+          "bottomPx": 20887.14,
+          "progressStartRaw": 51.14,
+          "progressEndRaw": 55.2,
+          "progressStart": 51.14,
+          "progressEnd": 55.2
+        },
+        "mobile": {
+          "topPx": 15967.14,
+          "heightPx": 1266,
+          "bottomPx": 17233.14,
+          "progressStartRaw": 43.97,
+          "progressEndRaw": 47.45,
+          "progressStart": 43.97,
+          "progressEnd": 47.45
+        },
+        "mobile-small": {
+          "topPx": 15140,
+          "heightPx": 1200,
+          "bottomPx": 16340,
+          "progressStartRaw": 42.61,
+          "progressEndRaw": 45.99,
+          "progressStart": 42.61,
+          "progressEnd": 45.99
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "vision": [
+            [
+              46.5,
+              52.5
+            ]
+          ],
+          "service": [
+            [
+              52,
+              54
+            ],
+            [
+              59,
+              77
+            ]
+          ]
+        },
+        "mobile": {
+          "vision": [
+            [
+              38,
+              42.5
+            ]
+          ],
+          "service": [
+            [
+              42,
+              62
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "service-in",
+      "runwayClass": "runway runway--service-in",
+      "label": "Serviços — entrada",
+      "visibleTextRoles": [
+        "HAND-BUILT (rótulo)",
+        "prévia visual de interface/código"
+      ],
+      "sceneDescription": "Fundo escuro retorna com grade/painéis de UI e lâminas 3D; rótulo HAND-BUILT e início do serviço 01.",
+      "cameraMotionDescription": "A câmera avança sobre painéis de interface; detalhes exatos unknown.",
+      "objectMotionDescription": "Painéis de UI/código flutuantes, linhas de grade e luz azul.",
+      "overlayTransitions": [
+        "service-layer ativo a partir de ~58–59% desktop / 46% mobile; item 01 definido em ~59.5% / 46.5%."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-013"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 18370,
+          "heightPx": 900,
+          "bottomPx": 19270,
+          "progressStartRaw": 58.79,
+          "progressEndRaw": 61.67,
+          "progressStart": 58.79,
+          "progressEnd": 61.67
+        },
+        "desktop-small": {
+          "topPx": 14716,
+          "heightPx": 720,
+          "bottomPx": 15436,
+          "progressStartRaw": 56.72,
+          "progressEndRaw": 59.49,
+          "progressStart": 56.72,
+          "progressEnd": 59.49
+        },
+        "tablet": {
+          "topPx": 20887.14,
+          "heightPx": 1024,
+          "bottomPx": 21911.14,
+          "progressStartRaw": 55.2,
+          "progressEndRaw": 57.91,
+          "progressStart": 55.2,
+          "progressEnd": 57.91
+        },
+        "mobile": {
+          "topPx": 17233.14,
+          "heightPx": 844,
+          "bottomPx": 18077.14,
+          "progressStartRaw": 47.45,
+          "progressEndRaw": 49.78,
+          "progressStart": 47.45,
+          "progressEnd": 49.78
+        },
+        "mobile-small": {
+          "topPx": 16340,
+          "heightPx": 800,
+          "bottomPx": 17140,
+          "progressStartRaw": 45.99,
+          "progressEndRaw": 48.24,
+          "progressStart": 45.99,
+          "progressEnd": 48.24
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "service": [
+            [
+              52,
+              54
+            ],
+            [
+              59,
+              77
+            ]
+          ]
+        },
+        "mobile": {
+          "service": [
+            [
+              42,
+              62
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "service",
+      "runwayClass": "runway runway--service",
+      "label": "Serviços 01/02 + transição azul",
+      "visibleTextRoles": [
+        "01 / WEB DEVELOPMENT — Websites built for leads",
+        "descrição e linha EN",
+        "02 / AI + TRADITIONAL SEO — Search & AI visibility",
+        "descrição e linha EN",
+        "numeral grande 02 / transição azul"
+      ],
+      "sceneDescription": "Dois blocos de serviço sobre composição escura com painéis de UI/código. Após o segundo bloco, o fundo vira azul profundo com numeral gigante 02 e transição para Cognexa.",
+      "cameraMotionDescription": "Painéis de serviço deslizam/avançam; após o item 02 a câmera parece mergulhar no painel azul.",
+      "objectMotionDescription": "Dois itens de serviço, ícones/rótulos em mono, títulos Archivo 43.2px (desktop)/40px (mobile), painéis de UI e grande numeral 02.",
+      "overlayTransitions": [
+        "service-layer ativo em ~52–54% e ~59–77% desktop; ~42–62% mobile.",
+        "Item 01: ~59.5–64% desktop / 46.5–52% mobile.",
+        "Item 02: ~64–68.5% desktop / 52–55.5% mobile.",
+        "Depois de ~68.5% desktop / 55.5% mobile, a camada permanece mostrando a transição azul até a entrada de Cognexa."
+      ],
+      "interactionIds": [
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-012",
+        "E-013",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 19270,
+          "heightPx": 4050,
+          "bottomPx": 23320,
+          "progressStartRaw": 61.67,
+          "progressEndRaw": 74.63,
+          "progressStart": 61.67,
+          "progressEnd": 74.63
+        },
+        "desktop-small": {
+          "topPx": 15436,
+          "heightPx": 3240,
+          "bottomPx": 18676,
+          "progressStartRaw": 59.49,
+          "progressEndRaw": 71.98,
+          "progressStart": 59.49,
+          "progressEnd": 71.98
+        },
+        "tablet": {
+          "topPx": 21911.14,
+          "heightPx": 4608,
+          "bottomPx": 26519.14,
+          "progressStartRaw": 57.91,
+          "progressEndRaw": 70.09,
+          "progressStart": 57.91,
+          "progressEnd": 70.09
+        },
+        "mobile": {
+          "topPx": 18077.14,
+          "heightPx": 3798,
+          "bottomPx": 21875.14,
+          "progressStartRaw": 49.78,
+          "progressEndRaw": 60.24,
+          "progressStart": 49.78,
+          "progressEnd": 60.24
+        },
+        "mobile-small": {
+          "topPx": 17140,
+          "heightPx": 3600,
+          "bottomPx": 20740,
+          "progressStartRaw": 48.24,
+          "progressEndRaw": 58.37,
+          "progressStart": 48.24,
+          "progressEnd": 58.37
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "service": [
+            [
+              52,
+              54
+            ],
+            [
+              59,
+              77
+            ]
+          ],
+          "serviceItems": [
+            [
+              [
+                59.5,
+                64
+              ]
+            ],
+            [
+              [
+                64,
+                68.5
+              ]
+            ]
+          ],
+          "rail": [
+            [
+              0.5,
+              67.5
+            ]
+          ]
+        },
+        "mobile": {
+          "service": [
+            [
+              42,
+              62
+            ]
+          ],
+          "serviceItems": [
+            [
+              [
+                46.5,
+                52
+              ]
+            ],
+            [
+              [
+                52,
+                55.5
+              ]
+            ]
+          ],
+          "rail": [
+            [
+              0.5,
+              54.5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "cognexa",
+      "runwayClass": "runway runway--cognexa",
+      "label": "Cognexa — AI search",
+      "visibleTextRoles": [
+        "WHERE OUR AI SEARCH WORK COMES FROM",
+        "wordmark Cognexa",
+        "texto sobre a empresa de IA",
+        "link cognexa.co.za",
+        "AUTOMATION / AI SEARCH OPTIMISATION / CUSTOM AI BUILDS"
+      ],
+      "sceneDescription": "Cartão escuro emoldurado por linhas finas e cruzetas nos cantos; kicker ciano, wordmark grande Cognexa com X, texto à esquerda e três rótulos em mono; depois fade para preto.",
+      "cameraMotionDescription": "Estático com parallax/scale sutil do wordmark; parâmetros unknown.",
+      "objectMotionDescription": "Moldura retangular, wordmark Cognexa, X, linhas de canto e texto; sem câmera 3D distinta.",
+      "overlayTransitions": [
+        "cognexa-layer ativo ~73–77% desktop / 59–62% mobile.",
+        "Fade para preto antes do ledger (~78% desktop / 63% mobile)."
+      ],
+      "interactionIds": [
+        "cognexa-link",
+        "cognexa-domain-link",
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-011",
+        "E-012",
+        "E-013",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 23320,
+          "heightPx": 1710,
+          "bottomPx": 25030,
+          "progressStartRaw": 74.63,
+          "progressEndRaw": 80.1,
+          "progressStart": 74.63,
+          "progressEnd": 80.1
+        },
+        "desktop-small": {
+          "topPx": 18676,
+          "heightPx": 1368,
+          "bottomPx": 20044,
+          "progressStartRaw": 71.98,
+          "progressEndRaw": 77.25,
+          "progressStart": 71.98,
+          "progressEnd": 77.25
+        },
+        "tablet": {
+          "topPx": 26519.14,
+          "heightPx": 1945.59,
+          "bottomPx": 28464.73,
+          "progressStartRaw": 70.09,
+          "progressEndRaw": 75.23,
+          "progressStart": 70.09,
+          "progressEnd": 75.23
+        },
+        "mobile": {
+          "topPx": 21875.14,
+          "heightPx": 1603.59,
+          "bottomPx": 23478.73,
+          "progressStartRaw": 60.24,
+          "progressEndRaw": 64.65,
+          "progressStart": 60.24,
+          "progressEnd": 64.65
+        },
+        "mobile-small": {
+          "topPx": 20740,
+          "heightPx": 1520,
+          "bottomPx": 22260,
+          "progressStartRaw": 58.37,
+          "progressEndRaw": 62.65,
+          "progressStart": 58.37,
+          "progressEnd": 62.65
+        }
+      },
+      "observedActiveProgress": {
+        "desktop": {
+          "cognexa": [
+            [
+              73,
+              77
+            ]
+          ]
+        },
+        "mobile": {
+          "cognexa": [
+            [
+              59,
+              62
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "ledger",
+      "runwayClass": "section.ledger",
+      "label": "Ledger estático escuro",
+      "visibleTextRoles": [
+        "Founder-led, with open-book reporting",
+        "Where the leads go missing",
+        "The website and the search come first",
+        "Why businesses work with us",
+        "Up and running in 3 steps",
+        "Industries we serve",
+        "Where we work",
+        "Latest posts"
+      ],
+      "sceneDescription": "Seções DOM em fluxo normal sobre #05070A, sem overlay 3D fixo: fundadores/estatísticas, problema, serviços, por que, processo, indústrias, mercados e blog. Imagens: retrato dos fundadores e três thumbnails de blog.",
+      "cameraMotionDescription": "Não se aplica — conteúdo em fluxo normal; o canvas WebGL permanece ao fundo, mas o ledger tem z-index próprio e fundo sólido.",
+      "objectMotionDescription": "Cards, grids, números, links, imagem de fundadores e thumbnails de artigos.",
+      "overlayTransitions": [
+        "Sem scrub de câmera; entradas por layout/scroll nativo do documento.",
+        "O ledger ocupa ~80–99% do scroll no desktop e ~65–98% no mobile."
+      ],
+      "interactionIds": [
+        "ledger-links",
+        "footer-links",
+        "scroll-wheel",
+        "touch-swipe"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-012",
+        "E-014",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 25030,
+          "heightPx": 5949.03,
+          "bottomPx": 30979.03,
+          "progressStartRaw": 80.1,
+          "progressEndRaw": 99.14,
+          "progressStart": 80.1,
+          "progressEnd": 99.14
+        },
+        "desktop-small": {
+          "topPx": 20044,
+          "heightPx": 5687.02,
+          "bottomPx": 25731.02,
+          "progressStartRaw": 77.25,
+          "progressEndRaw": 99.17,
+          "progressStart": 77.25,
+          "progressEnd": 99.17
+        },
+        "tablet": {
+          "topPx": 28464.73,
+          "heightPx": 8611.18,
+          "bottomPx": 37075.91,
+          "progressStartRaw": 75.23,
+          "progressEndRaw": 97.99,
+          "progressStart": 75.23,
+          "progressEnd": 97.99
+        },
+        "mobile": {
+          "topPx": 23478.73,
+          "heightPx": 12017.82,
+          "bottomPx": 35496.55,
+          "progressStartRaw": 64.65,
+          "progressEndRaw": 97.74,
+          "progressStart": 64.65,
+          "progressEnd": 97.74
+        },
+        "mobile-small": {
+          "topPx": 22260,
+          "heightPx": 12432.57,
+          "bottomPx": 34692.57,
+          "progressStartRaw": 62.65,
+          "progressEndRaw": 97.64,
+          "progressStart": 62.65,
+          "progressEnd": 97.64
+        }
+      },
+      "observedActiveProgress": null
+    },
+    {
+      "id": "outro",
+      "runwayClass": "div#outro.outro",
+      "label": "CTA final + X luminoso",
+      "visibleTextRoles": [
+        "Your free website, built in code.",
+        "We build it free, then from $49.90 a month…",
+        "CTA See the packages",
+        "telefone +27 66 241 2155",
+        "CENTURION, GAUTENG · WE REPLY WITHIN 24 HOURS"
+      ],
+      "sceneDescription": "CTA final alinhado à esquerda em fundo escuro; à direita, marca X luminosa com halo ciano/azul e reflexo no chão, em camadas canvas (outro__glow, outro__lottie) e SVG.",
+      "cameraMotionDescription": "Não se aplica — composição de saída em fluxo, com animação/glow contínuos.",
+      "objectMotionDescription": "Marca X, halo/glow, piso reflexivo e blocos de oferta; footer sobreposto na base do container.",
+      "overlayTransitions": [
+        "Entra no viewport perto do fim (~99.1% desktop / ~97.7% mobile; parte do conteúdo só aparece no scroll máximo).",
+        "O footer aparece na base do viewport final."
+      ],
+      "interactionIds": [
+        "outro-packages-link",
+        "outro-phone-link"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-012",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 30979.03,
+          "heightPx": 1170,
+          "bottomPx": 32149.03,
+          "progressStartRaw": 99.14,
+          "progressEndRaw": 102.88,
+          "progressStart": 99.14,
+          "progressEnd": 100
+        },
+        "desktop-small": {
+          "topPx": 25731.02,
+          "heightPx": 936,
+          "bottomPx": 26667.02,
+          "progressStartRaw": 99.17,
+          "progressEndRaw": 102.77,
+          "progressStart": 99.17,
+          "progressEnd": 100
+        },
+        "tablet": {
+          "topPx": 37075.91,
+          "heightPx": 1024,
+          "bottomPx": 38099.91,
+          "progressStartRaw": 97.99,
+          "progressEndRaw": 100.69,
+          "progressStart": 97.99,
+          "progressEnd": 100
+        },
+        "mobile": {
+          "topPx": 35496.55,
+          "heightPx": 844,
+          "bottomPx": 36340.55,
+          "progressStartRaw": 97.74,
+          "progressEndRaw": 100.07,
+          "progressStart": 97.74,
+          "progressEnd": 100
+        },
+        "mobile-small": {
+          "topPx": 34692.57,
+          "heightPx": 800,
+          "bottomPx": 35492.57,
+          "progressStartRaw": 97.64,
+          "progressEndRaw": 99.89,
+          "progressStart": 97.64,
+          "progressEnd": 99.89
+        }
+      },
+      "observedActiveProgress": null
+    },
+    {
+      "id": "footer",
+      "runwayClass": "footer.footer",
+      "label": "Footer",
+      "visibleTextRoles": [
+        "Home / Packages / Blog / Work / SEO Packages / About / Cognexa / Contact / How We Work / FAQ / Markets / Web Design South Africa / Web Design Pretoria / SEO South Africa / Web Design Johannesburg",
+        "telefone",
+        "Blog / Web Design Prices / Instagram / Facebook / TikTok / LinkedIn / Sortlist",
+        "Contact us / Privacy Policy / Terms",
+        "copyright 2026"
+      ],
+      "sceneDescription": "Rodapé escuro com colunas de links, contato, redes sociais e copyright; alinhamento muda de 4 colunas no desktop para blocos no mobile.",
+      "cameraMotionDescription": "Não se aplica.",
+      "objectMotionDescription": "Links, botões de contato, redes e texto legal.",
+      "overlayTransitions": [
+        "Visível apenas no viewport final (topo absoluto maior que maxScroll no desktop)."
+      ],
+      "interactionIds": [
+        "footer-links",
+        "footer-phone-link",
+        "footer-legal-links"
+      ],
+      "evidenceIds": [
+        "E-005",
+        "E-006",
+        "E-010",
+        "E-012",
+        "E-019"
+      ],
+      "confidence": {
+        "visual": "observed",
+        "camera": "inferred/unknown",
+        "overlay": "observed"
+      },
+      "viewports": {
+        "desktop": {
+          "topPx": 31847.53,
+          "heightPx": 301.5,
+          "bottomPx": 32149.03,
+          "progressStartRaw": 101.92,
+          "progressEndRaw": 102.88,
+          "progressStart": 100,
+          "progressEnd": 100
+        },
+        "desktop-small": {
+          "topPx": 26253.02,
+          "heightPx": 414,
+          "bottomPx": 26667.02,
+          "progressStartRaw": 101.18,
+          "progressEndRaw": 102.77,
+          "progressStart": 100,
+          "progressEnd": 100
+        },
+        "tablet": {
+          "topPx": 38099.91,
+          "heightPx": 761.8,
+          "bottomPx": 38861.71,
+          "progressStartRaw": 100.69,
+          "progressEndRaw": 102.71,
+          "progressStart": 100,
+          "progressEnd": 100
+        },
+        "mobile": {
+          "topPx": 36340.55,
+          "heightPx": 819.59,
+          "bottomPx": 37160.14,
+          "progressStartRaw": 100.07,
+          "progressEndRaw": 102.32,
+          "progressStart": 100,
+          "progressEnd": 100
+        },
+        "mobile-small": {
+          "topPx": 35492.57,
+          "heightPx": 838.09,
+          "bottomPx": 36330.66,
+          "progressStartRaw": 99.89,
+          "progressEndRaw": 102.25,
+          "progressStart": 99.89,
+          "progressEnd": 100
+        }
+      },
+      "observedActiveProgress": null
+    }
+  ]
+}

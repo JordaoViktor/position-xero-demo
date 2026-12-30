@@ -1,0 +1,367 @@
+[
+  {
+    "id": "desktop",
+    "ledgerGrid": {
+      "display": "grid",
+      "cols": "338.664px 338.664px 338.664px",
+      "rows": "309.766px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid6": {
+      "display": "grid",
+      "cols": "338.664px 338.664px 338.664px",
+      "rows": "229.578px 229.578px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid4": {
+      "display": "grid",
+      "cols": "246px 246px 246px 246px",
+      "rows": "108px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "stats": {
+      "display": "grid",
+      "cols": "249px 249px 249px 249px",
+      "rows": "90.2969px",
+      "gap": "28px",
+      "flexDir": "row"
+    },
+    "calcFields": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    },
+    "mvCols": {
+      "display": "grid",
+      "cols": "340px 340px 340px",
+      "rows": "142.5px",
+      "gap": "40px",
+      "flexDir": "row"
+    },
+    "footerTop": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "40px",
+      "flexDir": "row"
+    },
+    "serviceItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "worksItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "outro": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    }
+  },
+  {
+    "id": "desktop-small",
+    "ledgerGrid": {
+      "display": "grid",
+      "cols": "338.664px 338.664px 338.664px",
+      "rows": "309.766px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid6": {
+      "display": "grid",
+      "cols": "338.664px 338.664px 338.664px",
+      "rows": "229.578px 229.578px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid4": {
+      "display": "grid",
+      "cols": "246px 246px 246px 246px",
+      "rows": "108px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "stats": {
+      "display": "grid",
+      "cols": "249px 249px 249px 249px",
+      "rows": "90.2969px",
+      "gap": "28px",
+      "flexDir": "row"
+    },
+    "calcFields": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    },
+    "mvCols": {
+      "display": "grid",
+      "cols": "340px 340px 340px",
+      "rows": "142.5px",
+      "gap": "40px",
+      "flexDir": "row"
+    },
+    "footerTop": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "40px",
+      "flexDir": "row"
+    },
+    "serviceItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "worksItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "outro": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    }
+  },
+  {
+    "id": "tablet",
+    "ledgerGrid": {
+      "display": "grid",
+      "cols": "329.602px 329.602px",
+      "rows": "310.766px 283.57px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid6": {
+      "display": "grid",
+      "cols": "329.602px 329.602px",
+      "rows": "259.273px 204.883px 232.078px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid4": {
+      "display": "grid",
+      "cols": "329.602px 329.602px",
+      "rows": "108px 108px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "stats": {
+      "display": "grid",
+      "cols": "331.602px 331.602px",
+      "rows": "60.2969px 60.2969px",
+      "gap": "28px",
+      "flexDir": "row"
+    },
+    "calcFields": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    },
+    "mvCols": {
+      "display": "grid",
+      "cols": "691.195px",
+      "rows": "94.5px 94.5px 94.5px",
+      "gap": "24px",
+      "flexDir": "row"
+    },
+    "footerTop": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "34px",
+      "flexDir": "column"
+    },
+    "serviceItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "worksItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "outro": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    }
+  },
+  {
+    "id": "mobile",
+    "ledgerGrid": {
+      "display": "grid",
+      "cols": "343.203px",
+      "rows": "256.375px 286.469px 232.078px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid6": {
+      "display": "grid",
+      "cols": "343.203px",
+      "rows": "232.078px 232.078px 204.883px 204.883px 232.078px 204.883px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid4": {
+      "display": "grid",
+      "cols": "343.203px",
+      "rows": "108px 108px 108px 108px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "stats": {
+      "display": "grid",
+      "cols": "157.602px 157.602px",
+      "rows": "84.0938px 107.891px",
+      "gap": "28px",
+      "flexDir": "row"
+    },
+    "calcFields": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    },
+    "mvCols": {
+      "display": "grid",
+      "cols": "351px",
+      "rows": "120.75px 120.75px 120.75px",
+      "gap": "24px",
+      "flexDir": "row"
+    },
+    "footerTop": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "34px",
+      "flexDir": "column"
+    },
+    "serviceItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "worksItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "outro": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    }
+  },
+  {
+    "id": "mobile-small",
+    "ledgerGrid": {
+      "display": "grid",
+      "cols": "316.812px",
+      "rows": "256.375px 310.766px 283.57px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid6": {
+      "display": "grid",
+      "cols": "316.812px",
+      "rows": "256.375px 259.273px 204.883px 204.883px 232.078px 232.078px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "grid4": {
+      "display": "grid",
+      "cols": "316.812px",
+      "rows": "108px 108px 108px 108px",
+      "gap": "32px",
+      "flexDir": "row"
+    },
+    "stats": {
+      "display": "grid",
+      "cols": "144.406px 144.406px",
+      "rows": "84.0938px 107.891px",
+      "gap": "28px",
+      "flexDir": "row"
+    },
+    "calcFields": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    },
+    "mvCols": {
+      "display": "grid",
+      "cols": "324px",
+      "rows": "147px 120.75px 120.75px",
+      "gap": "24px",
+      "flexDir": "row"
+    },
+    "footerTop": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "34px",
+      "flexDir": "column"
+    },
+    "serviceItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "worksItem": {
+      "display": "flex",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "column"
+    },
+    "outro": {
+      "display": "block",
+      "cols": "none",
+      "rows": "none",
+      "gap": "normal",
+      "flexDir": "row"
+    }
+  }
+]

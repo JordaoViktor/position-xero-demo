@@ -1,0 +1,1177 @@
+{
+  "capturedAt": "2026-12-29T21:53:33.044Z",
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+  },
+  "smoothScroll": {
+    "programmatic": {
+      "requested": 5000,
+      "immediateY": 5000
+    },
+    "startY": 0,
+    "wheelDown": {
+      "deltaY": 600,
+      "firstKickoffAtMs": 31,
+      "finalY": 1200,
+      "samples": [
+        {
+          "t": 31,
+          "y": 59
+        },
+        {
+          "t": 33,
+          "y": 59
+        },
+        {
+          "t": 50,
+          "y": 167
+        },
+        {
+          "t": 101,
+          "y": 435
+        },
+        {
+          "t": 151,
+          "y": 634
+        },
+        {
+          "t": 201,
+          "y": 780
+        },
+        {
+          "t": 301,
+          "y": 970
+        },
+        {
+          "t": 402,
+          "y": 1073
+        },
+        {
+          "t": 601,
+          "y": 1162
+        },
+        {
+          "t": 801,
+          "y": 1189
+        },
+        {
+          "t": 1002,
+          "y": 1197
+        },
+        {
+          "t": 1302,
+          "y": 1200
+        },
+        {
+          "t": 1600,
+          "y": 1200
+        },
+        {
+          "t": 2001,
+          "y": 1200
+        },
+        {
+          "t": 2502,
+          "y": 1200
+        }
+      ],
+      "htmlClass": "js intro-seen px-cur px-usd px-cur-on lenis lenis-scrolling"
+    },
+    "wheelReverse": {
+      "deltaY": -800,
+      "firstKickoffAtMs": 35,
+      "finalY": 0,
+      "samples": [
+        {
+          "t": 35,
+          "y": 1142
+        },
+        {
+          "t": 51,
+          "y": 1038
+        },
+        {
+          "t": 101,
+          "y": 765
+        },
+        {
+          "t": 201,
+          "y": 420
+        },
+        {
+          "t": 301,
+          "y": 231
+        },
+        {
+          "t": 502,
+          "y": 70
+        },
+        {
+          "t": 801,
+          "y": 12
+        },
+        {
+          "t": 1202,
+          "y": 1
+        },
+        {
+          "t": 1601,
+          "y": 0
+        },
+        {
+          "t": 2001,
+          "y": 0
+        }
+      ]
+    },
+    "rapidWheel": {
+      "events": 8,
+      "deltaYEach": 800,
+      "intervalMs": 35,
+      "samples": [
+        {
+          "t": 532,
+          "y": 9179
+        },
+        {
+          "t": 534,
+          "y": 9179
+        },
+        {
+          "t": 535,
+          "y": 9179
+        },
+        {
+          "t": 1001,
+          "y": 12580
+        },
+        {
+          "t": 1501,
+          "y": 12789
+        },
+        {
+          "t": 2001,
+          "y": 12800
+        },
+        {
+          "t": 2502,
+          "y": 12993
+        },
+        {
+          "t": 3001,
+          "y": 13060
+        }
+      ]
+    }
+  },
+  "reverseScroll": {
+    "forward50": {
+      "y": 15400,
+      "docHeight": 32149,
+      "maxScroll": 31249,
+      "vw": 1440,
+      "vh": 900,
+      "layers": {
+        "mission": 0,
+        "vision": 1,
+        "service": 0,
+        "calc": 0,
+        "cognexa": 0
+      },
+      "htmlClass": "js intro-seen px-cur px-usd px-cur-on lenis lenis-scrolling"
+    },
+    "forward80": {
+      "y": 24999,
+      "docHeight": 32149,
+      "maxScroll": 31249,
+      "vw": 1440,
+      "vh": 900,
+      "layers": {
+        "mission": 0,
+        "vision": 0,
+        "service": 0,
+        "calc": 0,
+        "cognexa": 0
+      },
+      "htmlClass": "js intro-seen px-cur px-usd px-cur-on lenis"
+    },
+    "reverse50": {
+      "y": 15625,
+      "docHeight": 32149,
+      "maxScroll": 31249,
+      "vw": 1440,
+      "vh": 900,
+      "layers": {
+        "mission": 0,
+        "vision": 1,
+        "service": 0,
+        "calc": 0,
+        "cognexa": 0
+      },
+      "htmlClass": "js intro-seen px-cur px-usd px-cur-on lenis lenis-scrolling"
+    },
+    "parityAt50": true
+  },
+  "resize": {
+    "before": {
+      "y": 13067,
+      "docHeight": 32149,
+      "maxScroll": 31249,
+      "vw": 1440,
+      "vh": 900,
+      "layers": {
+        "mission": 0,
+        "vision": 0,
+        "service": 0,
+        "calc": 1,
+        "cognexa": 0
+      },
+      "htmlClass": "js intro-seen px-cur px-usd px-cur-on lenis lenis-scrolling"
+    },
+    "after": {
+      "y": 12917,
+      "docHeight": 26667,
+      "maxScroll": 25947,
+      "vw": 1280,
+      "vh": 720,
+      "layers": {
+        "mission": 0,
+        "vision": 0.997,
+        "service": 0.001,
+        "calc": 0,
+        "cognexa": 0
+      },
+      "htmlClass": "js intro-seen px-cur px-usd px-cur-on lenis lenis-scrolling"
+    },
+    "back": {
+      "y": 13059,
+      "docHeight": 32149,
+      "maxScroll": 31249,
+      "vw": 1440,
+      "vh": 900,
+      "layers": {
+        "mission": 0,
+        "vision": 0,
+        "service": 0,
+        "calc": 1,
+        "cognexa": 0
+      },
+      "htmlClass": "js intro-seen px-cur px-usd px-cur-on lenis lenis-scrolling"
+    }
+  },
+  "keyboard": {
+    "tabs": [
+      {
+        "tag": "A",
+        "text": "Skip to content",
+        "href": "#main",
+        "rect": [
+          16,
+          4,
+          140,
+          36
+        ],
+        "outline": [
+          "solid",
+          "2px",
+          "rgb(46, 230, 255)",
+          "3px"
+        ],
+        "shadow": "none",
+        "color": "rgb(5, 7, 10)",
+        "bg": "rgb(46, 230, 255)"
+      },
+      {
+        "tag": "A",
+        "text": "POSITION XERO",
+        "href": "/",
+        "rect": [
+          50,
+          51,
+          182,
+          19
+        ],
+        "outline": [
+          "solid",
+          "2px",
+          "rgb(46, 230, 255)",
+          "3px"
+        ],
+        "shadow": "none",
+        "color": "rgb(242, 245, 247)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "text": "PACKAGES",
+        "href": "/packages",
+        "rect": [
+          575,
+          53,
+          67,
+          15
+        ],
+        "outline": [
+          "solid",
+          "2px",
+          "rgb(46, 230, 255)",
+          "3px"
+        ],
+        "shadow": "none",
+        "color": "rgb(163, 174, 184)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "text": "BLOG",
+        "href": "/blog/",
+        "rect": [
+          670,
+          53,
+          33,
+          15
+        ],
+        "outline": [
+          "solid",
+          "2px",
+          "rgb(46, 230, 255)",
+          "3px"
+        ],
+        "shadow": "none",
+        "color": "rgb(163, 174, 184)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "text": "WORK",
+        "href": "/work",
+        "rect": [
+          731,
+          53,
+          33,
+          15
+        ],
+        "outline": [
+          "solid",
+          "2px",
+          "rgb(46, 230, 255)",
+          "3px"
+        ],
+        "shadow": "none",
+        "color": "rgb(163, 174, 184)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "text": "ABOUT",
+        "href": "/about",
+        "rect": [
+          792,
+          53,
+          42,
+          15
+        ],
+        "outline": [
+          "solid",
+          "2px",
+          "rgb(46, 230, 255)",
+          "3px"
+        ],
+        "shadow": "none",
+        "color": "rgb(163, 174, 184)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "text": "COGNEXA",
+        "href": "/cognexa",
+        "rect": [
+          862,
+          53,
+          59,
+          15
+        ],
+        "outline": [
+          "solid",
+          "2px",
+          "rgb(46, 230, 255)",
+          "3px"
+        ],
+        "shadow": "none",
+        "color": "rgb(163, 174, 184)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ]
+  },
+  "hover": {
+    "hover": {
+      "PACKAGES": [
+        {
+          "text": "PACKAGES",
+          "hover": true,
+          "color": "rgb(242, 245, 247)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "border": "rgb(242, 245, 247)",
+          "transform": "none"
+        }
+      ],
+      "WhatsApp us WhatsApp us": [
+        {
+          "text": "WhatsApp us WhatsApp us",
+          "hover": true,
+          "color": "rgb(5, 7, 10)",
+          "bg": "rgb(255, 106, 31)",
+          "border": "rgb(255, 106, 31)",
+          "transform": "none"
+        }
+      ]
+    },
+    "resting": [
+      {
+        "text": "PACKAGES",
+        "hover": false,
+        "color": "rgb(242, 245, 247)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "border": "rgb(242, 245, 247)",
+        "transform": "none"
+      },
+      {
+        "text": "WhatsApp us WhatsApp us",
+        "hover": false,
+        "color": "rgb(5, 7, 10)",
+        "bg": "rgb(255, 106, 31)",
+        "border": "rgb(255, 106, 31)",
+        "transform": "none"
+      }
+    ]
+  },
+  "calculator": {
+    "meta": {
+      "ranges": [
+        {
+          "id": "calc-worth",
+          "min": "250",
+          "max": "20000",
+          "step": "250",
+          "value": "2500",
+          "label": "What’s a new customer worth to you?"
+        },
+        {
+          "id": "calc-leads",
+          "min": "5",
+          "max": "100",
+          "step": "1",
+          "value": "30",
+          "label": "How many qualified leads a month?"
+        },
+        {
+          "id": "calc-close",
+          "min": "1",
+          "max": "50",
+          "step": "1",
+          "value": "15",
+          "label": "What share of those do you close?"
+        }
+      ],
+      "note": "This is arithmetic on the three numbers you set above (customer value × leads × close rate), not a projection of what we would deliver. If you don’t know your close rate yet, that’s the first thing worth measuring. See how to count your enquiries for realistic starting inputs.",
+      "ctaText": "Talk through your numbers →",
+      "visibleAt": {
+        "calcOpacity": "0.999426",
+        "scrollY": 13062
+      }
+    },
+    "cases": {
+      "default": {
+        "worth": "2500",
+        "leads": "30",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "30",
+        "closeOut": "15%",
+        "annual": "R135,000",
+        "monthly": "R11,250",
+        "customers": "4.5",
+        "resultSub": "R11,250/mo · 4.5 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "min": {
+        "worth": "250",
+        "leads": "5",
+        "close": "1",
+        "worthOut": "R250",
+        "leadsOut": "5",
+        "closeOut": "1%",
+        "annual": "R150",
+        "monthly": "R13",
+        "customers": "0.1",
+        "resultSub": "R13/mo · 0.1 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "max": {
+        "worth": "20000",
+        "leads": "100",
+        "close": "50",
+        "worthOut": "R20,000",
+        "leadsOut": "100",
+        "closeOut": "50%",
+        "annual": "R12,000,000",
+        "monthly": "R1,000,000",
+        "customers": "50",
+        "resultSub": "R1,000,000/mo · 50 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "intermediate": {
+        "worth": "4250",
+        "leads": "47",
+        "close": "23",
+        "worthOut": "R4,250",
+        "leadsOut": "47",
+        "closeOut": "23%",
+        "annual": "R551,310",
+        "monthly": "R45,943",
+        "customers": "11",
+        "resultSub": "R45,943/mo · 11 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "customerRounding10Plus": {
+        "worth": "2500",
+        "leads": "47",
+        "close": "23",
+        "worthOut": "R2,500",
+        "leadsOut": "47",
+        "closeOut": "23%",
+        "annual": "R324,300",
+        "monthly": "R27,025",
+        "customers": "11",
+        "resultSub": "R27,025/mo · 11 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "customerRoundingUnder10": {
+        "worth": "2500",
+        "leads": "33",
+        "close": "23",
+        "worthOut": "R2,500",
+        "leadsOut": "33",
+        "closeOut": "23%",
+        "annual": "R227,700",
+        "monthly": "R18,975",
+        "customers": "7.6",
+        "resultSub": "R18,975/mo · 7.6 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "customerRoundingBoundary": {
+        "worth": "2500",
+        "leads": "44",
+        "close": "23",
+        "worthOut": "R2,500",
+        "leadsOut": "44",
+        "closeOut": "23%",
+        "annual": "R303,600",
+        "monthly": "R25,300",
+        "customers": "10",
+        "resultSub": "R25,300/mo · 10 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      }
+    },
+    "keyboard": {
+      "focused": {
+        "worth": "2500",
+        "leads": "30",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "30",
+        "closeOut": "15%",
+        "annual": "R135,000",
+        "monthly": "R11,250",
+        "customers": "4.5",
+        "resultSub": "R11,250/mo · 4.5 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "arrowRight": {
+        "worth": "2500",
+        "leads": "31",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "31",
+        "closeOut": "15%",
+        "annual": "R139,500",
+        "monthly": "R11,625",
+        "customers": "4.6",
+        "resultSub": "R11,625/mo · 4.6 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "end": {
+        "worth": "2500",
+        "leads": "100",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "100",
+        "closeOut": "15%",
+        "annual": "R450,000",
+        "monthly": "R37,500",
+        "customers": "15",
+        "resultSub": "R37,500/mo · 15 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "home": {
+        "worth": "2500",
+        "leads": "5",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "5",
+        "closeOut": "15%",
+        "annual": "R22,500",
+        "monthly": "R1,875",
+        "customers": "0.8",
+        "resultSub": "R1,875/mo · 0.8 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      },
+      "arrowLeftAtMin": {
+        "worth": "2500",
+        "leads": "5",
+        "close": "15",
+        "worthOut": "R2,500",
+        "leadsOut": "5",
+        "closeOut": "15%",
+        "annual": "R22,500",
+        "monthly": "R1,875",
+        "customers": "0.8",
+        "resultSub": "R1,875/mo · 0.8 new customers/mo",
+        "calcOpacity": 1,
+        "scrollY": 13060
+      }
+    }
+  },
+  "touch": {
+    "swipeDistancePx": 400,
+    "samples": [
+      {
+        "touchY": 600,
+        "y": 0
+      },
+      {
+        "touchY": 550,
+        "y": 35
+      },
+      {
+        "touchY": 500,
+        "y": 85
+      },
+      {
+        "touchY": 450,
+        "y": 135
+      },
+      {
+        "touchY": 400,
+        "y": 185
+      },
+      {
+        "touchY": 350,
+        "y": 235
+      },
+      {
+        "touchY": 300,
+        "y": 285
+      },
+      {
+        "touchY": 250,
+        "y": 335
+      }
+    ],
+    "afterRelease": [
+      {
+        "wait": 50,
+        "y": 385
+      },
+      {
+        "wait": 200,
+        "y": 385
+      },
+      {
+        "wait": 500,
+        "y": 385
+      },
+      {
+        "wait": 900,
+        "y": 385
+      }
+    ]
+  },
+  "mobileMenu": {
+    "before": {
+      "y": 0,
+      "cls": "side-menu",
+      "visibility": "hidden",
+      "opacity": "1",
+      "ariaExpanded": "false",
+      "ariaLabel": "Open menu",
+      "bodyOverflow": "visible",
+      "active": "BODY",
+      "links": [
+        {
+          "text": "",
+          "href": "/"
+        },
+        {
+          "text": "",
+          "href": "/packages"
+        },
+        {
+          "text": "",
+          "href": "/how-we-work"
+        },
+        {
+          "text": "",
+          "href": "/web-design-south-africa"
+        },
+        {
+          "text": "",
+          "href": "/seo-south-africa"
+        },
+        {
+          "text": "",
+          "href": "/packages#more"
+        },
+        {
+          "text": "",
+          "href": "/packages#more"
+        },
+        {
+          "text": "",
+          "href": "/blog/"
+        },
+        {
+          "text": "",
+          "href": "/work"
+        },
+        {
+          "text": "",
+          "href": "/about"
+        },
+        {
+          "text": "",
+          "href": "/cognexa"
+        },
+        {
+          "text": "",
+          "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business."
+        },
+        {
+          "text": "",
+          "href": "/blog/"
+        },
+        {
+          "text": "",
+          "href": "https://www.instagram.com/positionxero"
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/profile.php?id=61596318826336"
+        },
+        {
+          "text": "",
+          "href": "https://www.tiktok.com/@positionxero"
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/company/position-xero/"
+        }
+      ]
+    },
+    "open": {
+      "y": 0,
+      "cls": "side-menu",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaExpanded": "true",
+      "ariaLabel": "Close menu",
+      "bodyOverflow": "hidden",
+      "active": "BODY",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Packages",
+          "href": "/packages"
+        },
+        {
+          "text": "How we work",
+          "href": "/how-we-work"
+        },
+        {
+          "text": "Web Development",
+          "href": "/web-design-south-africa"
+        },
+        {
+          "text": "SEO",
+          "href": "/seo-south-africa"
+        },
+        {
+          "text": "Something more?",
+          "href": "/packages#more"
+        },
+        {
+          "text": "Ads",
+          "href": "/packages#more"
+        },
+        {
+          "text": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "text": "Work",
+          "href": "/work"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Cognexa",
+          "href": "/cognexa"
+        },
+        {
+          "text": "WhatsApp us",
+          "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business."
+        },
+        {
+          "text": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "text": "Instagram",
+          "href": "https://www.instagram.com/positionxero"
+        },
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/profile.php?id=61596318826336"
+        },
+        {
+          "text": "TikTok",
+          "href": "https://www.tiktok.com/@positionxero"
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/company/position-xero/"
+        }
+      ]
+    },
+    "afterWheel": {
+      "y": 0,
+      "cls": "side-menu",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaExpanded": "true",
+      "ariaLabel": "Close menu",
+      "bodyOverflow": "hidden",
+      "active": "BODY",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Packages",
+          "href": "/packages"
+        },
+        {
+          "text": "How we work",
+          "href": "/how-we-work"
+        },
+        {
+          "text": "Web Development",
+          "href": "/web-design-south-africa"
+        },
+        {
+          "text": "SEO",
+          "href": "/seo-south-africa"
+        },
+        {
+          "text": "Something more?",
+          "href": "/packages#more"
+        },
+        {
+          "text": "Ads",
+          "href": "/packages#more"
+        },
+        {
+          "text": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "text": "Work",
+          "href": "/work"
+        },
+        {
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "text": "Cognexa",
+          "href": "/cognexa"
+        },
+        {
+          "text": "WhatsApp us",
+          "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business."
+        },
+        {
+          "text": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "text": "Instagram",
+          "href": "https://www.instagram.com/positionxero"
+        },
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/profile.php?id=61596318826336"
+        },
+        {
+          "text": "TikTok",
+          "href": "https://www.tiktok.com/@positionxero"
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/company/position-xero/"
+        }
+      ]
+    },
+    "afterEscape": {
+      "y": 0,
+      "cls": "side-menu",
+      "visibility": "hidden",
+      "opacity": "1",
+      "ariaExpanded": "false",
+      "ariaLabel": "Open menu",
+      "bodyOverflow": "visible",
+      "active": "BODY",
+      "links": [
+        {
+          "text": "",
+          "href": "/"
+        },
+        {
+          "text": "",
+          "href": "/packages"
+        },
+        {
+          "text": "",
+          "href": "/how-we-work"
+        },
+        {
+          "text": "",
+          "href": "/web-design-south-africa"
+        },
+        {
+          "text": "",
+          "href": "/seo-south-africa"
+        },
+        {
+          "text": "",
+          "href": "/packages#more"
+        },
+        {
+          "text": "",
+          "href": "/packages#more"
+        },
+        {
+          "text": "",
+          "href": "/blog/"
+        },
+        {
+          "text": "",
+          "href": "/work"
+        },
+        {
+          "text": "",
+          "href": "/about"
+        },
+        {
+          "text": "",
+          "href": "/cognexa"
+        },
+        {
+          "text": "",
+          "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business."
+        },
+        {
+          "text": "",
+          "href": "/blog/"
+        },
+        {
+          "text": "",
+          "href": "https://www.instagram.com/positionxero"
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/profile.php?id=61596318826336"
+        },
+        {
+          "text": "",
+          "href": "https://www.tiktok.com/@positionxero"
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/company/position-xero/"
+        }
+      ]
+    },
+    "afterButtonClose": {
+      "y": 0,
+      "cls": "side-menu",
+      "visibility": "hidden",
+      "opacity": "1",
+      "ariaExpanded": "false",
+      "ariaLabel": "Open menu",
+      "bodyOverflow": "visible",
+      "active": "BODY",
+      "links": [
+        {
+          "text": "",
+          "href": "/"
+        },
+        {
+          "text": "",
+          "href": "/packages"
+        },
+        {
+          "text": "",
+          "href": "/how-we-work"
+        },
+        {
+          "text": "",
+          "href": "/web-design-south-africa"
+        },
+        {
+          "text": "",
+          "href": "/seo-south-africa"
+        },
+        {
+          "text": "",
+          "href": "/packages#more"
+        },
+        {
+          "text": "",
+          "href": "/packages#more"
+        },
+        {
+          "text": "",
+          "href": "/blog/"
+        },
+        {
+          "text": "",
+          "href": "/work"
+        },
+        {
+          "text": "",
+          "href": "/about"
+        },
+        {
+          "text": "",
+          "href": "/cognexa"
+        },
+        {
+          "text": "",
+          "href": "https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business."
+        },
+        {
+          "text": "",
+          "href": "/blog/"
+        },
+        {
+          "text": "",
+          "href": "https://www.instagram.com/positionxero"
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/profile.php?id=61596318826336"
+        },
+        {
+          "text": "",
+          "href": "https://www.tiktok.com/@positionxero"
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/company/position-xero/"
+        }
+      ]
+    }
+  },
+  "loader": {
+    "events": [
+      {
+        "t": 811,
+        "ready": "interactive",
+        "loader": true,
+        "vis": "visible",
+        "op": 1,
+        "aria": "true",
+        "html": "js intro-seen px-cur px-usd px-cur-on lenis",
+        "canvases": 5,
+        "fonts": "loaded"
+      },
+      {
+        "t": 914,
+        "ready": "complete",
+        "loader": true,
+        "vis": "visible",
+        "op": 0.42,
+        "aria": "true",
+        "html": "js intro-seen px-cur px-usd px-cur-on lenis",
+        "canvases": 5,
+        "fonts": "loaded"
+      },
+      {
+        "t": 1016,
+        "ready": "complete",
+        "loader": true,
+        "vis": "visible",
+        "op": 0.08,
+        "aria": "true",
+        "html": "js intro-seen px-cur px-usd px-cur-on lenis",
+        "canvases": 5,
+        "fonts": "loaded"
+      },
+      {
+        "t": 1118,
+        "ready": "complete",
+        "loader": true,
+        "vis": "visible",
+        "op": 0,
+        "aria": "true",
+        "html": "js intro-seen px-cur px-usd px-cur-on lenis",
+        "canvases": 5,
+        "fonts": "loaded"
+      },
+      {
+        "t": 1220,
+        "ready": "complete",
+        "loader": true,
+        "vis": "hidden",
+        "op": 0,
+        "aria": "true",
+        "html": "js intro-seen px-cur px-usd px-cur-on lenis",
+        "canvases": 5,
+        "fonts": "loaded"
+      }
+    ],
+    "hiddenAtMs": 1220
+  },
+  "errors": [],
+  "measurementNotes": [
+    "smoothScroll and calculator were re-measured in a fresh page in research/measurements/input-mechanics.json to avoid Lenis internal scroll target interference from prior interaction probes."
+  ]
+}

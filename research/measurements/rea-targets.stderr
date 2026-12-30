@@ -1,0 +1,1 @@
+npm warn Unknown user config "always-auth" (//mylucy-211125748327.d.codeartifact.us-east-1.amazonaws.com/npm/Lucy/:always-auth). This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
