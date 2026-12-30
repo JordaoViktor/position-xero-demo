@@ -10,6 +10,8 @@ const FIN_COUNT = 14;
 const FIN_RADIUS = 1.56;
 const RING_RADIUS = 1.04;
 const RING_TUBE = 0.028;
+const ROOT_SCALE = 0.92;
+const RING_SPIN_BASE = 0;
 
 function mulberry32(seed) {
   let a = seed >>> 0;
@@ -145,20 +147,24 @@ export function createIntroScene({ reducedMotion = false } = {}) {
     const dt = Number.isFinite(delta) && delta > 0 ? Math.min(delta, 0.1) : 0;
     const targetLocal = introLocalFromState(state);
 
-    const ease = 1 - Math.exp(-dt * 3.2);
-    local += (targetLocal - local) * ease;
+    if (dt > 0) {
+      const ease = 1 - Math.exp(-dt * 3.2);
+      local += (targetLocal - local) * ease;
+    } else {
+      local = targetLocal;
+    }
 
     const l = local * local * (3 - 2 * local);
     const breathe = Math.sin(t * 0.62);
 
-    group.rotation.y = t * 0.14 * motionScale - l * 0.62;
-    group.rotation.x = Math.sin(t * 0.37) * 0.045 * motionScale + l * 0.05;
-    group.rotation.z = Math.cos(t * 0.29) * 0.03 * motionScale;
-    group.scale.setScalar(1 - l * 0.13);
-    group.position.y = breathe * 0.035 * motionScale - l * 0.16;
+    group.rotation.y = t * 0.12 * motionScale - l * 0.5;
+    group.rotation.x = Math.sin(t * 0.37) * 0.04 * motionScale + l * 0.05;
+    group.rotation.z = Math.sin(t * 0.29) * 0.025 * motionScale;
+    group.scale.setScalar(ROOT_SCALE * (1 - 0.06 * l));
+    group.position.y = breathe * 0.03 * motionScale - l * 0.14;
 
-    ring.rotation.z = t * 0.22 * motionScale;
-    lightsHolder.rotation.y = -t * 0.3 * motionScale;
+    ring.rotation.z = RING_SPIN_BASE + t * 0.12 * motionScale;
+    lightsHolder.rotation.y = -t * 0.26 * motionScale;
   };
 
   const dispose = () => {

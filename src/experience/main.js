@@ -7,6 +7,8 @@ import { gsap } from 'gsap';
 import { CHAPTERS, chapterStateAt } from './timeline.js';
 import { createScroll } from './scroll.js';
 import { createStage } from './renderer.js';
+import { mountCalculator } from './ui/calculator.js';
+import { getCurrency } from '../lib/prefs.js';
 
 const HTML = document.documentElement;
 const BODY = document.body;
@@ -24,6 +26,7 @@ const sections = [...document.querySelectorAll('.exp-chapter[data-chapter]')];
 
 let stage = null;
 let scroll = null;
+let calculator = null;
 let state = chapterStateAt(0);
 let mode = still ? 'still' : (reducedMotionQuery.matches ? 'static' : 'motion');
 let destroyed = false;
@@ -146,6 +149,7 @@ function destroy() {
   gsap.ticker.remove(onTick);
   if (scroll) { scroll.destroy(); scroll = null; }
   if (stage) { stage.dispose(); stage = null; }
+  if (calculator) { calculator.destroy(); calculator = null; }
   window.removeEventListener('resize', onResize);
   document.removeEventListener('click', onAnchorClick);
   reducedMotionQuery.removeEventListener('change', onReducedMotionChange);
@@ -156,6 +160,15 @@ function init() {
   BODY.dataset.experienceReady = 'false';
 
   initStage();
+
+  const calculatorHost = document.getElementById('exp-calculator');
+  if (calculatorHost) {
+    try {
+      calculator = mountCalculator(calculatorHost, { currency: getCurrency() });
+    } catch (error) {
+      console.warn('[experience] Calculator could not mount.', error);
+    }
+  }
 
   scroll = createScroll({
     track,

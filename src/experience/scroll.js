@@ -1,7 +1,7 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { clamp01 } from './timeline.js';
+import { chapterById, clamp01 } from './timeline.js';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -31,6 +31,14 @@ export function createScroll({ root = document, track, reducedMotion = false, st
     const docEl = doc.documentElement;
     if (!docEl) return 0;
     return Math.max(0, docEl.scrollHeight - (win.innerHeight || 0));
+  };
+
+  const progressToY = (value) => {
+    const p = clamp01(value);
+    if (trigger && Number.isFinite(trigger.start) && Number.isFinite(trigger.end) && trigger.end > trigger.start) {
+      return trigger.start + p * (trigger.end - trigger.start);
+    }
+    return p * maxScrollY();
   };
 
   if (track && typeof ScrollTrigger.create === 'function') {
@@ -86,7 +94,7 @@ export function createScroll({ root = document, track, reducedMotion = false, st
     setProgress(value, { immediate = true } = {}) {
       if (destroyed) return;
       const v = clamp01(value);
-      const y = v * maxScrollY();
+      const y = progressToY(v);
 
       if (lenis) {
         lenis.scrollTo(y, { immediate, force: true });
@@ -100,13 +108,16 @@ export function createScroll({ root = document, track, reducedMotion = false, st
 
     scrollToChapter(id) {
       if (destroyed) return false;
-      const el = findChapterElement(id);
-      if (!el) return false;
+      const chapter = chapterById(id);
+      if (!chapter) return false;
+
+      const progress = id === 'intro' ? 0 : chapter.start + Math.min(0.01, (chapter.end - chapter.start) / 4);
+      const y = progressToY(progress);
 
       if (lenis) {
-        lenis.scrollTo(el, { duration: 1.1 });
-      } else if (typeof el.scrollIntoView === 'function') {
-        el.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+        lenis.scrollTo(y, { duration: 1.1 });
+      } else if (typeof win.scrollTo === 'function') {
+        win.scrollTo({ top: y, behavior: reducedMotion ? 'auto' : 'smooth' });
       }
       return true;
     },
