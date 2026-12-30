@@ -30,7 +30,9 @@ export function demoNote(text = 'Recruitment demo · no real transactions') {
   return `<p class="demo-note" role="note">${esc(text)}</p>`;
 }
 
-const WA = 'https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.';
+function brandMark() {
+  return `<svg class="brand-x" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><circle cx="16" cy="14.5" r="10" stroke="currentColor" stroke-width="1.3"/><ellipse cx="16" cy="14.5" rx="12" ry="4.6" stroke="currentColor" stroke-width="1" stroke-opacity="0.6" transform="rotate(-28 16 14.5)"/><circle cx="22.75" cy="7.6" r="2" fill="#56DFFF"/><path d="M16 24.5v4" stroke="#FF8A45" stroke-width="1.5" stroke-linecap="round"/></svg>`;
+}
 
 export function header({ active = '', variant = '' } = {}) {
   const nav = [
@@ -45,7 +47,7 @@ export function header({ active = '', variant = '' } = {}) {
   <header class="site-header${variant === 'home' ? ' site-header--home' : ''}" data-site-header>
     <div class="wrap header-bar">
       <a class="brand" href="/home" aria-label="Position Xero demo home">
-        <svg class="brand-x" viewBox="0 0 100 88" aria-hidden="true"><polygon points="0,0 30,0 50,30 70,0 100,0 65,44 100,88 70,88 50,58 30,88 0,88 35,44" fill="currentColor"/></svg>
+        ${brandMark()}
         <span>POSITION&nbsp;XERO</span>
       </a>
       <nav class="desktop-nav" aria-label="Primary">
@@ -60,7 +62,7 @@ export function header({ active = '', variant = '' } = {}) {
       </nav>
       <div class="header-actions">
         <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">${icon('moon')}<span class="theme-label">Dark</span></button>
-        ${ext(WA, `${icon('wa')}<span>WhatsApp</span>`, 'btn btn-primary btn-sm')}
+        <a class="btn btn-primary btn-sm" href="/contact">${icon('phone')}<span>Contact</span></a>
         <button class="menu-toggle icon-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">${icon('menu')}</button>
       </div>
     </div>
@@ -71,7 +73,7 @@ export function header({ active = '', variant = '' } = {}) {
       </nav>
       <div class="mobile-menu-foot">
         <button class="btn btn-ghost btn-sm theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">${icon('moon')}<span class="theme-label">Dark mode</span></button>
-        ${ext(WA, `${icon('wa')}<span>WhatsApp us (demo)</span>`, 'btn btn-primary btn-sm')}
+        <a class="btn btn-primary btn-sm" href="/contact">${icon('phone')}<span>Contact (demo)</span></a>
       </div>
     </div>
   </header>`;
@@ -82,8 +84,8 @@ export function footer() {
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <a class="brand footer-logo" href="/home"><svg class="brand-x" viewBox="0 0 100 88" aria-hidden="true"><polygon points="0,0 30,0 50,30 70,0 100,0 65,44 100,88 70,88 50,58 30,88 0,88 35,44" fill="currentColor"/></svg><span>POSITION&nbsp;XERO</span></a>
-        <p>Fast coded websites, local SEO and AI search visibility for South African service businesses.</p>
+        <a class="brand footer-logo" href="/home">${brandMark()}<span>POSITION&nbsp;XERO</span></a>
+        <p>A fictional recruitment demo: coded websites, local SEO and AI search visibility for South African service businesses.</p>
         <p class="footer-demo">Recruitment demo · no real transactions</p>
       </div>
       <div class="footer-col"><h2>Explore</h2><a href="/home">Home</a><a href="/experience">Immersive showcase</a><a href="/packages">Website packages</a><a href="/work">Our work</a><a href="/about">About</a><a href="/contact">Contact</a></div>
@@ -91,7 +93,7 @@ export function footer() {
       <div class="footer-col"><h2>Resources</h2><a href="/how-we-work">How we work</a><a href="/faq">FAQ</a><a href="/blog/">Blog</a><a href="/website-cost-calculator-south-africa">Cost calculator</a><a href="/get-started">Onboarding brief</a><a href="/careers">Careers</a><a href="/seo">SEO packages</a></div>
       <div class="footer-col"><h2>Small print</h2><a href="/subscription-agreement">Subscription agreement</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/free-website-vs-website-builder">Builder vs coded guide</a><a href="/web-design-prices-south-africa">Web design prices</a></div>
     </div>
-    <div class="wrap footer-bottom"><span>© 2026 Position Xero · Centurion, Gauteng — local demo</span><span>Not the official website. No data is sent.</span></div>
+    <div class="wrap footer-bottom"><span>© 2026 Position Xero · South Africa — fictional demo</span><span>Not the official website. No data is sent.</span></div>
   </footer>`;
 }
 
@@ -139,7 +141,7 @@ export function planCard(plan, { billing = 'monthly', currency = 'ZAR', compact 
   <article class="plan-card${plan.recommended ? ' is-recommended' : ''}${selected ? ' is-selected' : ''}${compact ? ' plan-card--compact' : ''}">
     <div class="plan-head"><h3>${esc(plan.name)}</h3>${plan.recommended ? '<span class="pill">Recommended</span>' : ''}</div>
     <p class="plan-price"><strong>${formatMoney(amount, currency)}</strong><span>/${bill === 'yearly' ? 'year' : 'month'}</span></p>
-    <p class="plan-micro">${bill === 'yearly' ? '11 months · one month free' : `Observed monthly equivalent · ${formatMoney(originalMonthly, currency)}/month`}</p>
+    <p class="plan-micro">${bill === 'yearly' ? '11 months · one month free' : `Illustrative monthly equivalent · ${formatMoney(originalMonthly, currency)}/month`}</p>
     <p class="plan-summary">${esc(plan.summary)}</p>
     <ul class="tick-list">${plan.features.slice(0, compact ? 4 : plan.features.length).map((f) => `<li>${icon('check')}<span>${esc(f)}</span></li>`).join('')}</ul>
     <a class="btn btn-${selected ? 'primary' : 'ghost'} btn-full" href="${esc(href)}">Choose ${esc(plan.name)} ${icon('arrow')}</a>
@@ -159,7 +161,7 @@ export function breadcrumbs(items) {
 }
 
 export function finalCta({ title = 'Ready for your website?', text = 'Send us your business name and what you do. We take it from there.', primary = ['/packages', 'See the packages'], secondary = ['/contact', 'Contact us'] } = {}) {
-  return `<section class="final-cta band-navy"><div class="wrap final-grid"><div><p class="eyebrow">Next step</p><h2>${esc(title)}</h2><p>${esc(text)}</p></div><div class="final-actions"><a class="btn btn-yellow" href="${primary[0]}">${esc(primary[1])} ${icon('arrow')}</a><a class="btn btn-outline-light" href="${secondary[0]}">${esc(secondary[1])}</a>${ext(WA, `${icon('wa')}<span>WhatsApp us (demo)</span>`, 'btn btn-outline-light')}</div></div></section>`;
+  return `<section class="final-cta band-navy"><div class="wrap final-grid"><div><p class="eyebrow">Next step</p><h2>${esc(title)}</h2><p>${esc(text)}</p></div><div class="final-actions"><a class="btn btn-yellow" href="${primary[0]}">${esc(primary[1])} ${icon('arrow')}</a><a class="btn btn-outline-light" href="${secondary[0]}">${esc(secondary[1])}</a><a class="btn btn-outline-light" href="/contact">${icon('phone')}<span>Contact preview</span></a></div></div></section>`;
 }
 
 export function outcomeControl(name = 'outcome', value = 'success') {

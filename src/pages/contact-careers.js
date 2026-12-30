@@ -2,9 +2,7 @@ import { validateContact, validateCareer, fileIsPreviewableImage, formatBytes } 
 import { PLAN_LIST, formatMoney } from '../lib/pricing.js';
 import { submitMockForm } from '../lib/demo-service.js';
 import { CONTACT_INTERESTS, CONTACT_BUDGETS, CAREERS } from '../content-pages.js';
-import { esc, icon, ext, pageHero, sectionBlock, finalCta, field, errorSummary } from '../ui.js';
-
-const WA = 'https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.';
+import { esc, icon, pageHero, sectionBlock, finalCta, field, errorSummary } from '../ui.js';
 
 export const DEMO_CONTACT = {
   firstName: 'Alex', lastName: 'Example', email: 'alex@example.test', phone: '+27 00 000 0000',
@@ -19,13 +17,13 @@ export function renderContact(ctx = {}) {
   const currency = ctx.currency || 'ZAR';
   const fromPrice = formatMoney(PLAN_LIST[0].monthly[currency], currency);
   const body = `
-  ${pageHero({ eyebrow: 'Contact', klass: 'contact-hero', crumbs: [['/home', 'Home'], ['/contact', 'Contact']], title: 'Talk to us about your website', lede: `WhatsApp is the quickest way to reach us. Send your business name and what you do, and we’ll tell you which package fits. Your website is built free, then from ${esc(fromPrice)} a month, and it goes live within 7 days of us getting your details.`,
-    actions: `${ext(WA, `${icon('wa')}<span>WhatsApp +27 66 241 2155</span>`, 'btn btn-yellow')}${ext('tel:+27662412155', 'Call +27 66 241 2155', 'btn btn-ghost')}` }) }
+  ${pageHero({ eyebrow: 'Contact', klass: 'contact-hero', crumbs: [['/home', 'Home'], ['/contact', 'Contact']], title: 'Talk to us about your website', lede: `Use the demo form below. Send your business name and what you do, and we’ll show which package fits. Your website is built free, then from ${esc(fromPrice)} a month, and it goes live within 7 days of us getting your details.`,
+    actions: `<a class="btn btn-yellow" href="#contact-form">Use the demo form ${icon('arrow')}</a><a class="btn btn-ghost" href="/packages">See demo packages</a>` }) }
   <section class="section band-paper contact-page"><div class="wrap contact-grid">
     <div id="contact-form-wrap">
       <div class="form-card">
         <div class="form-card-head"><div><p class="eyebrow">Prefer a form?</p><h2>Fill this in and we’ll reply within 24 hours</h2></div><button type="button" class="btn btn-ghost btn-sm" id="fill-contact-demo">Fill synthetic demo details</button></div>
-        <p class="form-card-sub">On WhatsApp or by email — in a real service. This local demo validates and confirms only in your browser.</p>
+        <p class="form-card-sub">In a real service this would send an enquiry. This local demo validates and confirms only in your browser.</p>
         <p class="inline-notice">Recruitment demo: the form never emails, messages or stores anything on a server.</p>
         <form id="contact-form" novalidate>
           <div class="form-row two">
@@ -34,7 +32,7 @@ export function renderContact(ctx = {}) {
           </div>
           <div class="form-row two">
             ${field({ id: 'ct-email', name: 'email', label: 'Email', type: 'email', required: true, value: DEMO_CONTACT.email, autocomplete: 'email' })}
-            ${field({ id: 'ct-phone', name: 'phone', label: 'Phone or WhatsApp', type: 'tel', required: true, value: DEMO_CONTACT.phone, autocomplete: 'tel' })}
+            ${field({ id: 'ct-phone', name: 'phone', label: 'Phone or messaging number', type: 'tel', required: true, value: DEMO_CONTACT.phone, autocomplete: 'tel' })}
           </div>
           <div class="form-row two">
             ${field({ id: 'ct-business', name: 'business', label: 'Business name', required: true, value: DEMO_CONTACT.business, autocomplete: 'organization' })}
@@ -56,14 +54,15 @@ export function renderContact(ctx = {}) {
     <aside class="contact-aside">
       <div class="contact-card"><p class="eyebrow">What happens next</p><ol class="simple-list"><li><strong>We read your note</strong><span>In a real service we would reply within one business day.</span></li><li><strong>A short conversation</strong><span>We clarify your services, customers and timeline.</span></li><li><strong>A clear recommendation</strong><span>A package or a tailored quote with no pressure.</span></li></ol></div>
       <div class="contact-card"><p class="eyebrow">Other channels · demo guard</p>
-        <ul class="channel-list"><li>${ext(WA, `${icon('wa')}<span>WhatsApp</span>`, 'channel-link')}<small>Synthetic message preview; opens nothing without confirmation.</small></li><li>${ext('https://wa.me/27662412155', `${icon('wa')}<span>WhatsApp without prefill</span>`, 'channel-link')}<small>Safe preview of the same demo destination.</small></li><li>${ext('tel:+27662412155', `${icon('phone')}<span>+27 66 241 2155</span>`, 'channel-link')}<small>Telephone calls are never placed by this demo.</small></li><li>${ext('mailto:hello@positionxero.com', 'hello@positionxero.com', 'channel-link')}<small>Email clients are never opened without confirmation.</small></li></ul>
+        <ul class="channel-list"><li class="channel-link">${icon('wa')}<span>Demo WhatsApp · +27 00 000 0000 — synthetic preview, nothing is opened</span></li><li class="channel-link">${icon('phone')}<span>Demo phone · +27 00 000 0000 — no calls are placed</span></li><li class="channel-link"><span>Demo email · hello@demo.example — no mail client is opened</span></li><li class="channel-link"><span>Demo social · @positionxero.demo — illustrative handle</span></li></ul>
+        <p class="micro-note">Synthetic channels shown for interface demonstration only; this rebuild has no outbound contact links.</p>
       </div>
-      <div class="contact-card"><p class="eyebrow">Where we are</p><h3>Centurion, Gauteng</h3><p>Serving service businesses across South Africa, with local pages for Pretoria, Centurion and Johannesburg.</p><p class="micro-note">Public location reference. No map or geolocation script is loaded.</p></div>
+      <div class="contact-card"><p class="eyebrow">Where we are (demo)</p><h3>Fictional studio · South Africa</h3><p>Pretoria, Centurion and Johannesburg are used as demo market context. No map, geolocation or real office address is included.</p></div>
     </aside>
   </div></section>
   ${finalCta({ title: 'Rather start with the numbers?', text: 'Compare the four packages or estimate a custom build. Every step stays local.' })}
   `;
-  return { title: 'Contact Position Xero — demo form and safe external previews', description: 'Demo contact form and safe external CTA previews for Position Xero.', body };
+  return { title: 'Contact Position Xero — demo form and synthetic channel previews', description: 'Demo contact form and synthetic channel examples for Position Xero.', body };
 }
 
 export function mountContact(root, ctx) {
@@ -115,19 +114,19 @@ export function mountContact(root, ctx) {
 export function renderCareers() {
   const o = CAREERS.overview;
   const body = `
-  ${pageHero({ eyebrow: o.eyebrow, klass: 'careers-hero', crumbs: [['/home', 'Home'], ['/careers', 'Careers']], title: o.title, lede: o.lede, actions: `<a class="btn btn-primary" href="#open-roles">See open roles ${icon('arrow')}</a><a class="btn btn-ghost" href="/about">About the team ${icon('arrow')}</a>` }) }
-  ${sectionBlock({ label: 'Life at the studio', title: 'Small team, real ownership', className: 'careers-intro', body: `<div class="three-col">${o.sections.map((s, i) => `<article class="stack-card"><span class="promise-num">0${i + 1}</span><h3>${esc(s.heading)}</h3><p>${esc(s.text)}</p></article>`).join('')}</div>` }) }
-  ${sectionBlock({ id: 'open-roles', label: 'Open roles', title: 'Three roles open right now', band: 'navy', className: 'roles-section', body: `<div class="role-grid">${CAREERS.roles.map((r, i) => `<article class="role-card"><span class="promise-num">0${i + 1}</span><p class="eyebrow">${esc(r.type)}</p><h3><a href="${esc(r.path)}">${esc(r.title)}</a></h3><p>${esc(r.summary)}</p><a class="btn btn-yellow btn-sm" href="${esc(r.path)}">View role &amp; apply ${icon('arrow')}</a></article>`).join('')}</div>` }) }
-  ${sectionBlock({ label: 'How we hire', title: 'A short, human process', className: 'hiring-steps', body: `<div class="promise-grid">${[
-    ['You apply', 'Send a short note and the detail relevant to the role. There is no twelve-field corporate portal.'],
-    ['A person reads it', 'Your application is read by a founder, not filtered only by keyword software.'],
-    ['A short intro call', 'We discuss the work, your experience and what you want from the role.'],
-    ['A practical session', 'A focused, paid or time-boxed conversation about real work. No unpaid multi-day take-home.'],
+  ${pageHero({ eyebrow: o.eyebrow, klass: 'careers-hero', crumbs: [['/home', 'Home'], ['/careers', 'Careers']], title: o.title, lede: o.lede, actions: `<a class="btn btn-primary" href="#open-roles">See demo roles ${icon('arrow')}</a><a class="btn btn-ghost" href="/about">About the demo studio ${icon('arrow')}</a>` }) }
+  ${sectionBlock({ label: 'Life at the fictional studio', title: 'Small fictional team, illustrative ownership', className: 'careers-intro', body: `<div class="three-col">${o.sections.map((s, i) => `<article class="stack-card"><span class="promise-num">0${i + 1}</span><h3>${esc(s.heading)}</h3><p>${esc(s.text)}</p></article>`).join('')}</div>` }) }
+  ${sectionBlock({ id: 'open-roles', label: 'Open roles', title: 'Three fictional demo roles', intro: 'Fictional demo roles only — no application, CV or e-mail is sent from this local build.', band: 'navy', className: 'roles-section', body: `<div class="role-grid">${CAREERS.roles.map((r, i) => `<article class="role-card"><span class="promise-num">0${i + 1}</span><p class="eyebrow">${esc(r.type)}</p><h3><a href="${esc(r.path)}">${esc(r.title)}</a></h3><p>${esc(r.summary)}</p><a class="btn btn-yellow btn-sm" href="${esc(r.path)}">View demo role ${icon('arrow')}</a></article>`).join('')}</div>` }) }
+  ${sectionBlock({ label: 'How the demo hiring flow works', title: 'A simulated local process, end to end', className: 'hiring-steps', body: `<div class="promise-grid">${[
+    ['You complete the local form', 'Add synthetic details only. Nothing leaves this browser and no e-mail is sent.'],
+    ['A person would read it', 'In a real process a founder reads applications; in this demo no reviewer receives anything.'],
+    ['A short intro call', 'The real flow would discuss the work and your experience; here it is only described.'],
+    ['A practical session', 'The real flow would use a focused, paid or time-boxed exercise on relevant work. No unpaid multi-day take-home.'],
   ].map(([h, p], i) => `<article class="promise-card"><span class="promise-num">0${i + 1}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('')}</div>` }) }
-  ${sectionBlock({ label: 'Before you apply', title: 'What to include', className: 'careers-prep', body: `<div class="two-col-copy"><p>Tell us which role you are interested in, one or two examples of relevant work and the part of the job that made you apply. A short portfolio, GitHub profile or case study link is enough.</p><p>Applications on this demo are simulated locally. Do not upload a real CV or enter confidential information; the mock form accepts synthetic details only.</p></div>` }) }
-  ${finalCta({ title: 'Don’t see your role?', text: 'Send a demo enquiry about working together. Real hiring is handled outside this local demonstration.' })}
+  ${sectionBlock({ label: 'Before you apply', title: 'What to include', className: 'careers-prep', body: `<div class="two-col-copy"><p>Tell us which role you are interested in, one or two examples of relevant work and the part of the job that made you apply. A short portfolio or case study link is enough.</p><p>Applications on this demo are simulated locally. Do not upload a real CV or enter confidential information; the mock form accepts synthetic details only. These are fictional demo roles and no e-mail or application is sent.</p></div>` }) }
+  ${finalCta({ title: 'Don’t see your role?', text: 'Careers here are fictional demo roles. Use the contact preview for general demo questions; no applications or e-mails are sent.' })}
   `;
-  return { title: 'Careers at Position Xero — remote roles', description: 'Demo careers overview and remote roles at Position Xero.', body };
+  return { title: 'Careers at Position Xero — fictional demo roles', description: 'Demo careers overview and fictional remote roles at Position Xero.', body };
 }
 
 export function renderCareerRole(path) {
@@ -136,16 +135,16 @@ export function renderCareerRole(path) {
   const body = `
   ${pageHero({ eyebrow: 'Careers · Open role', klass: 'career-role-hero', crumbs: [['/home', 'Home'], ['/careers', 'Careers'], [path, role.title]], title: role.title, lede: role.summary, actions: `<a class="btn btn-primary" href="#apply-form-wrap">Apply for this role ${icon('arrow')}</a><a class="btn btn-ghost" href="/careers">All roles ${icon('arrow')}</a>` }) }
   <section class="section band-paper job-page"><div class="wrap job-layout">
-    <div class="job-body">${role.sections.map((s, i) => `<section class="job-section"><p class="eyebrow">${String(i + 1).padStart(2, '0')}</p><h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p></section>`).join('')}<div class="inline-notice">Role information is an authored demo summary based on public job-page topics. This is not a live vacancy guarantee.</div></div>
-    <aside class="job-aside"><p class="eyebrow">Role snapshot</p><dl><div><dt>Type</dt><dd>${esc(role.type)}</dd></div><div><dt>Location</dt><dd>Remote, South Africa-friendly hours</dd></div><div><dt>Hiring</dt><dd>Founder-led, practical session</dd></div></dl></aside>
+    <div class="job-body">${role.sections.map((s, i) => `<section class="job-section"><p class="eyebrow">${String(i + 1).padStart(2, '0')}</p><h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p></section>`).join('')}<div class="inline-notice">This is a fictional demo role written for this demonstration. No e-mail, CV or application is sent anywhere; the form below is a local simulation. It is not a live vacancy.</div></div>
+    <aside class="job-aside"><p class="eyebrow">Role snapshot</p><dl><div><dt>Type</dt><dd>${esc(role.type)}</dd></div><div><dt>Location</dt><dd>Remote · fictional demo</dd></div><div><dt>Hiring</dt><dd>Simulated local form only</dd></div></dl></aside>
   </div></section>
   <section class="section band-white apply-section" id="apply"><div class="wrap narrow">
     <div class="form-card" id="apply-form-wrap">
-      <div class="form-card-head"><div><p class="eyebrow">Apply for this role</p><h2>${esc(role.title)}</h2></div><button type="button" class="btn btn-ghost btn-sm" id="fill-career-demo">Fill synthetic demo details</button></div>
-      <div class="inline-notice">Recruitment demo — no CV is uploaded and no application is sent. Use synthetic details only.</div>
+      <div class="form-card-head"><div><p class="eyebrow">Demo application</p><h2>${esc(role.title)}</h2></div><button type="button" class="btn btn-ghost btn-sm" id="fill-career-demo">Fill synthetic demo details</button></div>
+      <div class="inline-notice">Fictional demo role — no e-mail is sent, no CV is uploaded and no application is sent. Use synthetic details only.</div>
       <form id="career-form" novalidate>
         <div class="form-row two">${field({ id: 'cr-name', name: 'name', label: 'Full name', required: true, value: DEMO_APPLICANT.name, autocomplete: 'name' })}${field({ id: 'cr-email', name: 'email', label: 'Email', type: 'email', required: true, value: DEMO_APPLICANT.email, autocomplete: 'email' })}</div>
-        <div class="form-row two">${field({ id: 'cr-phone', name: 'phone', label: 'Phone or WhatsApp', type: 'tel', required: true, value: DEMO_APPLICANT.phone, autocomplete: 'tel' })}${field({ id: 'cr-link', name: 'link', label: 'Portfolio, GitHub or LinkedIn (optional)', type: 'url', value: DEMO_APPLICANT.link, placeholder: 'https://…' })}</div>
+        <div class="form-row two">${field({ id: 'cr-phone', name: 'phone', label: 'Phone or messaging number', type: 'tel', required: true, value: DEMO_APPLICANT.phone, autocomplete: 'tel' })}${field({ id: 'cr-link', name: 'link', label: 'Portfolio or professional profile (optional)', type: 'url', value: DEMO_APPLICANT.link, placeholder: 'https://…' })}</div>
         ${field({ id: 'cr-message', name: 'message', label: 'Why this role, and what have you done that is relevant?', type: 'textarea', required: true, value: DEMO_APPLICANT.message })}
         <div class="field"><label for="cr-resume">CV or portfolio file (optional)</label><input id="cr-resume" name="resume" type="file" accept=".pdf,.txt,.md,application/pdf,text/plain,text/markdown"><p class="field-hint">PDF, TXT or MD up to 2MB. The file is checked locally and never uploaded.</p><div id="resume-preview" class="upload-preview" aria-live="polite"></div></div>
         <label class="check-field"><input type="checkbox" name="consent"><span>I confirm this is a synthetic demo application and understand that no real submission, upload or hiring decision is made. <span class="req">*</span></span></label>
@@ -159,7 +158,7 @@ export function renderCareerRole(path) {
     </div>
   </div></section>
   <section class="section band-navy other-roles"><div class="wrap"><p class="eyebrow">Other open roles</p><div class="related-grid">${CAREERS.roles.filter((r) => r.path !== path).map((r) => `<a class="related-card" href="${esc(r.path)}"><span>${esc(r.type)}</span><strong>${esc(r.title)}</strong>${icon('arrow')}</a>`).join('')}<a class="related-card" href="/how-we-work"><span>Process</span><strong>How we work</strong>${icon('arrow')}</a></div></div></section>
-  ${finalCta({ title: 'Think you would fit?', text: 'Use the demo application above. We will not contact you from this local build.' })}
+  ${finalCta({ title: 'Think you would fit?', text: 'Use the demo application above. This is a fictional role; no e-mail is sent and no one will contact you from this local build.' })}
   `;
   return { title: `${role.title} — remote role (demo)`, description: role.summary, body };
 }

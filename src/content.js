@@ -1,100 +1,30 @@
-// Authored demo content. Public facts (names, prices, topics, service descriptions)
-// are dated reference snapshots; all prose is original to this demo and is not copied
-// from the reference site. Synthetic demo details are labelled in the UI.
+// Authored demo content for a fictional recruitment demo. Every business, project,
+// price, statistic and example below is invented; nothing here describes a real
+// client, real result or real trademark. Topics and advice are generic and
+// illustrative only. All project links stay internal to this demo.
+
+import demoProjects from './data/demo-projects.js';
 
 export const SNAPSHOT = '29 Dec 2026';
 
-export const PROJECTS = [
-  {
-    id: 'the-vault-sa', name: 'The Vault SA', domain: 'thevaultppf.co.za', url: 'https://thevaultppf.co.za',
-    summary: 'A vehicle detailing and paint-protection film studio with a colour selector that helps drivers picture a finish before booking.',
-    stack: 'HTML, CSS, JavaScript', type: 'website', featuredHome: true,
-    demoVisual: { label: 'Detailing studio interface study', colors: ['#070707', '#a5121d', '#f4f4f4'], motif: 'Vault' },
-  },
-  {
-    id: 'vital-socks', name: 'Vital Socks', domain: 'vitalsocks.co.za', url: 'https://vitalsocks.co.za',
-    summary: 'A compression-sock shop with a fit finder for nurses, runners and anyone on their feet for long shifts.',
-    stack: 'Custom Shopify theme', type: 'website', featuredHome: true,
-    demoVisual: { label: 'Shop and fit-finder study', colors: ['#1464f4', '#3f2ed8', '#eaf1ff'], motif: 'VITAL' },
-  },
-  {
-    id: 'otaku-tcg', name: 'Otaku TCG', domain: 'otakutcg.co.za', url: 'https://otakutcg.co.za',
-    summary: 'A trading-card storefront built to make new releases, singles and pre-orders easy to browse.',
-    stack: 'Shopify, Dawn', type: 'website', featuredHome: false,
-    demoVisual: { label: 'Trading-card catalogue study', colors: ['#20113b', '#b44cff', '#ffd166'], motif: 'TCG' },
-  },
-  {
-    id: 'cognexa', name: 'Cognexa', domain: 'cognexa.co.za', url: 'https://www.cognexa.co.za',
-    summary: 'The related AI company: receptionists, workflow automation and custom AI builds for growing teams.',
-    stack: 'HTML, CSS, JavaScript; AI automation', type: 'website', featuredHome: true,
-    demoVisual: { label: 'AI operations interface study', colors: ['#051426', '#2ee6ff', '#0e5c77'], motif: 'X' },
-  },
-  {
-    id: 'tiny-homes-sa', name: 'Tiny Homes SA', domain: 'tinyhomesa.com', url: 'https://tinyhomesa.com',
-    summary: 'A prefab-housing configurator that lets buyers price, specify and enquire without visiting a showroom first.',
-    stack: 'Next.js', type: 'website', featuredHome: true,
-    demoVisual: { label: 'Housing configurator study', colors: ['#2a1a10', '#ff9a4d', '#f4e6d4'], motif: 'TINY' },
-  },
-  {
-    id: 'dynamic-auctioneers', name: 'Dynamic Auctioneers', domain: 'dynamicauctioneers.co.za', url: 'https://dynamicauctioneers.co.za',
-    summary: 'An auction and property-services brand presented with clear listings, upcoming sales and contact routes.',
-    stack: 'Vite, GSAP', type: 'website', featuredHome: false,
-    demoVisual: { label: 'Auction listing study', colors: ['#1b1b1b', '#d4af37', '#f5f1e6'], motif: 'BID' },
-  },
-  {
-    id: 'austek-engineering', name: 'Austek Engineering', domain: 'austekengineering.co.za', url: 'https://austekengineering.co.za',
-    summary: 'Industrial fabrication and engineering services with a practical quote-request path for site and factory teams.',
-    stack: 'HTML, CSS, JavaScript', type: 'website', featuredHome: false,
-    demoVisual: { label: 'Industrial fabrication study', colors: ['#101820', '#5c7cfa', '#cfd8e3'], motif: 'AUSTEK' },
-  },
-  {
-    id: 'cajee-botes', name: 'Cajee Botes', domain: 'cajeebotes.com', url: 'https://cajeebotes.com',
-    summary: 'Orthotics, prosthetics and compression care with assessment bookings handled through a focused mobile journey.',
-    stack: 'React static pages', type: 'website', featuredHome: false,
-    demoVisual: { label: 'Clinical booking study', colors: ['#101a35', '#7f8cff', '#e8eeff'], motif: 'CB' },
-  },
-  {
-    id: 'peak-leads', name: 'Peak Leads', domain: 'peakleads.agency', url: 'https://peakleads.agency',
-    summary: 'Trade-lead generation for service businesses, explained through a 3D site, service pages and a call-booking flow.',
-    stack: 'Vite, three.js', type: 'website', featuredHome: false,
-    demoVisual: { label: 'Lead-generation study', colors: ['#040b18', '#1d4ed8', '#9ad8ff'], motif: 'PEAK' },
-  },
-  {
-    id: 'otaku-kulture', name: 'Otaku Kulture', domain: 'otakukulture.co.za', url: 'https://otakukulture.co.za',
-    summary: 'Anime and car-culture merchandise for a community that discovers new drops through social feeds.',
-    stack: 'Shopify', type: 'website', featuredHome: false,
-    demoVisual: { label: 'Merch drop study', colors: ['#ff2e88', '#5a189a', '#ffe5f2'], motif: 'OTAKU' },
-  },
-  {
-    id: 'position-xero', name: 'Position Xero', domain: 'local /experience', url: '/experience',
-    summary: 'This immersive showcase: a scroll-driven 3D narrative built with three.js, GSAP and Vite.',
-    stack: 'three.js, GSAP, Vite', type: 'internal', featuredHome: false,
-    demoVisual: { label: 'Immersive showcase', colors: ['#05070a', '#2ee6ff', '#ff6a1f'], motif: 'XERO' },
-  },
-  {
-    id: 'dnd-luxury', name: 'D&D Luxury', domain: 'dndlux.com', url: 'https://dndlux.com',
-    summary: 'An SEO engagement for an existing luxury brand — listed for transparency, not as a website we built.',
-    stack: 'SEO engagement', type: 'seo', featuredHome: false,
-    demoVisual: { label: 'Search visibility engagement', colors: ['#17110c', '#d6b46c', '#fbf4e7'], motif: 'D&D' },
-  },
-];
+export const PROJECTS = demoProjects;
 
-export const PROJECT_BY_ID = Object.fromEntries(PROJECTS.map((p) => [p.id, p]));
+export const PROJECT_BY_ID = Object.fromEntries(demoProjects.map((p) => [p.id, p]));
 
 export const HOME_FAQS = [
-  { q: 'Is there a contract?', a: 'The monthly website packages are month-to-month. You can cancel before the next billing date with reasonable written notice. This demo explains the public snapshot; it is not a binding agreement.' },
+  { q: 'Is there a contract?', a: 'In this fictional demo the monthly website packages are shown as month-to-month. You can cancel before the next billing date with reasonable written notice. This is simulated demo copy, not a binding agreement.' },
   { q: 'Do I own my website?', a: 'Yes. Your domain, content and the website files are handed over to you. The monthly fee covers hosting, maintenance and the included work.' },
   { q: 'What do I need to send you?', a: 'Your logo and photos if you have them, the services or products you want to promote, your contact details and any copy or examples you already use. A short brief is enough to start.' },
-  { q: 'How long does it take?', a: 'The reference promise is seven days from receiving the details we need. This is a reference snapshot, not a guarantee for every project.' },
+  { q: 'How long does it take?', a: 'In this fictional demo the illustrative timeline is seven days from receiving the details we need. It is a simulated promise, not a guarantee for every project.' },
   { q: 'Can you move my existing site?', a: 'A move depends on where your domain, hosting and email live. The onboarding questionnaire asks for those details so the work can be planned properly.' },
   { q: 'Are online shops or bookings included?', a: 'No. The four monthly packages cover up to five brochure-style pages. Shops, booking systems and larger builds are quoted separately.' },
 ];
 
 export const PACKAGE_PROMISES = [
-  { title: 'Live in 7 days', text: 'The public promise is a site live within seven days of receiving the content and access needed. This demo records that snapshot without making a new guarantee.' },
+  { title: 'Live in 7 days', text: 'The illustrative demo promise is a site live within seven days of receiving the content and access needed. This is fictional, simulated copy and not a commercial guarantee.' },
   { title: 'No lock-in', text: 'Monthly plans stay flexible. Cancel before the next billing date if the service is not right for you.' },
   { title: 'Yours to keep', text: 'Your domain and website files remain yours. We hand them over when you leave.' },
-  { title: 'Human support', text: 'Questions go to the people doing the work, through WhatsApp or email — no ticket maze.' },
+  { title: 'Human support', text: 'Questions go to the people doing the work through a shared channel — no ticket maze. In this fictional demo, no message is actually sent.' },
 ];
 
 export const SMALL_CHANGES = [
@@ -110,9 +40,9 @@ const A = (path, category, title, summary, minutes, sections, related = []) => (
 
 export const GUIDES = [
   A('/south-africa-small-business-website-statistics', 'Data', 'South African small business website statistics',
-    'A dated snapshot of the public data points used to frame website and search conversations for local businesses.', 6,
+    'An illustrative, fictional demo table used to frame website and search conversations for local businesses.', 6,
     [
-      ['What the snapshot tracks', 'Digital participation, search behaviour and the share of local buyers who check a business online before making contact. Figures stay in a clearly dated reference box rather than being presented as fresh market research.'],
+      ['What the demo table tracks', 'Digital participation, search behaviour and the share of local buyers who check a business online before making contact. The figures are invented for this fictional demo and shown in an illustrative demo table (fictional), not as fresh market research.'],
       ['How to read statistics without hype', 'A national percentage is not a promise for your town or trade. Use the numbers to ask better questions about how customers currently find you, then compare them with your own enquiries.'],
       ['What to do next', 'If your website is hard to read on a phone, has no clear next step, or hides your services behind vague copy, fix those basics before chasing a new trend.'],
     ], ['/blog/local-seo-for-service-businesses', '/web-design-prices-south-africa']),
@@ -181,7 +111,7 @@ export const ARTICLES = [
     [
       ['Check the offer above the fold', 'Within a few seconds a visitor should know what you do, where you work and what action to take. Replace clever slogans with a clear service and a visible next step.'],
       ['Find friction on mobile', 'Slow-loading images, tiny tap targets, long unlabelled forms and hidden prices all give people a reason to leave. Test the site on a mid-range phone.'],
-      ['Measure meaningful actions', 'Verify form submissions, phone-link taps and WhatsApp clicks. A page that looks busy in analytics is not the same as one producing enquiries.'],
+      ['Measure meaningful actions', 'Verify form submissions, phone-link taps and messaging-app clicks. A page that looks busy in analytics is not the same as one producing enquiries.'],
     ], ['/blog/conversion-tracking-for-lead-generation', '/contact']),
   A('/blog/hand-built-website-vs-wordpress', 'Websites', 'Custom Website vs WordPress: Which Fits You?',
     'How each approach handles editing, upkeep, plugins and page speed.', 5,
@@ -200,7 +130,7 @@ export const ARTICLES = [
   A('/blog/conversion-tracking-for-lead-generation', 'Websites', 'Conversion Tracking for Lead Generation',
     'Why a count of booked jobs is more useful than a count of form submissions or clicks.', 6,
     [
-      ['Count actions that matter', 'A form submission, a WhatsApp conversation and a phone call are different stages. Record each with a clear name and only mark a sale when a customer actually books or pays.'],
+      ['Count actions that matter', 'A form submission, a messaging-app conversation and a phone call are different stages. Record each with a clear name and only mark a sale when a customer actually books or pays.'],
       ['Close the loop offline', 'Ask the sales team where each lead came from. A simple source field or call-notes workflow reveals campaign value that analytics alone cannot see.'],
       ['Start small', 'Track one campaign, one landing page and one conversion step properly. Fix the data flow before adding more tools or dashboards.'],
     ], ['/contact', '/packages']),
@@ -231,7 +161,7 @@ export const ARTICLES = [
     [
       ['Technical health first', 'If pages are blocked, duplicated or slow, improvements will not show until those problems are fixed. Crawling and indexing are the first milestones.'],
       ['Competition and history', 'A young site in a busy city has more ground to cover than a established business with a clear niche. Local visibility can move sooner than national rankings.'],
-      ['Measure the right things', 'Watch impressions, qualified visits, calls, WhatsApp starts and booked jobs. Rankings are a useful symptom, not the business result itself.'],
+      ['Measure the right things', 'Watch impressions, qualified visits, calls, messaging starts and booked jobs. Rankings are a useful symptom, not the business result itself.'],
     ], ['/seo-south-africa', '/packages']),
   A('/blog/local-seo-for-service-businesses', 'SEO', 'Local SEO for Service Businesses: How to Rank in Your City',
     'The five pillars of local visibility: profile, reviews, citations, service pages and genuine local relevance.', 6,

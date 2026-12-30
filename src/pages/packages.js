@@ -1,8 +1,6 @@
 import { PLAN_LIST, PACKAGE_FEATURE_ROWS, PACKAGE_FAQS, formatMoney, signupUrl, normalizeBilling } from '../lib/pricing.js';
 import { SNAPSHOT, PACKAGE_PROMISES, SMALL_CHANGES } from '../content.js';
-import { esc, icon, ext, planCard, sectionBlock, accordion, finalCta, pageHero, comparisonTable } from '../ui.js';
-
-const WA = 'https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20to%20understand%20the%20website%20packages.';
+import { esc, icon, planCard, sectionBlock, accordion, finalCta, pageHero, comparisonTable } from '../ui.js';
 
 export function renderPackages(ctx) {
   const currency = ctx.currency;
@@ -14,8 +12,8 @@ export function renderPackages(ctx) {
     eyebrow: 'Website packages', klass: 'packages-hero',
     crumbs: [['/home', 'Home'], ['/packages', 'Website packages']],
     title: `Website packages:<span class="hero-subtitle">your site built free, then from ${esc(fromPrice)} a month</span>`,
-    lede: `We build your website, host it and look after it, from ${esc(fromPrice)} a month. Built free. Live in 7 days. No contract. Wrapping up a <a href="/free-website-vs-website-builder">free website builder or a site built for you</a>? Compare the real costs.`,
-    actions: ext(WA, `${icon('wa')}<span>WhatsApp us</span>`, 'btn btn-yellow'),
+    lede: `We build your website, host it and look after it, from ${esc(fromPrice)} a month. Built free. Live in 7 days. No contract. Wrapping up a <a href="/free-website-vs-website-builder">free website builder or a site built for you</a>? Compare the illustrative demo costs.`,
+    actions: `<a class="btn btn-yellow" href="/contact">${icon('phone')}<span>Ask a question (demo)</span></a>`,
   }) }
 
   ${sectionBlock({ id: 'plans', title: 'Built free, then a monthly price', intro: 'Each package has everything in the one before it. Your domain is not included; we can register it for you at cost.', className: 'packages-shop', body: `
@@ -36,11 +34,11 @@ export function renderPackages(ctx) {
       <div class="pi-step"><span>03</span><strong>Monthly changes</strong><small>From 30 minutes up to 4 hours</small></div><div class="pi-line"></div>
       <div class="pi-step"><span>04</span><strong>Search growth</strong><small>SEO from Standard upward</small></div>
     </div>
-    <p class="micro-note">Yearly billing is 11 monthly payments for 12 months. Domain registration/renewal is extra at cost. USD figures are an explicit demo fixture observed in a USD locale. Prices are a dated reference snapshot.</p>
+    <p class="micro-note">Yearly billing is 11 monthly payments for 12 months. Domain registration/renewal is extra at cost. USD figures are an illustrative fictitious demo conversion fixture. Prices are illustrative demo prices (fictional table, ${SNAPSHOT} snapshot).</p>
   ` }) }
 
   <span id="more" aria-hidden="true"></span>
-  ${sectionBlock({ id: 'compare', label: 'Everything in each package', title: 'Compare the four packages side by side', intro: 'Scroll horizontally on a smaller screen. Included features are based on the public page snapshot observed for this demo.', band: 'white', className: 'packages-compare', body: comparisonTable(PACKAGE_FEATURE_ROWS, { currency, billing }) + `<div class="compare-actions"><a class="btn btn-primary" href="${esc(signupUrl({ planId: 'standard', billing, currency }))}">Start with Standard ${icon('arrow')}</a><a class="btn btn-ghost" href="/website-cost-calculator-south-africa">Estimate a custom project ${icon('arrow')}</a></div>` }) }
+  ${sectionBlock({ id: 'compare', label: 'Everything in each package', title: 'Compare the four packages side by side', intro: 'Scroll horizontally on a smaller screen. Included features come from this illustrative demo table (fictional).', band: 'white', className: 'packages-compare', body: comparisonTable(PACKAGE_FEATURE_ROWS, { currency, billing }) + `<div class="compare-actions"><a class="btn btn-primary" href="${esc(signupUrl({ planId: 'standard', billing, currency }))}">Start with Standard ${icon('arrow')}</a><a class="btn btn-ghost" href="/website-cost-calculator-south-africa">Estimate a custom project ${icon('arrow')}</a></div>` }) }
 
   ${sectionBlock({ label: 'How a pay-monthly website works', title: 'One fee covers the build, hosting and ongoing care', className: 'why-monthly', body: `
     <div class="three-col">${[

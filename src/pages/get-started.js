@@ -43,7 +43,7 @@ export function renderGetStarted(ctx) {
   ${pageHero({
     eyebrow: 'Get started', crumbs: [['/home', 'Home'], ['/packages', 'Packages'], ['/get-started', 'Get started']], klass: 'onboarding-hero',
     title: 'Tell us about your business', lede: 'Your website goes live within 7 days of us getting your details. Fill in what you can; we’ll ask about the rest.',
-    extra: `<div class="guard-note onboarding-guard-note" role="note">${icon('lock')}<p><strong>Never type a password into this form.</strong> When we need access to something (your domain, Google profile or email), we send you an invite or do it with you on a call.</p></div>`,
+    extra: `<div class="guard-note onboarding-guard-note" role="note">${icon('lock')}<p><strong>Never type a password into this form.</strong> In a real service, access to your domain, business profile or email would be shared by invite or on a call. This local demo never asks for passwords.</p></div>`,
   }) }
   <section class="section band-paper onboarding-section">
     <div class="wrap onboarding-grid">
@@ -73,7 +73,7 @@ export function renderGetStarted(ctx) {
             </div>
             <div class="form-row three">
               ${field({ id: 'ob-role', name: 'role', label: 'Your role', value: v('role'), placeholder: 'Owner' })}
-              ${field({ id: 'ob-cell', name: 'cell', label: 'Cell or WhatsApp number', type: 'tel', value: v('cell', order.cell || ''), required: true, placeholder: '+27 00 000 0000', autocomplete: 'tel' })}
+              ${field({ id: 'ob-cell', name: 'cell', label: 'Cell or messaging number', type: 'tel', value: v('cell', order.cell || ''), required: true, placeholder: '+27 00 000 0000', autocomplete: 'tel' })}
               ${field({ id: 'ob-email', name: 'email', label: 'Email', type: 'email', value: v('email', order.email || ''), required: true, placeholder: 'alex@example.test', autocomplete: 'email' })}
             </div>
             ${field({ id: 'ob-about', name: 'about', label: 'What does your business do?', type: 'textarea', value: v('about'), required: true, placeholder: 'We repair and install…' })}
@@ -89,7 +89,7 @@ export function renderGetStarted(ctx) {
               <legend><span>3</span> How customers reach you</legend>
               <div class="form-row three">
                 ${field({ id: 'ob-phoneOnSite', name: 'phoneOnSite', label: 'Phone number on the website', type: 'tel', value: v('phoneOnSite') })}
-                ${field({ id: 'ob-whatsapp', name: 'whatsapp', label: 'WhatsApp number for the button', type: 'tel', value: v('whatsapp') })}
+                ${field({ id: 'ob-whatsapp', name: 'whatsapp', label: 'Messaging number for the button', type: 'tel', value: v('whatsapp') })}
                 ${field({ id: 'ob-enquiryEmail', name: 'enquiryEmail', label: 'Email for website enquiries', type: 'email', value: v('enquiryEmail') })}
               </div>
               ${radioGroup('served', 'Where are customers served?', [['They come to us', 'They come to us'], ['We go to them', 'We go to them'], ['Both', 'Both']], v('served'))}
@@ -125,7 +125,7 @@ export function renderGetStarted(ctx) {
               <legend><span>5</span> Domain and website</legend>
               ${radioGroup('hasDomain', 'Do you already have a domain?', ['Yes', 'No', 'Not sure'], v('hasDomain'))}
               <div class="form-row three">
-                ${field({ id: 'ob-domain', name: 'domain', label: 'If yes: which domain?', value: v('domain'), placeholder: 'yourbusiness.co.za' })}
+                ${field({ id: 'ob-domain', name: 'domain', label: 'If yes: which domain?', value: v('domain'), placeholder: 'yourbusiness.example' })}
                 ${field({ id: 'ob-registrar', name: 'registrar', label: 'Who is it registered with?', value: v('registrar') })}
                 ${field({ id: 'ob-domainChoice1', name: 'domainChoice1', label: 'If no: first choice', value: v('domainChoice1') })}
               </div>
@@ -142,7 +142,7 @@ export function renderGetStarted(ctx) {
 
             <fieldset class="form-section">
               <legend><span>6</span> Email</legend>
-              ${radioGroup('emailNow', 'Where is business email now?', ['Gmail', 'Outlook or Microsoft 365', 'With our current website host', 'No business email yet'], v('emailNow'))}
+              ${radioGroup('emailNow', 'Where is business email now?', ['Free webmail', 'A paid productivity suite', 'With our current website host', 'No business email yet'], v('emailNow'))}
               <div class="form-row two">
                 ${field({ id: 'ob-emailAddresses', name: 'emailAddresses', label: 'Email addresses you want', value: v('emailAddresses'), placeholder: 'hello@, alex@' })}
                 ${field({ id: 'ob-aliases', name: 'aliases', label: 'Aliases you’d like', value: v('aliases'), placeholder: 'info@, sales@' })}
@@ -184,33 +184,33 @@ export function renderGetStarted(ctx) {
             <fieldset class="form-section">
               <legend><span>9</span> Social media</legend>
               <div class="form-row three">
-                ${field({ id: 'ob-facebook', name: 'facebook', label: 'Facebook', value: v('facebook') })}
-                ${field({ id: 'ob-instagram', name: 'instagram', label: 'Instagram', value: v('instagram') })}
-                ${field({ id: 'ob-linkedin', name: 'linkedin', label: 'LinkedIn', value: v('linkedin') })}
+                ${field({ id: 'ob-facebook', name: 'facebook', label: 'Social profile 1', value: v('facebook') })}
+                ${field({ id: 'ob-instagram', name: 'instagram', label: 'Social profile 2', value: v('instagram') })}
+                ${field({ id: 'ob-linkedin', name: 'linkedin', label: 'Professional profile', value: v('linkedin') })}
               </div>
               <div class="form-row two">
-                ${field({ id: 'ob-tiktok', name: 'tiktok', label: 'TikTok', value: v('tiktok') })}
-                ${field({ id: 'ob-youtube', name: 'youtube', label: 'YouTube', value: v('youtube') })}
+                ${field({ id: 'ob-tiktok', name: 'tiktok', label: 'Short-video profile', value: v('tiktok') })}
+                ${field({ id: 'ob-youtube', name: 'youtube', label: 'Video profile', value: v('youtube') })}
               </div>
             </fieldset>
 
             <fieldset class="form-section">
-              <legend><span>10</span> Google Business Profile</legend>
-              ${radioGroup('googleProfile', 'Do you have a Google Business Profile?', ['Yes, I can manage it', 'Yes, but I’m not sure who has access', 'No', 'Not sure'], v('googleProfile'))}
+              <legend><span>10</span> Business profile</legend>
+              ${radioGroup('googleProfile', 'Do you have a business profile?', ['Yes, I can manage it', 'Yes, but I’m not sure who has access', 'No', 'Not sure'], v('googleProfile'))}
               ${field({ id: 'ob-googleProfileLink', name: 'googleProfileLink', label: 'Link to your profile', value: v('googleProfileLink') })}
             </fieldset>
 
             <fieldset class="form-section" data-plan-section="standard">
-              <legend><span>11</span> Getting found on Google <small>Standard and up</small></legend>
+              <legend><span>11</span> Getting found in search <small>Standard and up</small></legend>
               <div class="form-row two">
-                ${field({ id: 'ob-googleSearches', name: 'googleSearches', label: 'What would a customer type into Google to find you?', type: 'textarea', value: v('googleSearches') })}
+                ${field({ id: 'ob-googleSearches', name: 'googleSearches', label: 'What would a customer search for to find you?', type: 'textarea', value: v('googleSearches') })}
                 ${field({ id: 'ob-areasToGrow', name: 'areasToGrow', label: 'Towns or areas you want more customers from', type: 'textarea', value: v('areasToGrow') })}
               </div>
               <div class="form-row two">
                 ${field({ id: 'ob-customerQuestions', name: 'customerQuestions', label: 'The questions customers ask you most', type: 'textarea', value: v('customerQuestions') })}
                 ${field({ id: 'ob-topicsAvoid', name: 'topicsAvoid', label: 'Topics to stay away from', type: 'textarea', value: v('topicsAvoid') })}
               </div>
-              ${radioGroup('searchConsole', 'Do you have Search Console or Analytics access?', ['Yes', 'No', 'Not sure'], v('searchConsole'))}
+              ${radioGroup('searchConsole', 'Do you have search console or analytics access?', ['Yes', 'No', 'Not sure'], v('searchConsole'))}
             </fieldset>
 
             <fieldset class="form-section" data-plan-section="growth">
@@ -220,7 +220,7 @@ export function renderGetStarted(ctx) {
                 ${field({ id: 'ob-trackNumbers', name: 'trackNumbers', label: 'Phone numbers to track calls on', value: v('trackNumbers') })}
                 ${field({ id: 'ob-customersMonth', name: 'customersMonth', label: 'Customers a month (roughly)', value: v('customersMonth') })}
               </div>
-              ${radioGroup('contactAfterJob', 'How should customers be asked for feedback after a job?', ['WhatsApp', 'SMS', 'Email', 'A mix'], v('contactAfterJob'))}
+              ${radioGroup('contactAfterJob', 'How should customers be asked for feedback after a job?', ['Messaging app', 'SMS', 'Email', 'A mix'], v('contactAfterJob'))}
               ${checkLine('directoryOk', 'You may list our business details (name, phone, website, address or service area) in relevant directories.', v('directoryOk'))}
               <div class="form-row two">
                 ${field({ id: 'ob-directoriesNow', name: 'directoriesNow', label: 'Directories you’re already on', type: 'textarea', value: v('directoriesNow') })}
@@ -271,9 +271,9 @@ export function renderGetStarted(ctx) {
       </div>
       <aside class="order-summary onboarding-summary" aria-label="Onboarding summary">
         <p class="eyebrow">Your brief</p><h2 class="summary-plan" id="aside-plan">${esc(getPlan(initial.package).name)}</h2><p class="summary-price" id="aside-price">${esc(planSummary(initial))}</p>
-        <p class="summary-note">Required: package, billing, business name, your name, cell/WhatsApp, email, what the business does, and confirming the demo terms.</p>
+        <p class="summary-note">Required: package, billing, business name, your name, cell/messaging number, email, what the business does, and confirming the demo terms.</p>
         <ul class="tick-list"><li>${icon('check')}<span>Optional answers can be skipped or added later.</span></li><li>${icon('check')}<span>Logo and photos preview locally only.</span></li><li>${icon('check')}<span>Draft stays in this browser tab.</span></li></ul>
-        <p class="micro-note">Reference snapshot ${SNAPSHOT}. No live account, upload or message is created.</p>
+        <p class="micro-note">Illustrative demo table (fictional, ${SNAPSHOT} snapshot). No live account, upload or message is created.</p>
       </aside>
     </div>
   </section>

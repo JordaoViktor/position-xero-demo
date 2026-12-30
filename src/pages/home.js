@@ -1,8 +1,6 @@
 import { PLANS, PLAN_LIST, formatMoney, PACKAGE_FEATURE_ROWS, PACKAGE_FAQS } from '../lib/pricing.js';
 import { PROJECTS, HOME_FAQS, PACKAGE_PROMISES, SNAPSHOT } from '../content.js';
-import { esc, icon, ext, planCard, sectionBlock, accordion, finalCta, pageHero, comparisonTable, outcomeControl, field } from '../ui.js';
-
-const WA = 'https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27d%20like%20a%20website%20for%20my%20business.';
+import { esc, icon, planCard, sectionBlock, accordion, finalCta, pageHero, comparisonTable, outcomeControl, field } from '../ui.js';
 
 function heroArt() {
   return `<div class="hero-art" aria-hidden="true">
@@ -26,15 +24,15 @@ export function renderHome(ctx) {
   <section class="home-hero">
     <div class="wrap home-hero-grid">
       <div class="home-hero-copy">
-        <p class="hero-kicker">Free website design · South Africa</p>
+        <p class="hero-kicker">Free website design demo · South Africa</p>
         <h1>We build your website <mark>for free.</mark></h1>
-        <p class="hero-special"><span title="Reference snapshot observed ${SNAPSHOT}; not a live commercial offer">Christmas special</span><small class="sr-only">Reference snapshot observed ${SNAPSHOT}; not a live commercial offer.</small></p>
+        <p class="hero-special"><span title="Illustrative demo price (fictional table, ${SNAPSHOT} snapshot); not a live commercial offer">Illustrative demo price</span><small class="sr-only">Illustrative demo price from a fictional table (${SNAPSHOT} snapshot); not a live commercial offer.</small></p>
         <p class="hero-sub">Then <strong>from ${formatMoney(PLANS.minimum.monthly[currency], currency)} a month</strong> to host it and look after it. Live in 7 days. No contract.</p>
         <div class="hero-actions">
-          ${ext(WA, `${icon('wa')}<span>WhatsApp us</span>`, 'btn btn-yellow btn-hero')}
+          <a class="btn btn-yellow btn-hero" href="/packages">See demo packages ${icon('arrow')}</a>
           <a class="btn btn-ghost btn-hero" href="/experience">See our immersive showcase</a>
         </div>
-        <p class="hero-call">or call ${ext('tel:+27662412155', '066 241 2155', 'hero-phone')}</p>
+        <p class="hero-call">Demo contact form only — no calls are placed.</p>
       </div>
       ${heroArt()}
     </div>
@@ -42,12 +40,12 @@ export function renderHome(ctx) {
 
   ${sectionBlock({ id: 'how-it-works', title: 'How it works', band: 'navy', className: 'home-steps', body: `
     <div class="steps-grid">
-      <article class="step-card"><span class="step-number">1</span><div class="step-copy"><h3>Pick a package</h3><p>Sign up and pay by card in 2 minutes, or WhatsApp us first.</p></div><a href="/packages">Compare packages ${icon('arrow')}</a></article>
+      <article class="step-card"><span class="step-number">1</span><div class="step-copy"><h3>Pick a package</h3><p>Sign up and simulate a card payment in 2 minutes, or send a demo enquiry first.</p></div><a href="/packages">Compare packages ${icon('arrow')}</a></article>
       <article class="step-card"><span class="step-number">2</span><div class="step-copy"><h3>We build it</h3><p>Tell us about your business and send your logo and photos. We write and build your site in 7 days.</p></div><a href="/how-we-work">See the 7-day process ${icon('arrow')}</a></article>
-      <article class="step-card"><span class="step-number">3</span><div class="step-copy"><h3>You’re live</h3><p>We connect your domain and launch. Then we look after the site and make small changes each month.</p></div><a href="/work">See sites we’ve built ${icon('arrow')}</a></article>
+      <article class="step-card"><span class="step-number">3</span><div class="step-copy"><h3>You’re live</h3><p>We connect your domain and launch. Then we look after the site and make small changes each month.</p></div><a href="/work">See demo cases ${icon('arrow')}</a></article>
     </div>` }) }
 
-  ${sectionBlock({ id: 'packages', label: 'One monthly price', title: 'Built free, then from R499 a month', intro: `Every package includes the website build, hosting, maintenance and a monthly change allowance. Prices below are a dated reference snapshot (${SNAPSHOT}).`, className: 'home-pricing', body: `
+  ${sectionBlock({ id: 'packages', label: 'One monthly price', title: 'Built free, then from R499 a month', intro: `Every package includes the website build, hosting, maintenance and a monthly change allowance. Prices below are illustrative demo prices (fictional table, ${SNAPSHOT} snapshot).`, className: 'home-pricing', body: `
     <div class="control-row">
       <div class="segmented" role="group" aria-label="Billing period">
         <button type="button" class="seg-btn${billing === 'monthly' ? ' is-active' : ''}" data-home-billing="monthly" aria-pressed="${billing === 'monthly'}">Monthly</button>
@@ -61,10 +59,10 @@ export function renderHome(ctx) {
     <div class="plans-grid home-plans">${PLAN_LIST.map((p) => planCard(p, { billing, currency })).join('')}</div>
     <div class="table-heading"><h3>Everything in each package</h3><a class="text-link" href="/packages">Full comparison ${icon('arrow')}</a></div>
     ${comparisonTable(PACKAGE_FEATURE_ROWS, { currency, billing })}
-    <p class="micro-note">Domain registration/renewal is extra at cost. Shop, booking and larger builds are quoted separately. USD is a clearly labelled demo fixture observed in a USD locale — no live exchange rate is fetched.</p>
+    <p class="micro-note">Domain registration/renewal is extra at cost. Shop, booking and larger builds are quoted separately. USD values are an illustrative fictitious demo conversion fixture (11 × monthly for yearly billing) — no live exchange rate is fetched.</p>
   ` }) }
 
-  ${sectionBlock({ label: 'Sites we’ve built', title: 'Websites that do a real job for local businesses', band: 'navy', className: 'home-work', body: `
+  ${sectionBlock({ label: 'Demo cases', title: 'Simulated case studies, clearly fictional', band: 'navy', className: 'home-work', body: `
     <div class="work-feature-grid">${featured.map((p) => `
       <article class="work-feature-card">
         <a class="work-feature-art" href="/work#${esc(p.id)}" aria-label="View ${esc(p.name)} in our work">
@@ -73,7 +71,7 @@ export function renderHome(ctx) {
         <div class="work-feature-copy"><p class="eyebrow">${esc(p.stack)}</p><h3><a href="/work#${esc(p.id)}">${esc(p.name)}</a></h3><p>${esc(p.summary)}</p></div>
       </article>`).join('')}
     </div>
-    <div class="section-actions"><a class="btn btn-yellow" href="/work">See the full portfolio ${icon('arrow')}</a><span class="micro-note micro-note--light">Public project names and domains are used as a dated reference snapshot. Visuals are original demo placeholders.</span></div>
+    <div class="section-actions"><a class="btn btn-yellow" href="/work">See the full portfolio ${icon('arrow')}</a><span class="micro-note micro-note--light">All businesses, metrics and artwork are invented for this demo.</span></div>
   ` }) }
 
   ${sectionBlock({ label: 'Our promise to you', title: 'Straightforward by design', className: 'promises-section', body: `

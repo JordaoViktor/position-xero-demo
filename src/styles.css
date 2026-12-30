@@ -1048,3 +1048,7 @@ html[data-theme='dark'] .seg-radio input:checked + span { background: var(--yell
   .signup-guard-note { padding: 21px 20px; }
   .packages-hero h1 { margin-bottom: 20px; }
 }
+
+/* Legacy project anchor compatibility (old saved links like /work#tiny-homes-sa) */
+.work-project { position: relative; }
+.legacy-anchor { position: absolute; top: 0; left: 0; width: 1px; height: 1px; pointer-events: none; scroll-margin-top: 130px; }

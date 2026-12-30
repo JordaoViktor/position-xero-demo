@@ -2,9 +2,10 @@ export const PLAN_IDS = ['minimum', 'standard', 'growth', 'full-house'];
 export const CURRENCIES = ['ZAR', 'USD'];
 
 /**
- * Amounts are integer minor units (cents), observed on 29 Dec 2026.
- * ZAR yearly = monthly x 11. USD values are an explicit demo fixture observed
- * on the reference in a USD locale; no live exchange-rate lookup is performed.
+ * Amounts are integer minor units (cents) from an illustrative demo table
+ * (fictional, 29 Dec 2026 snapshot). ZAR yearly = monthly x 11. USD values are
+ * an illustrative fictitious demo conversion fixture; no live exchange-rate
+ * lookup is performed.
  */
 export const PLANS = {
   minimum: {
@@ -13,15 +14,15 @@ export const PLANS = {
     yearly: { ZAR: 548900, USD: 54890 },
     mailboxes: 1, changeMinutes: 30, blogPosts: 0,
     summary: 'Your website, built and looked after.',
-    features: ['Website built in code, up to 5 pages', 'Hosting and maintenance included', '1 business mailbox', 'Up to 30 minutes of changes a month', 'Google Business Profile set up'],
+    features: ['Website built in code, up to 5 pages', 'Hosting and maintenance included', '1 business mailbox', 'Up to 30 minutes of changes a month', 'Business profile set up'],
   },
   standard: {
     id: 'standard', name: 'Standard', recommended: true,
     monthly: { ZAR: 99900, USD: 9990 },
     yearly: { ZAR: 1098900, USD: 109890 },
     mailboxes: 2, changeMinutes: 60, blogPosts: 2,
-    summary: 'Plus on-site SEO, blog posts and a managed Google profile.',
-    features: ['Everything in Minimum', 'On-site SEO and Google Business Profile management', '2 blog posts a month', '2 business mailboxes', 'Up to 1 hour of changes a month', 'Monthly report'],
+    summary: 'Plus on-site SEO, blog posts and a managed business profile.',
+    features: ['Everything in Minimum', 'On-site SEO and business profile management', '2 blog posts a month', '2 business mailboxes', 'Up to 1 hour of changes a month', 'Monthly report'],
   },
   growth: {
     id: 'growth', name: 'Growth', recommended: false,
@@ -29,7 +30,7 @@ export const PLANS = {
     yearly: { ZAR: 1648900, USD: 164890 },
     mailboxes: 3, changeMinutes: 120, blogPosts: 4,
     summary: 'Plus call tracking, reviews and directory listings.',
-    features: ['Everything in Standard', '4 blog posts a month', 'Call, WhatsApp and form tracking', 'Review-request kit', '10 directory listings', '3 business mailboxes', 'Up to 2 hours of changes a month'],
+    features: ['Everything in Standard', '4 blog posts a month', 'Call, message and form tracking', 'Review-request kit', '10 directory listings', '3 business mailboxes', 'Up to 2 hours of changes a month'],
   },
   'full-house': {
     id: 'full-house', name: 'Full House', recommended: false,
@@ -144,8 +145,8 @@ export const PACKAGE_FEATURE_ROWS = [
   ['Monthly changes', '30 min', '1 hour', '2 hours', '4 hours'],
   ['Blog posts a month', '0', '2', '4', '8'],
   ['On-site SEO', false, true, true, true],
-  ['Google Business Profile managed', false, true, true, true],
-  ['Call, WhatsApp and form tracking', false, false, true, true],
+  ['Business profile managed', false, true, true, true],
+  ['Call, message and form tracking', false, false, true, true],
   ['Review-request kit', false, false, true, true],
   ['Directory listings', false, false, '10', '10+'],
   ['Full SEO and local pages', false, false, false, true],
@@ -158,5 +159,5 @@ export const PACKAGE_FAQS = [
   { q: 'Why is the build free?', a: 'The build is included because we look after hosting, maintenance, and improvements on an ongoing monthly basis. The monthly fee starts once your site is ready to go live.' },
   { q: 'What happens if I leave?', a: 'We hand over your domain and the website files, and remove our hosting. There is no 12-month lock-in and no exit penalty.' },
   { q: 'Can I pay yearly?', a: 'Yes. Yearly billing costs 11 monthly payments and gives you 12 months of service — one month free.' },
-  { q: 'Do prices include VAT?', a: 'Unless stated otherwise, prices are shown as observed in the reference snapshot. VAT treatment depends on the supplier and your location; this demo does not issue a tax invoice.' },
+  { q: 'Do prices include VAT?', a: 'Unless stated otherwise, prices are illustrative demo prices from a fictional table (29 Dec 2026 snapshot). VAT treatment depends on the supplier and your location; this demo does not issue a tax invoice.' },
 ];

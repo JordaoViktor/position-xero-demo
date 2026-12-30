@@ -4,7 +4,7 @@ import {
 import { validateSignup, isEmail, isPhone } from '../lib/forms.js';
 import { processMockPayment, makeIdempotencyKey } from '../lib/demo-service.js';
 import { loadSignupDraft, saveSignupDraft, clearSignupDraft, saveLastOrder } from '../lib/prefs.js';
-import { esc, icon, ext, sectionBlock, pageHero, field, errorSummary } from '../ui.js';
+import { esc, icon, sectionBlock, pageHero, field, errorSummary } from '../ui.js';
 import { SNAPSHOT } from '../content.js';
 
 function planOptions(state) {
@@ -29,7 +29,7 @@ function summaryHtml(state) {
     <p class="summary-price"><strong>${formatMoney(amount, state.currency)}</strong><span>/${state.billing === 'yearly' ? 'year' : 'month'}</span></p>
     <p class="summary-note">${state.billing === 'yearly' ? '11 monthly payments for 12 months · one month free.' : 'Month-to-month. Cancel before the next billing date.'} ${state.billing === 'yearly' ? `Approx. ${formatMoney(monthlyEquivalent, state.currency)} a month.` : ''}</p>
     <ul class="tick-list">${plan.features.map((f) => `<li>${icon('check')}<span>${esc(f)}</span></li>`).join('')}</ul>
-    <p class="micro-note">Reference snapshot ${SNAPSHOT}. Demo checkout — no card details, no charge.</p>`;
+    <p class="micro-note">Illustrative demo table (fictional, ${SNAPSHOT} snapshot). Demo checkout — no card details, no charge.</p>`;
 }
 
 export function renderSignup(ctx) {
@@ -40,15 +40,15 @@ export function renderSignup(ctx) {
   ${pageHero({
     eyebrow: 'Sign up', crumbs: [['/home', 'Home'], ['/packages', 'Packages'], ['/sign-up', 'Sign up']], klass: 'signup-hero',
     title: 'Sign up for your website', lede: 'Pick your package, agree to the terms and pay by card. Then send us your details, and your website goes live within 7 days of us getting them.',
-    extra: `<div class="guard-note signup-guard-note" role="note">${icon('lock')}<p><strong>No real card payment here.</strong> In the real sign-up, Paystack handles the card; your card details never reach us. No fixed term: cancel any time with 30 days’ notice.</p></div>`,
+    extra: `<div class="guard-note signup-guard-note" role="note">${icon('lock')}<p><strong>No real card payment here.</strong> In a real sign-up, a payment provider would handle the card; your card details would never reach us. No fixed term: cancel any time with 30 days’ notice.</p></div>`,
   }) }
   <section class="section band-paper signup-section">
     <div class="wrap signup-grid">
       <div class="signup-main">
         <div class="outside-sa">
           <h2>Signing up from outside South Africa?</h2>
-          <p>Card sign-up on this page charges in South African rand, for businesses in South Africa. Outside South Africa, WhatsApp us and we set up your billing in US dollars.</p>
-          <div class="hero-actions">${ext('https://wa.me/27662412155?text=Hi%20Position%20Xero%2C%20I%27m%20outside%20South%20Africa%20and%20would%20like%20to%20sign%20up.', `${icon('wa')}<span>WhatsApp us</span>`, 'btn btn-yellow')}</div>
+          <p>Card sign-up on this page is a simulated South African rand flow for businesses in South Africa. Outside South Africa, the demo shows billing in US dollars.</p>
+          <div class="hero-actions"><a class="btn btn-yellow" href="/contact">${icon('phone')}<span>Questions? Contact preview</span></a></div>
         </div>
         <div id="signup-fallback-note" class="inline-notice" role="status" ${state.warnings.length ? '' : 'hidden'}>${state.planId === 'minimum' && state.warnings.length ? 'If a package link was missing or invalid, we selected Minimum so your quote stays valid.' : ''}</div>
         <form id="signup-form" novalidate>
@@ -65,7 +65,7 @@ export function renderSignup(ctx) {
                 <label class="seg-radio"><input type="radio" name="currency" value="USD"${state.currency === 'USD' ? ' checked' : ''}><span>Outside SA · USD</span></label>
               </div></div>
             </div>
-            <p class="field-hint">USD is a labelled demo fixture from a USD-locale observation. We do not use location permission, IP lookup or live exchange rates.</p>
+            <p class="field-hint">USD values are an illustrative fictitious demo conversion fixture. We do not use location permission, IP lookup or live exchange rates.</p>
           </fieldset>
 
           <fieldset class="form-section">
@@ -75,7 +75,7 @@ export function renderSignup(ctx) {
               ${field({ id: 'su-name', name: 'name', label: 'Your full name', value: draft.name || '', required: true, autocomplete: 'name', placeholder: 'Alex Example' })}
             </div>
             <div class="form-row two">
-              ${field({ id: 'su-cell', name: 'cell', label: 'Cell or WhatsApp number', type: 'tel', value: draft.cell || '', required: true, autocomplete: 'tel', placeholder: '+27 00 000 0000', hint: 'Use a synthetic demo number; the mock adapter only checks format.' })}
+              ${field({ id: 'su-cell', name: 'cell', label: 'Cell or messaging number', type: 'tel', value: draft.cell || '', required: true, autocomplete: 'tel', placeholder: '+27 00 000 0000', hint: 'Use a synthetic demo number; the mock adapter only checks format.' })}
               ${field({ id: 'su-email', name: 'email', label: 'Email', type: 'email', value: draft.email || '', required: true, autocomplete: 'email', placeholder: 'alex@example.test' })}
             </div>
             <label class="check-field"><input type="checkbox" name="agree"${draft.agree ? ' checked' : ''}><span>I agree to the demo <a href="/subscription-agreement" data-legal-link="subscription">subscription agreement</a>, <a href="/terms" data-legal-link="terms">terms</a> and <a href="/privacy" data-legal-link="privacy">privacy summary</a>. I understand this is a recruitment demo and no real contract or payment is created.</span></label>

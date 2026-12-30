@@ -1,12 +1,12 @@
 import { PLANS, PLAN_IDS, getPlan, cheapestPlanFor, formatMoney, planCovers } from './pricing.js';
 
 /**
- * Website cost estimator — local demonstration.
- * Verified anchors from the public reference (observed 15 Nov 2026 and 29 Dec 2026):
+ * Website cost estimator — local demonstration using illustrative fictional figures
+ * (fictional demo table, 29 Dec 2026 snapshot). Not real vendor prices.
  * - defaults: 5 pages, no shop/bookings, new domain, 1 mailbox, DIY, 10 build hours,
  *   1 upkeep hour/month, R300/hour.
- * - default reference output: first year R7,490–R11,812; later years R4,490–R8,812.
- * Provider/agency ranges not fully verifiable are deliberately labelled demo approximations.
+ * - default demo output: first year R7,490–R11,812; later years R4,490–R8,812.
+ * Builder, provider and agency ranges are deliberately labelled fictional demo approximations.
  * All amounts below are integer cents (ZAR).
  */
 export const RAND = (rands) => Math.round(rands * 100);
@@ -102,7 +102,7 @@ function builderRange(input) {
 }
 
 function agencyRange(input) {
-  // Explicit demo approximation; default is anchored near the public reference R12,169–R33,069.
+  // Explicit fictional demo approximation; default is anchored near the demo table R12,169–R33,069.
   if (input.pages === '5' && !input.shop && !input.book) return [RAND(12059), RAND(32872)];
   let low = RAND(12000), high = RAND(33000);
   if (input.pages === '10') { low += RAND(6000); high += RAND(12000); }
@@ -173,16 +173,16 @@ export function calculateWebsiteCost(rawInput = COST_DEFAULTS) {
   if (input.who === 'diy') {
     chosen = { id: 'diy', firstYear: diyFirst, ongoing: diyOngoing, quoteOnly: false, planId: null };
     items.push(
-      { label: 'Website builder plan, a year', detail: 'Fixture range for a site that fits the options above.', range: builder },
-      { label: 'Your domain, first year', detail: input.domain === 'have' ? 'Existing domain renewal not included.' : 'Fixture renewal range (R110–R197).', range: domain },
-      { label: 'Email on your domain', detail: `${input.mail} mailbox${input.mail === 1 ? '' : 'es'} × R780–R1,415 a year.`, range: email },
+      { label: 'Builder plan (fictional), a year', detail: 'Fictional demo range for a site that fits the options above.', range: builder },
+      { label: 'Your domain, first year', detail: input.domain === 'have' ? 'Existing domain renewal not included.' : 'Fictional demo range (R110–R197).', range: domain },
+      { label: 'Email on your domain', detail: `${input.mail} mailbox${input.mail === 1 ? '' : 'es'} × R780–R1,415 a year (fictional demo).`, range: email },
       { label: 'Your time', detail: `${input.build} build hours + ${input.upkeep} upkeep hours/month × 12, at R${input.rate}/hour.`, range: [time, time] },
     );
   } else if (input.who === 'designer') {
     chosen = { id: 'designer', firstYear: agencyFirst, ongoing: agencyOngoing, quoteOnly: false, planId: null };
     items.push(
-      { label: 'Freelancer or agency build', detail: 'Explicit demo approximation; obtain real quotes before relying on it.', range: agency },
-      { label: 'Your domain, first year', detail: input.domain === 'have' ? 'Existing domain renewal not included.' : 'Fixture renewal range.', range: domain },
+      { label: 'Freelancer or agency build', detail: 'Fictional demo approximation; not a real quote.', range: agency },
+      { label: 'Your domain, first year', detail: input.domain === 'have' ? 'Existing domain renewal not included.' : 'Fictional demo range.', range: domain },
     );
   } else {
     chosen = pkg
@@ -210,12 +210,12 @@ export function calculateWebsiteCost(rawInput = COST_DEFAULTS) {
       firstYear: chosen.firstYear ? `${formatMoney(chosen.firstYear[0])} to ${formatMoney(chosen.firstYear[1])}` : 'Custom quote',
       ongoing: chosen.ongoing ? `${formatMoney(chosen.ongoing[0])} to ${formatMoney(chosen.ongoing[1])}` : 'Priced on your brief',
     },
-    assumptions: 'Demo estimate using a dated reference snapshot: package prices observed 29 Dec 2026; provider and agency amounts are explicit local fixtures. No quotation, no live exchange rate, and no guarantee.',
+    assumptions: 'Illustrative fictional figures — not real vendor prices. Demo estimate using the illustrative demo table (fictional, 29 Dec 2026 snapshot); builder, provider and agency amounts are fictional local fixtures. No quotation, no live exchange rate, and no guarantee.',
   };
 }
 
 export function costCitation() {
-  return 'Position Xero (2026). Website Cost Calculator South Africa — reference snapshot observed 15 Nov 2026; demo approximation for local evaluation. No live commercial offer.';
+  return 'Position Xero (2026). Website Cost Calculator South Africa — illustrative fictional demo figures (fictional, 29 Dec 2026 snapshot), not real vendor prices; fictional approximation for local evaluation. No live commercial offer.';
 }
 
 export const COST_FAQ = [
