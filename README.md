@@ -1,81 +1,168 @@
-# Position Xero — local demo (Phase 2)
+<div align="center">
 
-Projeto local de avaliação com:
+# Position Xero — Demo
 
-- **`/`** — a **primeira página original restaurada**: a experiência imersiva preservada (Three.js/GSAP/Lenis + 5 canvases), com badge de demo e guardião de CTAs externos. Os links dessa página abrem as novas páginas da Fase 2.
-- **`/experience`** — mesmo showcase imersivo (alias direto).
-- **`/home`** — homepage convencional criada na Fase 2 (mercado, planos, prévia do portfólio, promessas e FAQ), agora acessível pela marca/links das páginas internas, sem substituir a raiz.
+**A recruitment demo of a South African web design & SEO agency site — rebuilt from the ground up: a preserved Three.js/GSAP/Lenis immersive experience, a conventional conversion-focused website, and a fully simulated customer journey.**
 
-> **Recruitment demo · no real transactions.** Nada é enviado, cobrado, publicado ou apresentado como site oficial. Todas as páginas usam `noindex, nofollow, noarchive`. **Não há deploy configurado ou executado.**
+[![Live demo](https://img.shields.io/badge/Live%20demo-position--xero--demo.vercel.app-000?logo=vercel&logoColor=white)](https://position-xero-demo.vercel.app)
+[![Vite](https://img.shields.io/badge/Vite-8.4.6-646CFF?logo=vite&logoColor=white)](https://vite.dev)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ESM-F7DF1E?logo=javascript&logoColor=black)](#tech-stack)
+[![Tests](https://img.shields.io/badge/tests-18%20unit%20%C2%B7%2019%20e2e%20%C2%B7%2054%20routes-3fb950)](#testing)
+[![Demo](https://img.shields.io/badge/demo-no%20real%20transactions-ff6a00)](#disclaimer)
 
-## Rodar localmente
+<br />
+
+<img src="docs/media/root-scroll.gif" alt="Scrolling through the immersive / experience (Three.js + GSAP + Lenis)" width="800" />
+
+<sub>Scrolling the immersive `/` experience — recorded straight from the build with <code>scripts/capture-readme-gif.mjs</code>.</sub>
+
+</div>
+
+---
+
+## Live demo
+
+**https://position-xero-demo.vercel.app**
+
+| Route | What it is |
+| --- | --- |
+| `/` and `/experience` | The original immersive showcase, restored: WebGL scenes (Three.js), scroll choreography (GSAP + Lenis), 5 canvases, live clock and news ticker |
+| `/home` and all inner pages | The conventional site built in Phase 2: market, pricing, portfolio preview, process, FAQ, blog, careers and legal pages |
+
+| Home | Packages |
+| --- | --- |
+| ![Conventional homepage](docs/media/home.jpg) | ![Packages page](docs/media/packages.jpg) |
+
+## What is inside
+
+- **54 routes**, all reachable with zero broken, unknown or placeholder links:
+  - `/packages`, `/sign-up`, `/get-started`, `/work`, `/about`, `/contact`, `/how-we-work`, `/faq`, `/services`
+  - `/blog/` + 21 articles, `/careers` + 3 roles, `/cognexa`, `/seo`
+  - Location and guide pages (Pretoria, Johannesburg, South Africa), cost calculator, statistics and comparison pages
+  - Legal pages: `/terms`, `/privacy`, `/subscription-agreement`
+- **Simulated end-to-end flows**, all local and clearly labelled as demo:
+  - Checkout with success, failure, cancel and retry states — receipts like `DEMO-PAY-…`
+  - Onboarding (`DEMO-ONB-…`), contact (`DEMO-MSG-…`) and job applications (`DEMO-APP-…`)
+  - Currency switch (ZAR / USD) and monthly / yearly billing where `yearly = 11 × monthly`
+  - Sign-up query parameters validated with documented fallbacks
+- **External links are guarded**: WhatsApp, phone, email, socials and client sites only open after explicit confirmation, or stay in a synthetic message preview. Nothing is sent automatically.
+- **Demo chrome**: persistent “Recruitment demo · no real transactions” badge, dark theme toggle on the conventional site, and `X-Robots-Tag: noindex, nofollow, noarchive` on every response.
+
+## Tech stack
+
+| Layer | Choice |
+| --- | --- |
+| Build | [Vite](https://vite.dev) 8.4.6, vanilla JavaScript (ESM), multi-page build (`index.html`, `experience.html`, `home.html`) |
+| Immersive runtime | Three.js, GSAP, Lenis — preserved bundle served by `index.html` / `experience.html` |
+| Routing | Client-side router for the conventional site; Vite middleware in dev/preview and `vercel.json` rewrites in production |
+| Tests | `node:test` (unit), `playwright-core` with system Chrome (e2e, visual harness, navigation audit), Python + Pillow/numpy (SSIM comparator) |
+| Hosting | Vercel (project linked to this GitHub repository, production deployment on push) |
+
+```text
+.
+├── index.html / experience.html   # preserved immersive experience
+├── home.html                      # conventional site shell (SPA)
+├── src/
+│   ├── content.js, content-pages.js   # route content and page templates
+│   ├── main.js, ui.js                 # router and UI behaviour
+│   ├── pages/, lib/                   # page renderers and helpers
+│   └── styles.css
+├── public/                        # fonts, images, demo-guards.{js,css}, assets
+├── scripts/
+│   ├── capture-readme-gif.mjs     # regenerates docs/media/root-scroll.gif
+│   ├── visual-harness.mjs         # 64 captures across 5 viewports
+│   ├── compare-visuals.py         # SSIM / diff report
+│   └── navigation-audit.mjs       # BFS crawl of routes and links
+├── tests/                         # unit and e2e suites
+├── docs/                          # reports, inventories, media
+└── vercel.json                    # headers + SPA rewrites
+```
+
+## Run locally
 
 ```bash
 npm install
 npm run dev
-# http://127.0.0.1:5173/            → primeira página original / imersivo
-# http://127.0.0.1:5173/experience  → mesmo showcase imersivo
-# http://127.0.0.1:5173/home        → homepage convencional da Fase 2
+# http://127.0.0.1:5173/            immersive experience
+# http://127.0.0.1:5173/experience  same immersive showcase
+# http://127.0.0.1:5173/home        conventional homepage
 ```
 
-Build/preview:
+Build and preview the production bundle:
 
 ```bash
 npm run build
 npm run preview
-# http://127.0.0.1:4173/, /experience e /home
+# http://127.0.0.1:4173/ , /experience , /home
 ```
 
-## Rotas e fluxos
-
-- **54 rotas em escopo:** 52 pathnames HTML verificados no crawl + `/services` (secundária do briefing) + `/home` (home convencional local realocada da raiz por pedido do usuário). Cobertura: 54/54 implementadas, verificadas e alcançáveis; 0 links internos quebrados/desconhecidos/placeholders.
-- **P0/raiz:** `/` e `/experience` são o showcase imersivo original; `/home` é a homepage convencional da Fase 2.
-- **P1:** `/packages`, `/sign-up`, `/get-started`, `/work`, `/about`, `/contact`, `/how-we-work`, `/faq`, `/blog/`, 21 artigos, `/cognexa`, `/seo`, `/web-design-south-africa`, `/seo-south-africa`, `/website-cost-calculator-south-africa`, `/subscription-agreement`, `/terms`, `/privacy`.
-- **P2:** localizações (Pretória/Johannesburg), guias de preço/builder, estatísticas, `/careers` + 3 vagas.
-- **Moeda/billing:** ZAR e USD (fixture demo rotulada), monthly/yearly; `yearly = 11 × monthly`. Query de sign-up validada com fallback documentado.
-- **Demo local:** checkout com sucesso/falha/cancelar/retry e recibos `DEMO-PAY-…`; onboarding `DEMO-ONB-…`; contato `DEMO-MSG-…`; candidatura `DEMO-APP-…`. Nenhum dado real precisa ser informado; use dados sintéticos.
-- **Externo:** WhatsApp, telefone, e-mail, redes e sites de clientes só abrem por confirmação explícita (ou ficam em preview de mensagem sintética). Nada é enviado automaticamente.
-
-## Testes
+## Testing
 
 ```bash
-npm run test:unit        # 18 testes (node:test)
-npm run test:e2e         # 19 cenários Playwright (build + Chrome headless)
-npm run test:visual      # 64 capturas em 5 viewports + SSIM/diff
-npm run test:navigation  # auditoria BFS de rotas/links/404
-npm test                 # tudo em sequência
+npm run test:unit        # 18 unit tests (node:test)
+npm run test:e2e         # 19 Playwright scenarios (build + headless Chrome)
+npm run test:visual      # 64 captures in 5 viewports + SSIM/diff report
+npm run test:navigation  # BFS audit of routes, links and 404s
+npm test                 # everything in sequence
 ```
 
-- `playwright-core` usa o Chrome instalado do sistema; defina `CHROME_PATH` se necessário.
-- O comparador visual usa Python com Pillow/numpy; por padrão o script chama `${VISUAL_PYTHON:-/usr/bin/python3}`; em outra máquina use `VISUAL_PYTHON=python3 npm run test:visual` após instalar as libs.
+Last recorded run:
 
-### Últimos resultados efetivos
-- Build Vite 8.4.6: **PASS**.
-- Unitários: **18/18 PASS**.
-- E2E: **19/19 PASS** — nenhum request externo ou método mutante (`POST/PUT/PATCH/DELETE`) em nenhum cenário; 0 erros de runtime.
-- Navegação: **54/54** rotas, 0 links quebrados/desconhecidos/placeholders.
-- Visual (após passada mobile): 58 pares comparados; SSIM mediano geral **0,6645**; `/experience` fim **0,8262** e topo **0,7931**; páginas convencionais **0,6389**; mobile 390×844 **0,6940** e 360×800 **0,6804**. O alvo stretch de 0,95 **não foi atingido** em todas as páginas autorais — ver limitações no relatório visual.
-- Performance headless (E19, 3 s scroll): última execução **30,0 fps médios** (91 frames, frame médio 33,33 ms, pior 33,4 ms) sob carga do host (load ~7,9); execuções anteriores idênticas: **57–60 fps**, pior frame 16,8–166,7 ms. O teste exige ≥30 fps e passou. Baseline headed da Fase 1: 120 fps.
+| Suite | Result |
+| --- | --- |
+| Build (Vite 8.4.6) | PASS |
+| Unit | 18 / 18 PASS |
+| End-to-end | 19 / 19 PASS — no external requests, no mutating HTTP methods in any scenario, 0 runtime errors |
+| Navigation | 54 / 54 routes, 0 broken / unknown / placeholder links |
+| Visual (after mobile pass) | 58 pairs compared; median SSIM 0.6645 overall — `/experience` bottom 0.8262, top 0.7931; conventional pages 0.6389; mobile 0.6940 (390×844) and 0.6804 (360×800). The 0.95 stretch target was not reached on authored pages — see the visual report for limitations |
+| Performance (headless, 3 s scroll) | 30.0 fps average on the last run under host load; earlier identical runs 57–60 fps. Phase 1 headed baseline: 120 fps |
 
-## Limitações principais
+Notes:
 
-- Páginas convencionais e conteúdo editorial são **implementações/textos autorais** inspirados no inventário público, não clones de HTML/CSS/JS nem cópia de prosa original. A passada mobile alinhou cabeçalho, tipografia, botões, gutters e ritmo ao layout de referência (SSIM mobile ~0,69), mas não é pixel-perfect absoluto (páginas ainda em ~0,59–0,71; `work` ~0,44 por usar arte própria no lugar das mídias proprietárias).
-- O `/` e `/experience` mantêm o runtime capturado com autorização declarada do cliente; os demais fluxos foram implementados sem copiar código original.
-- Resumos legais são demonstrações não vinculantes; preços são snapshot datado (29 Dez 2026), não oferta vigente.
-- Sem dispositivo móvel real, leitor de tela, axe/Lighthouse, zoom 200% ou lint/typecheck (projeto JS/ESM; build + testes).
-- **`vercel.json` da Fase 1 não foi alterado** por instrução. Antes de qualquer hospedagem futura, ele precisará manter `/` em `index.html` (imersivo), `/experience` para `experience.html` e adicionar fallback SPA para `/home.html`; nada de Vercel foi executado.
+- `playwright-core` drives the system Chrome (`CHROME_PATH` overrides the path).
+- The visual comparator calls `${VISUAL_PYTHON:-/usr/bin/python3}`; on another machine install Pillow and numpy and run `VISUAL_PYTHON=python3 npm run test:visual`.
 
-## Documentação
+## Regenerate the demo GIF
 
-- `docs/phase-2-flow-report.md` — jornadas, resultados E2E e limites real/demo.
-- `docs/phase-2-visual-report.md` — método, scores SSIM, piores/melhores pares e limitações.
-- `docs/phase-2-test-report.md` — comandos, contagens e evidências.
-- `docs/phase-2-handoff.md` — arquitetura, rodar/testar, revisão e pré-requisitos de hospedagem futura.
-- `docs/phase-2-route-inventory.json` e `docs/phase-2-navigation-audit.json` — inventário final e auditoria.
-- `docs/reverse-engineering/` — inventário/fluxos de referência pré-implementação.
-- `research/reports/` — oito relatórios da Fase 1 (stack, visual spec, cena 3D, timeline, interações, responsivo, performance, plano).
-- `artifacts/visual/phase-2/` e `research/reference/` — capturas privadas (ignoradas pelo Git).
+```bash
+node scripts/capture-readme-gif.mjs
+# writes docs/media/root-scroll.gif
+```
 
-## Privacidade e autorização
+The script boots `vite preview`, opens `/` in headless Chrome with WebGL enabled, performs a smooth eased scroll with real wheel events (so Lenis and GSAP react exactly as for a visitor), records the viewport, trims the loader, and converts to GIF with ffmpeg + palette, optionally optimizing with `gifsicle` (`--lossy=30`). Requirements: Chrome, `ffmpeg`, and `gifsicle` for the smallest file.
 
-Os assets de marca, imagens de projetos, fontes e o bundle do `/experience` foram capturados após Jordão declarar autorização do cliente para engenharia reversa. Mantenha o repositório privado e não publique sem aprovação. O novo site convencional não deve ser apresentado como site oficial. Nenhum deploy foi feito.
+## Deployment
+
+Production: **https://position-xero-demo.vercel.app** — a Vercel project linked to this repository, built with the detected Vite preset (`vite build` → `dist`) and deployed on every push to `main`.
+
+`vercel.json` keeps:
+
+- `X-Robots-Tag: noindex, nofollow, noarchive` on every response;
+- `/` and `/experience` on the immersive `index.html`;
+- every other extensionless path on `home.html`, mirroring the Vite dev/preview rewrite so SPA routes such as `/packages` or `/blog/what-is-seo` resolve in production.
+
+`.vercel/` and local env files are ignored by Git.
+
+## Documentation
+
+- `docs/phase-2-flow-report.md` — journeys, end-to-end results and demo/real boundaries
+- `docs/phase-2-visual-report.md` — method, SSIM scores, best/worst pairs and limitations
+- `docs/phase-2-test-report.md` — commands, counts and evidence
+- `docs/phase-2-handoff.md` — architecture, how to run/test, review and hosting notes
+- `docs/phase-2-route-inventory.json`, `docs/phase-2-navigation-audit.json` — final inventory and audit
+- `docs/reverse-engineering/` — pre-implementation reference inventory and flows
+- `research/reports/` — eight Phase 1 reports (stack, visual spec, 3D scene, timeline, interactions, responsive, performance, plan)
+- `artifacts/visual/phase-2/` and `research/reference/` — private captures (ignored by Git)
+
+## Known limitations
+
+- Conventional pages and editorial copy are **authored implementations** inspired by the public inventory — not clones of the original HTML/CSS/JS and not copies of its prose. The mobile pass aligned headers, type, buttons, gutters and rhythm (mobile SSIM ~0.69), but it is not pixel-perfect (authored pages sit around 0.59–0.71; `work` ~0.44 because original proprietary media was replaced with original art).
+- `/` and `/experience` keep the captured runtime, used with the client's declared authorization; the remaining flows were implemented without copying original code.
+- Legal summaries are non-binding demonstrations; prices are a dated snapshot (29 Dec 2026), not a current offer.
+- Not yet covered: real mobile devices, screen readers, axe/Lighthouse, 200% zoom, lint/typecheck.
+
+## Disclaimer
+
+**Recruitment demo · no real transactions.** Nothing is sent, charged, published or presented as an official site. All flows use synthetic data (`DEMO-*` identifiers) and every page is marked `noindex, nofollow, noarchive`.
+
+Brand assets, project imagery, fonts and the `/experience` bundle were captured after the client's authorization for reverse engineering was declared. Please do not present this rebuild as the official website.
