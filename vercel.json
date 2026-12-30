@@ -18,6 +18,10 @@
     {
       "source": "/experience/",
       "destination": "/index.html"
+    },
+    {
+      "source": "/((?!.*\\..*).*)",
+      "destination": "/home.html"
     }
   ]
 }

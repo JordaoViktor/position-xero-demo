@@ -9,3 +9,5 @@ research/reference/*
 # Private visual outputs from the rebuild/reference harness
 artifacts/visual/*
 !artifacts/visual/.gitkeep
+.vercel
+.env*
