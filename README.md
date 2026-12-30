@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="docs/media/root-scroll.gif" alt="Scrolling through the immersive / experience (Three.js + GSAP + Lenis)" width="800" />
+![Scrolling through the immersive / experience (Three.js + GSAP + Lenis)](docs/media/root-scroll.gif)
 
 <sub>Scrolling the immersive `/` experience — recorded straight from the build with <code>scripts/capture-readme-gif.mjs</code>.</sub>
 

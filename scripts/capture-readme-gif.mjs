@@ -12,9 +12,9 @@ const WIDTH = 1280;
 const HEIGHT = 720;
 const TRIM_START = process.env.GIF_TRIM_START || '4.2';
 const FPS = process.env.GIF_FPS || '8';
-const SCALE = process.env.GIF_WIDTH || '800';
+const SCALE = process.env.GIF_WIDTH || '760';
 const COLORS = process.env.GIF_COLORS || '128';
-const LOSSY = process.env.GIF_LOSSY || '30';
+const LOSSY = process.env.GIF_LOSSY || '50';
 const TMP = await fs.mkdtemp(path.join(os.tmpdir(), 'px-gif-'));
 
 let server, browser;
