@@ -2,7 +2,7 @@
 .px-demo-modal {
   position: fixed; inset: 0; z-index: 2147483645; display: flex; align-items: center; justify-content: center;
   padding: 20px; background: rgba(4, 9, 24, 0.74); backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px);
-  font-family: 'Satoshi', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; color: #0c1b48;
+  font-family: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; color: #0c1b48;
 }
 .px-demo-dialog {
   width: min(100%, 540px); max-height: calc(100vh - 40px); overflow: auto; background: #f4f8ff;
@@ -10,7 +10,7 @@
   padding: 26px; position: relative;
 }
 .px-demo-kicker { margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.16em; font-size: 11px; font-weight: 700; color: #67718a; }
-.px-demo-dialog h2 { margin: 0 0 10px; font-family: 'General Sans', 'Inter', system-ui, sans-serif; font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.08; letter-spacing: -0.03em; font-weight: 600; }
+.px-demo-dialog h2 { margin: 0 0 10px; font-family: 'Inter Variable', Inter, system-ui, sans-serif; font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.08; letter-spacing: -0.03em; font-weight: 600; }
 .px-demo-dialog p { margin: 0 0 14px; line-height: 1.55; font-size: 15px; color: #34405e; }
 .px-demo-destination { display: block; margin: 0 0 16px; padding: 12px 14px; border-radius: 12px; background: #e4edfc; border: 1px solid rgba(12,27,72,0.12); color: #0c1b48; font: 500 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-word; }
 .px-demo-preview { margin: 0 0 16px; padding: 14px; border-radius: 14px; background: #0c1b48; color: #eaf1ff; font-size: 14px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
@@ -26,7 +26,7 @@
   display: inline-flex; align-items: center; gap: 7px; max-width: calc(100vw - 28px);
   padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(242, 234, 30, 0.7);
   background: rgba(12, 27, 72, 0.94); color: #fff; box-shadow: 0 8px 22px rgba(4, 9, 24, 0.25);
-  font: 600 11px/1.2 'Satoshi', Inter, system-ui, sans-serif; letter-spacing: 0.02em; text-align: center;
+  font: 600 11px/1.2 'Inter Variable', Inter, system-ui, sans-serif; letter-spacing: 0.02em; text-align: center;
 }
 #px-demo-badge::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #f2ea1e; flex: 0 0 auto; }
 #px-demo-badge.px-demo-badge--immersive {
