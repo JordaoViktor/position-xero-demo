@@ -1511,3 +1511,595 @@ html[data-experience-mode='still'] .exp-chapter-inner {
     transform: none;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Light editorial section after the dark scroll chapters ("#more")
+   A deliberate shift of layout, palette and rhythm so the page does not stay
+   in the same dark 3D aesthetic from top to bottom.
+   -------------------------------------------------------------------------- */
+
+.exp-light {
+  --light-bg: #F4F1EA;
+  --light-paper: #FBFAF6;
+  --light-ink: #0B1220;
+  --light-muted: #4C5A6E;
+  --light-line: rgba(11, 18, 32, 0.13);
+  --light-cyan: #0A7C94;
+  --light-accent: #C2551B;
+
+  position: relative;
+  z-index: 3;
+  overflow: hidden;
+  color: var(--light-ink);
+  background-color: var(--light-bg);
+  background-image:
+    radial-gradient(rgba(11, 18, 32, 0.13) 1px, transparent 1.4px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0) 26%);
+  background-size: 22px 22px, 100% 100%;
+  box-shadow: 0 -50px 90px rgba(0, 0, 0, 0.36);
+  font-family: var(--exp-font-sans);
+}
+
+.exp-light::before,
+.exp-light::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(10px);
+}
+
+.exp-light::before {
+  top: 90px;
+  right: -170px;
+  width: 540px;
+  height: 540px;
+  background: radial-gradient(circle, rgba(86, 223, 255, 0.24), transparent 66%);
+}
+
+.exp-light::after {
+  bottom: 180px;
+  left: -190px;
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(255, 138, 69, 0.2), transparent 66%);
+}
+
+.exp-light-spot {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  background:
+    radial-gradient(520px circle at var(--lx, 70%) var(--ly, 18%), rgba(86, 223, 255, 0.2), transparent 62%),
+    radial-gradient(420px circle at var(--lx, 70%) calc(var(--ly, 18%) + 70px), rgba(255, 138, 69, 0.14), transparent 60%);
+}
+
+.exp-light[data-pointer='true'] .exp-light-spot {
+  opacity: 1;
+}
+
+.exp-light-marquee {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  padding: 14px 0;
+  border-top: 1px solid var(--light-line);
+  border-bottom: 1px solid var(--light-line);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.exp-light-marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  width: max-content;
+  animation: exp-marquee 30s linear infinite;
+}
+
+.exp-light-marquee-track span {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  color: var(--light-ink);
+  font-family: var(--exp-font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.exp-light-marquee-track span::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--light-accent);
+}
+
+@keyframes exp-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.exp-light-inner {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  padding: clamp(56px, 8vw, 112px) clamp(20px, 4vw, 44px) clamp(72px, 9vw, 132px);
+}
+
+.exp-light-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 clamp(12px, 1.6vw, 20px);
+  color: var(--light-cyan);
+  font-family: var(--exp-font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.exp-light-eyebrow::before {
+  content: '';
+  width: 26px;
+  height: 2px;
+  flex: none;
+  background: var(--light-accent);
+}
+
+.exp-light-head h2 {
+  margin: 0 0 clamp(18px, 2.4vw, 28px);
+  font-family: var(--exp-font-sans);
+  font-size: clamp(2.7rem, 7.4vw, 6rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.94;
+  color: var(--light-ink);
+}
+
+.exp-light-head h2 em {
+  font-style: normal;
+  color: var(--light-accent);
+}
+
+.exp-light-lede {
+  max-width: 62ch;
+  margin: 0;
+  color: var(--light-muted);
+  font-size: clamp(1.02rem, 1.35vw, 1.2rem);
+  line-height: 1.62;
+}
+
+.exp-light-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: clamp(22px, 2.8vw, 34px);
+}
+
+.exp-light-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 22px;
+  border: 1px solid var(--light-line);
+  border-radius: 999px;
+  background: var(--light-paper);
+  color: var(--light-ink);
+  font-family: var(--exp-font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  transition: transform 0.25s var(--exp-ease), box-shadow 0.25s var(--exp-ease), background-color 0.25s ease, color 0.25s ease;
+}
+
+.exp-light-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(11, 18, 32, 0.12);
+}
+
+.exp-light-btn--dark {
+  border-color: var(--light-ink);
+  background: var(--light-ink);
+  color: #F7F8FA;
+}
+
+.exp-light-btn--dark:hover {
+  background: #17233A;
+}
+
+.exp-light-btn--ghost {
+  background: transparent;
+}
+
+.exp-light-btn:focus-visible,
+.exp-light a:focus-visible {
+  outline: 2px solid var(--light-cyan);
+  outline-offset: 3px;
+}
+
+.exp-light-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 32px);
+  margin-top: clamp(44px, 6vw, 76px);
+  padding-top: clamp(22px, 3vw, 34px);
+  border-top: 1px solid var(--light-line);
+}
+
+.exp-light-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.exp-light-stats strong {
+  font-size: clamp(2.3rem, 4.6vw, 3.8rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: var(--light-ink);
+}
+
+.exp-light-stats span {
+  color: var(--light-muted);
+  font-family: var(--exp-font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.exp-light-block,
+.exp-light-cta {
+  margin-top: clamp(56px, 8vw, 104px);
+}
+
+.exp-light-block-head h3,
+.exp-light-cta h3 {
+  margin: 0 0 clamp(18px, 2.4vw, 28px);
+  font-family: var(--exp-font-sans);
+  font-size: clamp(2rem, 3.8vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+  color: var(--light-ink);
+}
+
+.exp-light-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--light-line);
+}
+
+.exp-light-list li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(14px, 2.4vw, 28px);
+  padding: clamp(18px, 2.4vw, 26px) 6px;
+  border-bottom: 1px solid var(--light-line);
+  transition: background-color 0.3s ease, padding-left 0.35s var(--exp-ease);
+}
+
+.exp-light-list li:hover {
+  padding-left: 16px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.exp-light-num {
+  color: var(--light-accent);
+  font-family: var(--exp-font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.exp-light-list h4 {
+  margin: 0 0 6px;
+  font-size: clamp(1.08rem, 1.5vw, 1.3rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--light-ink);
+}
+
+.exp-light-list p {
+  max-width: 62ch;
+  margin: 0;
+  color: var(--light-muted);
+  font-size: 0.98rem;
+  line-height: 1.58;
+}
+
+.exp-light-list li > a {
+  color: var(--light-ink);
+  font-family: var(--exp-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid var(--light-ink);
+  padding-bottom: 3px;
+  white-space: nowrap;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.exp-light-list li > a:hover {
+  color: var(--light-cyan);
+  border-color: var(--light-cyan);
+}
+
+.exp-light-cases {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: clamp(12px, 1.6vw, 18px);
+}
+
+.exp-light-cases a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 20px 22px;
+  border: 1px solid var(--light-line);
+  border-top: 3px solid var(--accent, var(--light-cyan));
+  border-radius: 18px;
+  background: var(--light-paper);
+  color: var(--light-ink);
+  text-decoration: none;
+  box-shadow: 0 10px 26px rgba(11, 18, 32, 0.05);
+  transition: transform 0.3s var(--exp-ease), box-shadow 0.3s var(--exp-ease);
+}
+
+.exp-light-cases a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(11, 18, 32, 0.12);
+}
+
+.exp-light-case-tag {
+  align-self: flex-start;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(11, 18, 32, 0.07);
+  color: var(--light-muted);
+  font-family: var(--exp-font-mono);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.exp-light-cases strong {
+  font-size: 1.16rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.exp-light-cases small {
+  color: var(--light-muted);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.exp-light-cta {
+  padding: clamp(28px, 5vw, 64px);
+  border-radius: 28px;
+  border: 1px solid rgba(11, 18, 32, 0.08);
+  background:
+    radial-gradient(120% 140% at 100% 0%, rgba(255, 255, 255, 0.8), transparent 55%),
+    linear-gradient(135deg, #FFE4C6 0%, #E8F5FF 100%);
+  box-shadow: 0 26px 60px rgba(11, 18, 32, 0.08);
+}
+
+.exp-light-cta > p:not(.exp-light-eyebrow):not(.exp-light-note) {
+  max-width: 62ch;
+  margin: 0;
+  color: #2B3A4E;
+  font-size: clamp(1rem, 1.3vw, 1.14rem);
+  line-height: 1.6;
+}
+
+.exp-light-note {
+  margin: clamp(20px, 2.6vw, 30px) 0 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(11, 18, 32, 0.14);
+  color: var(--light-muted);
+  font-family: var(--exp-font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+}
+
+/* Reveal-on-scroll for the light section (disabled in still/static/reduced modes) */
+.exp-light [data-light-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  filter: blur(6px);
+  transition:
+    opacity 0.7s var(--exp-ease) var(--d, 0ms),
+    transform 0.7s var(--exp-ease) var(--d, 0ms),
+    filter 0.7s var(--exp-ease) var(--d, 0ms);
+}
+
+.exp-light [data-light-reveal].is-in {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+html[data-experience-mode='still'] .exp-light [data-light-reveal],
+html[data-experience-mode='static'] .exp-light [data-light-reveal] {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+  transition: none !important;
+}
+
+html[data-experience-mode='still'] .exp-light-marquee-track,
+html[data-experience-mode='static'] .exp-light-marquee-track {
+  animation: none !important;
+}
+
+/* The footer becomes part of the light editorial surface */
+.exp-light + .exp-footer {
+  background: var(--light-bg);
+  border-top-color: rgba(11, 18, 32, 0.13);
+  color: #4C5A6E;
+}
+
+.exp-light + .exp-footer .exp-footer-nav a {
+  color: #4C5A6E;
+}
+
+.exp-light + .exp-footer .exp-footer-nav a:hover {
+  color: #0B1220;
+  border-bottom-color: #C2551B;
+}
+
+@media (max-width: 900px) {
+  .exp-light-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .exp-light-list li {
+    grid-template-columns: auto minmax(0, 1fr);
+    row-gap: 10px;
+  }
+
+  .exp-light-list li > a {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 520px) {
+  .exp-light-head h2 {
+    font-size: clamp(2.4rem, 12vw, 3.2rem);
+  }
+
+  .exp-light-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .exp-light-btn {
+    width: 100%;
+  }
+
+  .exp-light-cases {
+    grid-template-columns: 1fr;
+  }
+
+  .exp-light-marquee-track {
+    gap: 20px;
+  }
+
+  .exp-light-marquee-track span {
+    gap: 20px;
+    font-size: 10.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exp-light-marquee-track { animation: none !important; }
+  .exp-light [data-light-reveal] { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+}
+
+/* Shared light tokens (so the footer sibling and the adaptive header can use them) */
+:root {
+  --light-bg: #F4F1EA;
+  --light-paper: #FBFAF6;
+  --light-ink: #0B1220;
+  --light-muted: #4C5A6E;
+  --light-line: rgba(11, 18, 32, 0.13);
+  --light-cyan: #0A7C94;
+  --light-accent: #C2551B;
+}
+
+.exp-light + .exp-footer {
+  background: var(--light-bg);
+  border-top-color: var(--light-line);
+  color: var(--light-muted);
+}
+
+.exp-light + .exp-footer .exp-footer-note {
+  color: var(--light-muted);
+}
+
+.exp-light + .exp-footer .exp-footer-nav a {
+  color: var(--light-muted);
+}
+
+.exp-light + .exp-footer .exp-footer-nav a:hover {
+  color: var(--light-ink);
+  border-bottom-color: var(--light-accent);
+}
+
+/* The fixed header adapts to the light surface once the light section comes in */
+.exp-header,
+.exp-brand,
+.exp-brand-mark,
+.exp-demo-tag {
+  transition: background-color 0.4s ease, border-color 0.4s ease, color 0.35s ease;
+}
+
+html[data-experience-light='true'] .exp-header {
+  background: linear-gradient(180deg, rgba(244, 241, 234, 0.96) 0%, rgba(244, 241, 234, 0.84) 72%, rgba(244, 241, 234, 0.62) 100%);
+  border-bottom-color: var(--light-line);
+}
+
+html[data-experience-light='true'] .exp-brand {
+  color: var(--light-ink);
+}
+
+html[data-experience-light='true'] .exp-brand-mark {
+  color: var(--light-ink);
+}
+
+html[data-experience-light='true'] .exp-demo-tag {
+  border-color: rgba(194, 85, 27, 0.55);
+  background: rgba(194, 85, 27, 0.1);
+  color: #A84514;
+}
+
+html[data-experience-light='true'] .exp-chapter-nav a {
+  color: var(--light-muted);
+}
+
+html[data-experience-light='true'] .exp-chapter-nav a:hover {
+  color: var(--light-ink);
+  border-color: var(--light-line);
+  background: rgba(11, 18, 32, 0.04);
+}
+
+html[data-experience-light='true'] .exp-chapter-nav a[aria-current='true'] {
+  color: var(--light-ink);
+  border-color: rgba(10, 124, 148, 0.55);
+  background: rgba(10, 124, 148, 0.1);
+}
+
+html[data-experience-light='true'] .exp-chapter-nav a[aria-current='true']::before {
+  background: var(--light-cyan);
+}
+
+html[data-experience-light='true'] .exp-site-nav a {
+  color: var(--light-muted);
+}
+
+html[data-experience-light='true'] .exp-site-nav a:hover {
+  color: var(--light-ink);
+  border-bottom-color: var(--light-accent);
+}

@@ -8,6 +8,7 @@ import { CHAPTERS, chapterStateAt } from './timeline.js';
 import { createScroll } from './scroll.js';
 import { createStage } from './renderer.js';
 import { mountCalculator } from './ui/calculator.js';
+import { mountLightSection } from './ui/light-section.js';
 import { getCurrency } from '../lib/prefs.js';
 
 const HTML = document.documentElement;
@@ -27,6 +28,7 @@ const sections = [...document.querySelectorAll('.exp-chapter[data-chapter]')];
 let stage = null;
 let scroll = null;
 let calculator = null;
+let lightSection = null;
 let state = chapterStateAt(0);
 let mode = still ? 'still' : (reducedMotionQuery.matches ? 'static' : 'motion');
 let destroyed = false;
@@ -151,6 +153,7 @@ function destroy() {
   if (scroll) { scroll.destroy(); scroll = null; }
   if (stage) { stage.dispose(); stage = null; }
   if (calculator) { calculator.destroy(); calculator = null; }
+  if (lightSection) { lightSection.destroy(); lightSection = null; }
   window.removeEventListener('resize', onResize);
   document.removeEventListener('click', onAnchorClick);
   reducedMotionQuery.removeEventListener('change', onReducedMotionChange);
@@ -170,6 +173,8 @@ function init() {
       console.warn('[experience] Calculator could not mount.', error);
     }
   }
+
+  lightSection = mountLightSection(document);
 
   scroll = createScroll({
     track,

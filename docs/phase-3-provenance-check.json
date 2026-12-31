@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:59:11.453Z",
+  "generatedAt": "2026-12-31T18:17:21.437Z",
   "ok": true,
   "checks": [
     {
@@ -12,7 +12,7 @@
       "id": "B",
       "name": "Source references contain no captured or real-world tokens",
       "ok": true,
-      "detail": "Scanned 40 source/config files; no forbidden strings found."
+      "detail": "Scanned 41 source/config files; no forbidden strings found."
     },
     {
       "id": "C",

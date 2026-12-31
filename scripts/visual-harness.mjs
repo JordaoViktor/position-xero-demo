@@ -110,6 +110,27 @@ try {
       console.error('captured', vpId, 'alias-proof');
     }
 
+    {
+      const route = '/?still=1';
+      const label = `${vpId} light-more`;
+      await page.goto(BASE + route, { waitUntil: 'load', timeout: 60000 });
+      try {
+        await page.waitForFunction(() => document.documentElement.dataset.experienceReady === 'true', { timeout: 30000 });
+      } catch (error) {
+        audit.readinessErrors.push({ page: label, route, message: error.message.split('\n')[0] });
+      }
+      await page.waitForTimeout(200);
+      await page.evaluate(() => {
+        const el = document.getElementById('more');
+        if (el) window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY);
+      });
+      await page.waitForTimeout(450);
+      const file = path.join(dir, 'light-more.png');
+      await page.screenshot({ path: file, type: 'png' });
+      manifest.captures.push({ viewport: vpId, route: '/?still=1#more', slug: 'light-more', file, width, height, kind: 'immersive-light' });
+      console.error('captured', vpId, 'light-more');
+    }
+
     for (const [slug, route] of ROUTES) {
       await page.goto(BASE + route, { waitUntil: 'domcontentloaded', timeout: 45000 });
       await page.waitForSelector('#main');
@@ -178,6 +199,7 @@ try {
     total: manifest.captures.length,
     immersiveProgress: manifest.captures.filter((c) => c.kind === 'immersive').length,
     immersiveAlias: manifest.captures.filter((c) => c.kind === 'immersive-alias').length,
+    immersiveLight: manifest.captures.filter((c) => c.kind === 'immersive-light').length,
     conventional: manifest.captures.filter((c) => c.kind === 'conventional').length,
     states: manifest.captures.filter((c) => c.kind === 'state').length,
   };

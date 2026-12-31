@@ -233,6 +233,7 @@ def main():
                 for vp in viewports_in_manifest
             },
             'progressCaptures': len([c for c in captures if c.get('kind') == 'immersive']),
+            'lightCaptures': len([c for c in captures if c.get('kind') == 'immersive-light']),
             'aliasProofCaptures': len(aliases),
             'conventionalCaptures': len([c for c in captures if c.get('kind') == 'conventional']),
             'states': states,
@@ -272,15 +273,16 @@ def main():
     lines.append(f'- Immersive progress points per viewport: {len(m.get("progressPoints", []))} ({", ".join(str(int(round(p * 100))) for p in m.get("progressPoints", []))})')
     lines.append(f'- Immersive progress captures: {report["coverage"]["progressCaptures"]}')
     lines.append(f'- `/experience` alias-proof captures: {report["coverage"]["aliasProofCaptures"]}')
+    lines.append(f'- Immersive light-section captures (`#more`): {report["coverage"]["lightCaptures"]}')
     lines.append(f'- Conventional captures: {report["coverage"]["conventionalCaptures"]}')
     lines.append(f'- Interactive state captures (desktop): {len(states)}')
     lines.append(f'- Total captures: {len(captures)}')
     lines.append('')
-    lines.append('| Viewport | Progress | Alias proof | Conventional | Total |')
-    lines.append('| --- | ---: | ---: | ---: | ---: |')
+    lines.append('| Viewport | Progress | Alias proof | Light | Conventional | Total |')
+    lines.append('| --- | ---: | ---: | ---: | ---: | ---: |')
     for vp in viewports_in_manifest:
         caps = [c for c in captures if c.get('viewport') == vp]
-        lines.append(f'| {vp} | {len([c for c in caps if c.get("kind") == "immersive"])} | {len([c for c in caps if c.get("kind") == "immersive-alias"])} | {len([c for c in caps if c.get("kind") == "conventional"])} | {len(caps)} |')
+        lines.append(f'| {vp} | {len([c for c in caps if c.get("kind") == "immersive"])} | {len([c for c in caps if c.get("kind") == "immersive-alias"])} | {len([c for c in caps if c.get("kind") == "immersive-light"])} | {len([c for c in caps if c.get("kind") == "conventional"])} | {len(caps)} |')
     lines.append('')
     lines.append('## Blank check')
     lines.append('')

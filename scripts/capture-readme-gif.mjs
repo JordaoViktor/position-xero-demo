@@ -10,11 +10,11 @@ const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Conte
 const OUT = process.env.GIF_OUT || 'docs/media/root-scroll.gif';
 const WIDTH = 1280;
 const HEIGHT = 720;
-const TRIM_START = process.env.GIF_TRIM_START || '4.2';
-const FPS = process.env.GIF_FPS || '8';
-const SCALE = process.env.GIF_WIDTH || '760';
-const COLORS = process.env.GIF_COLORS || '128';
-const LOSSY = process.env.GIF_LOSSY || '50';
+const TRIM_START = process.env.GIF_TRIM_START || '4.6';
+const FPS = process.env.GIF_FPS || '7';
+const SCALE = process.env.GIF_WIDTH || '700';
+const COLORS = process.env.GIF_COLORS || '96';
+const LOSSY = process.env.GIF_LOSSY || '60';
 const TMP = await fs.mkdtemp(path.join(os.tmpdir(), 'px-gif-'));
 
 let server, browser;

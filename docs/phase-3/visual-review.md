@@ -3,13 +3,13 @@
 All captures and recordings below were produced from the new Phase 3 build (branch
 `feat/independent-immersive-experience`). No captures from the captured runtime or from
 Phase 2 are reused. Machine-generated numbers live in `docs/phase-3-visual-report.md`
-(190 captures, 190 non-blank, diagnostic SSIM only) and `docs/phase-3-test-results.json`.
+(195 captures, 195 non-blank, diagnostic SSIM only) and `docs/phase-3-test-results.json`.
 
 ## Regenerated README media (tracked)
 
 | File | How | Notes |
 | --- | --- | --- |
-| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 4.69 MB, 760×450, 8 fps, ~16.6 s, below GitHub's 5 MB inline limit; includes the ambient aura/grain, progress rail and chapter cross-fades |
+| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 4.23 MB, 700×394, 7 fps, ~16.1 s, below GitHub's 5 MB inline limit; includes the ambient aura/grain, progress rail, chapter cross-fades and the final white editorial section |
 | `docs/media/home.jpg` | `artifacts/visual/phase-3/desktop/home.jpg` (1440×900, from the new harness) | Conventional demo home with fictional content |
 | `docs/media/packages.jpg` | `artifacts/visual/phase-3/desktop/packages.jpg` | Demo packages page |
 | `docs/media/work.jpg` | `artifacts/visual/phase-3/desktop/work.jpg` | Fictional portfolio demo |
@@ -21,8 +21,9 @@ implementation and the fictional dataset.
 
 - `scripts/record-motion.mjs` records `/` in motion mode at 1280×720 (hold 3.2 s → 13 s eased
   wheel scroll through every chapter → 1.6 s end hold) and converts to mp4.
-- Outputs: `artifacts/visual/phase-3/motion/experience-scroll.mp4` (3.52 MB) and
-  `artifacts/visual/phase-3/motion/experience-scroll.webm` (4.52 MB).
+- Outputs: `artifacts/visual/phase-3/motion/experience-scroll.mp4` (5.04 MB) and
+  `artifacts/visual/phase-3/motion/experience-scroll.webm` (4.62 MB); the clip continues into the
+  light editorial section after the dark chapters.
 - Review contact sheets (local, generated from `artifacts/visual/phase-3/**` captures with
   Pillow): `artifacts/visual/phase-3/review/contact-sheet-{desktop,mobile,tablet}.png` and
   `contact-sheet-boundaries-desktop.png`.
@@ -37,6 +38,22 @@ implementation and the fictional dataset.
   entered values).
 - Every capture passed the blank check (mean ≥ 3, std ≥ 4). The harness recorded zero console
   errors, page errors, failed local requests, external requests, or readiness timeouts.
+
+## Light editorial section (layout change after the dark chapters)
+
+- After the dark scroll track the page switches to a warm paper background (`#F4F1EA`) with
+  ink typography (`#0B1220`), accent orange/cyan, dot grid, a sliding marquee band and an
+  editorial layout: headline "More signal, less noise.", stats strip (07 chapters, 05 fictional
+  cases, 54 routes verified, 00 real transactions), a "things to try" list, five fictional
+  case-study cards and a warm gradient CTA panel linking to the conventional demo site.
+- Effects: marquee animation, IntersectionObserver reveal-on-scroll with stagger, pointer
+  spotlight (radial glow following the cursor) and an adaptive header that fades from dark to
+  light while the light section is in view; the footer turns light too.
+- Determinism/accessibility: still/static/reduced-motion modes show every revealed element
+  immediately and stop the marquee/spotlight; no horizontal overflow at 390/360 px.
+- Harness now also captures the light section in all five viewports (`light-more.png`), raising
+  the visual suite to 195 captures; the fresh run reports 195/195 non-blank and the same 136
+  diagnostic SSIM pairs as before (overall median 0.2293).
 
 ## Visual review notes and deliberate differences from the reference
 
@@ -84,7 +101,7 @@ by viewport and chapter are in `docs/phase-3-visual-report.md`.
 - Motion was reviewed from the recorded clip and still sequences, not by a second human
   reviewer; the owner still needs to review the clip listed above.
 - Performance numbers come from headless Chrome on this machine (E19: 59.3 fps average over a
-  3 s scroll, 180 frames, 16.85 ms average frame, 33.4 ms worst frame, 1440×900 at DPR cap 1.5).
+  3 s scroll, 179 frames, 16.85 ms average frame, 33.4 ms worst frame, 1440×900 at DPR cap 1.5).
   Other hardware is not guaranteed and has not been measured.
 - The reference baseline for `v1280` does not exist, so those 9 pairs are reported as
   no-reference-baseline. `research/reference/**` remains private and untracked.

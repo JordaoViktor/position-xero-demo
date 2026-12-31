@@ -156,6 +156,28 @@ Pure module with `CHAPTERS` (id, label, start, end) covering 0–1 without gaps:
   `value = enquiries × jobValue` (monthly + annual), and formatters. Every output is labelled
   illustrative and simulated.
 
+### 2.6 Light editorial section (`#more`, `ui/light-section.js`)
+
+After the dark scroll track, the page deliberately switches layout and palette: a warm paper
+surface (`#F4F1EA`), ink typography, dot-grid background and an editorial rhythm instead of
+glass cards on black. It says more about the demo: stats, a "things to try" list (calculator,
+checkout, fictional cases, blog), the five fictional case-study cards with accent colours and a
+closing CTA panel that hands over to the conventional site.
+
+- `main.js` imports `mountLightSection()` from `ui/light-section.js` and disposes it on
+  `pagehide`. The module wires three progressive effects: an `IntersectionObserver` that adds
+  `.is-in` to `[data-light-reveal]` elements as they enter (staggered via `--d`), a second
+  observer that sets `html[data-experience-light="true"]` so the fixed dark header cross-fades
+  to the light surface (and back when scrolling up), and a pointer spotlight that updates
+  `--lx`/`--ly` for a soft radial glow (skipped with `prefers-reduced-motion`).
+- CSS effects: animated marquee band (`exp-marquee`), dot-grid + soft radial blobs, spotlight
+  layer, hover lift on links/cards and a warm gradient CTA panel. The footer adjacent to the
+  light section (`.exp-light + .exp-footer`) inherits the same light palette.
+- Still/static/reduced-motion modes force all `[data-light-reveal]` elements visible and stop
+  the marquee, so captures stay deterministic and the content is always readable. The section
+  is part of the normal document flow, outside the `#chapters` timeline track; timeline
+  progress stays at 1 (outro) while the light section is on screen.
+
 ## 3. Fictional data layer and legacy compatibility
 
 | Module | Responsibility |
@@ -207,7 +229,7 @@ and the guard modal; `home.html` loads `/demo-guards.css`, `/demo-guards.js` and
 | Unit (35) | `tests/unit/**` (`node:test`) | Forms/pricing/slugs; timeline ranges & `chapterStateAt`; calculator math/formats/query; fictional dataset, aliases and a source scan for forbidden real-world/captured tokens |
 | E2E (21) | `tests/e2e/run.mjs` | 21 user-level scenarios on `vite preview` + headless Chrome: immersive readiness/narrative/backwards scroll, conventional flows, synthetic calculator, anchors/aliases, zero outbound links, route coverage, 404, mobile overflow, reduced motion, no-WebGL fallback, performance and safety, every scenario audited for page errors, console errors, failed requests, external requests and non-GET requests |
 | Navigation | `scripts/navigation-audit.mjs` | BFS from `/` and `/experience` over the 54-route inventory: 54 verified/reachable, 0 unknown/placeholder/broken/external links, 0 runtime errors → `docs/phase-3-navigation-audit.json` |
-| Visual | `scripts/visual-harness.mjs` + `compare-visuals.py` | 190 captures (130 immersive progress across 5 viewports, 5 alias proofs, 50 conventional, 5 desktop states); blank check; diagnostic SSIM vs the private historical reference only → `docs/phase-3-visual-report.md` and `artifacts/visual/phase-3/report.json` |
+| Visual | `scripts/visual-harness.mjs` + `compare-visuals.py` | 195 captures (130 immersive progress across 5 viewports, 5 alias proofs, 5 light-section `#more` captures, 50 conventional, 5 desktop states); blank check; diagnostic SSIM vs the private historical reference only → `docs/phase-3-visual-report.md` and `artifacts/visual/phase-3/report.json` |
 | Provenance | `scripts/provenance-audit.mjs` | Tracked tree, source references, `dist/` (46 files), licenses/dependencies → `docs/phase-3-provenance-check.json` |
 | Motion/media | `scripts/record-motion.mjs`, `scripts/capture-readme-gif.mjs` | Local review clip (gitignored) and README GIF regenerated from the new build |
 

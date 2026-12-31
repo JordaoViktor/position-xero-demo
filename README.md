@@ -8,7 +8,7 @@
 [![Three.js](https://img.shields.io/badge/Three.js-0.188-000?logo=threedotjs&logoColor=white)](#tech-stack)
 [![GSAP + Lenis](https://img.shields.io/badge/GSAP%203.15%20%2B%20Lenis%201.3-88CE02?logo=greensock&logoColor=white)](#tech-stack)
 [![Vite](https://img.shields.io/badge/Vite-8.4.6-646CFF?logo=vite&logoColor=white)](https://vite.dev)
-[![Tests](https://img.shields.io/badge/tests-35%20unit%20%C2%B7%2021%20e2e%20%C2%B7%2054%20routes%20%C2%B7%20190%20captures-3fb950)](#testing)
+[![Tests](https://img.shields.io/badge/tests-35%20unit%20%C2%B7%2021%20e2e%20%C2%B7%2054%20routes%20%C2%B7%20195%20captures-3fb950)](#testing)
 [![Demo](https://img.shields.io/badge/demo-no%20real%20transactions-FF8A45)](#disclaimer)
 
 <br />
@@ -27,7 +27,7 @@
 
 | Route | What it is |
 | --- | --- |
-| `/` and `/experience` | Independently authored immersive showcase: one WebGL canvas (Three.js), GSAP ScrollTrigger timeline and Lenis smooth scroll driving seven chapters — intro fins, fictional project gallery, Position Zero, enquiry calculator, method, services and outro — with sticky semantic DOM overlays, ambient colour aura + grain background, chapter cross-fades, pointer parallax, reduced-motion static mode and a no-WebGL fallback |
+| `/` and `/experience` | Independently authored immersive showcase: one WebGL canvas (Three.js), GSAP ScrollTrigger timeline and Lenis smooth scroll driving seven chapters — intro fins, fictional project gallery, Position Zero, enquiry calculator, method, services and outro — with sticky semantic DOM overlays, ambient colour aura + grain background, chapter cross-fades, pointer parallax, reduced-motion static mode, a no-WebGL fallback and — after the dark chapters — a white editorial section with stats, demos, fictional case cards and a CTA panel |
 | `/home` and all inner pages | Conventional demo site built in Phase 2 and resanitised in Phase 3: packages, pricing, portfolio demo, process, FAQ, blog, careers and non-binding legal summaries |
 
 | Home | Packages |
@@ -124,7 +124,7 @@ Deterministic captures for review: `/?progress=0.5&still=1` freezes the scene at
 ```bash
 npm run test:unit        # 35 unit tests (node:test)
 npm run test:e2e         # 21 Playwright scenarios (build + headless Chrome)
-npm run test:visual      # 190 captures in 5 viewports + blank check + diagnostic SSIM report
+npm run test:visual      # 195 captures in 5 viewports + blank check + diagnostic SSIM report
 npm run test:navigation  # BFS audit of 54 routes, links, noindex and runtime errors
 npm run test:provenance  # tracked tree, source, dist and license checks
 npm test                 # everything in sequence (exit 0 on the current commit)
@@ -138,10 +138,10 @@ Latest fresh run on this commit (2026-12-31, `npm test`, exit 0):
 | Unit | 35 / 35 PASS (forms, pricing, timeline, calculator, fictional data + source safety scan) |
 | End-to-end | 21 / 21 PASS — E01–E19 functional scenarios + E20 no-WebGL fallback + E21 synthetic content/aliases. Every scenario audits page errors, console errors, failed local requests, external requests and mutating methods: all zero |
 | Navigation | 54 / 54 routes verified and reachable from `/` + `/experience`; 0 unknown / placeholder / broken / external links; 0 runtime errors |
-| Visual | 190 / 190 captures non-blank (130 immersive progress in 5 viewports, 5 alias proofs, 50 conventional, 5 desktop states); 0 readiness errors, 0 console/page errors |
-| Diagnostic SSIM vs private historical reference | 136 comparable pairs, overall median 0.2293 (mean 0.3121) — **diagnostic only**, since scenes, artwork, branding, fonts, content and now the ambient effects/transitions are intentionally independent. Immersive by chapter: intro 0.155 · proof 0.166 · discovery 0.167 · calculator 0.193 · method 0.159 · services 0.235 · outro 0.255; conventional pages 0.5395 (46 pairs) |
-| Performance (E19, headless Chrome, this host) | 59.3 fps average over a 3 s scroll (180 frames, 16.85 ms average, 33.3 ms worst), 1440×900 with DPR capped at 1.5; one canvas on `/experience`, zero canvas leaks on the conventional SPA |
-| Provenance | PASS — 97 tracked files clean, 40 source/config files without captured or real-world tokens, 46 dist files without captured bundles, OFL license files and required deps present |
+| Visual | 195 / 195 captures non-blank (130 immersive progress in 5 viewports, 5 alias proofs, 5 light-section `#more` captures, 50 conventional, 5 desktop states); 0 readiness errors, 0 console/page errors |
+| Diagnostic SSIM vs private historical reference | 136 comparable pairs, overall median 0.2293 (mean 0.3123) — **diagnostic only**, since scenes, artwork, branding, fonts, content and now the ambient effects/transitions are intentionally independent. Immersive by chapter: intro 0.155 · proof 0.166 · discovery 0.167 · calculator 0.193 · method 0.159 · services 0.235 · outro 0.255; conventional pages 0.5395 (46 pairs) |
+| Performance (E19, headless Chrome, this host) | 59.3 fps average over a 3 s scroll (179 frames, 16.85 ms average, 33.4 ms worst), 1440×900 with DPR capped at 1.5; one canvas on `/experience`, zero canvas leaks on the conventional SPA |
+| Provenance | PASS — 97 tracked files clean, 41 source/config files without captured or real-world tokens, 46 dist files without captured bundles, OFL license files and required deps present |
 
 Notes:
 
@@ -191,6 +191,7 @@ push to `main`; production deployment can also be triggered with `vercel deploy 
 - **Not reviewed on physical devices.** Captures cover 1440×900, 1280×800, 768×1024, 390×844 and 360×800 in headless Chrome only; no physical phone/tablet, screen-reader pass, axe/Lighthouse audit, 200 % zoom test or dedicated landscape-phone capture was performed. Reduced motion and the no-WebGL fallback are verified by automated tests.
 - **Visual similarity is not a goal.** The rebuild deliberately uses new geometry, artwork, brand mark, fonts and fictional copy; the SSIM table is diagnostic against a private historical reference, not a parity target. Review media and the local motion clip exist for human judgement.
 - **Performance is host-specific.** The 59.3 fps figure comes from headless Chrome on the development machine. Fonts are self-hosted, but all Inter/IBM Plex subsets are bundled (build shows a >500 kB chunk warning for the Three.js entry, ~211 kB gzip).
+- **Light section and adaptive header:** after the dark chapters the page switches to a warm white editorial layout (`#more`) with marquee, reveal-on-scroll, pointer spotlight and a light-adapted fixed header/footer; still/reduced-motion modes freeze those effects and show all content immediately.
 - **Background and transitions:** the immersive runtime adds ambient CSS aura blobs, film grain, per-chapter colour tints, a top progress rail, additive 3D backdrop glows, 3D scene cross-fades, staggered card reveals and pointer camera parallax; all of it is disabled or frozen in still/reduced-motion modes.
 - **Conventional pages are demo content**: prices are an illustrative dated table (29 Dec 2026), legal summaries are non-binding and fictional, careers are invented, and no e-mail or application is ever sent.
 - **History note.** Captured files were removed going forward in Phase 3, but old revisions on `main` and older Vercel deployments still contain them until the owner rewrites history / removes old deployments. This branch's publication does not rewrite history.
