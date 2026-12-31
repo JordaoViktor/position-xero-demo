@@ -104,6 +104,18 @@ Pure module with `CHAPTERS` (id, label, start, end) covering 0–1 without gaps:
   rotates slowly with elapsed time.
 - **Pointer parallax:** in motion mode a passive `pointermove` listener shifts the camera by up
   to ±0.42 / ±0.24 units with easing; reduced-motion/still resets the camera to centre.
+- **Plastic pointer deformation (`applyPlastic` in `renderer.js`):** in motion mode, moving the
+  pointer activates a spring-damper press (`PLASTIC_SPRING 130`, `PLASTIC_DAMPING 13`) that
+  deforms the active chapter's meshes near the cursor, as if pressing flexible plastic. Every
+  mesh of the active scene with ≤ 9 000 vertices is registered lazily (cap 42 000 vertices per
+  scene; shared geometries are cloned per mesh so siblings deform independently). For each
+  registered vertex within `PLASTIC_RADIUS` (2.35 world units) of the pointer's world position:
+  displacement = camera-forward push (`PLASTIC_STRENGTH 0.44 × press × falloff²`) plus a small
+  radial bulge; normals are recomputed while deformed and rest positions restored once the
+  spring settles or the pointer leaves the window (`pointerleave` / `blur`). Only the active
+  scene is ever deformed; still/reduced-motion forces press to 0 and restores rest vertices.
+  `window.__PX_DEMO__.getState().stage.plastic` reports `{ meshes, vertices, press }`.
+  Measured 60 fps sweeping the pointer across all seven chapters (max 12 590 vertices).
 - Framing is resolved in `resize()`: viewport ≥ 768 px places the scene to the right of the
   left-aligned DOM card (`layoutRoot.x ≈ 2.0`, scale 0.86); narrower viewports centre the scene
   above the card (`x = 0`, `y = 0.95`, scale 0.62). `gallery` and `services` have per-chapter
@@ -170,8 +182,11 @@ closing CTA panel that hands over to the conventional site.
   observer that sets `html[data-experience-light="true"]` so the fixed dark header cross-fades
   to the light surface (and back when scrolling up), and a pointer spotlight that updates
   `--lx`/`--ly` for a soft radial glow (skipped with `prefers-reduced-motion`).
-- CSS effects: animated marquee band (`exp-marquee`), dot-grid + soft radial blobs, spotlight
-  layer, hover lift on links/cards and a warm gradient CTA panel. The footer adjacent to the
+- CSS effects: a dark→light fade band at the top of the section (`.exp-light-fade`, a
+  `#080B10 → transparent` gradient so the light surface emerges out of the dark track),
+  animated marquee band (`exp-marquee`), dot-grid + soft radial blobs, spotlight layer, hover
+  lift on links/cards and a warm gradient CTA panel whose reveal adds a stronger fade
+  (opacity + blur + slight scale over 0.9 s). The footer adjacent to the
   light section (`.exp-light + .exp-footer`) inherits the same light palette.
 - Still/static/reduced-motion modes force all `[data-light-reveal]` elements visible and stop
   the marquee, so captures stay deterministic and the content is always readable. The section

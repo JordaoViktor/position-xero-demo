@@ -207,6 +207,7 @@ function init() {
         mode,
         still,
         chapters: CHAPTERS.map((chapter) => chapter.id),
+        stage: stage ? stage.getInfo() : null,
       };
     },
   };

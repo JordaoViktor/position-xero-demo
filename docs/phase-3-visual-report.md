@@ -1,6 +1,6 @@
 # Phase 3 Visual Report
 
-Generated at: 2026-12-31T18:17:01.214241+00:00
+Generated at: 2026-12-31T18:51:02.910858+00:00
 
 ## Method
 
@@ -60,11 +60,11 @@ All captures are non-blank.
 | Chapter | Progress range (%) | n | Median SSIM | Min SSIM | Max SSIM |
 | --- | --- | ---: | ---: | ---: | ---: |
 | intro | 0–15 | 12 | 0.1547 | 0.1086 | 0.2595 |
-| proof | 15–34 | 16 | 0.1660 | 0.1004 | 0.3207 |
+| proof | 15–34 | 16 | 0.1661 | 0.1004 | 0.3207 |
 | discovery | 34–44 | 10 | 0.1671 | 0.1179 | 0.2285 |
 | calculator | 44–58 | 14 | 0.1933 | 0.0912 | 0.2507 |
 | method | 58–73 | 14 | 0.1588 | 0.0986 | 0.2259 |
-| services | 73–91 | 16 | 0.2351 | 0.1438 | 0.3749 |
+| services | 73–91 | 16 | 0.2351 | 0.1438 | 0.3750 |
 | outro | 91–100 | 8 | 0.2580 | 0.1562 | 0.3022 |
 
 ### Conventional pages

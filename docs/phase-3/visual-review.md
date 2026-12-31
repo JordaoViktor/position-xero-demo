@@ -9,7 +9,7 @@ Phase 2 are reused. Machine-generated numbers live in `docs/phase-3-visual-repor
 
 | File | How | Notes |
 | --- | --- | --- |
-| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 4.23 MB, 700×394, 7 fps, ~16.1 s, below GitHub's 5 MB inline limit; includes the ambient aura/grain, progress rail, chapter cross-fades and the final white editorial section |
+| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 4.25 MB, 700×394, 7 fps, ~16.1 s, below GitHub's 5 MB inline limit; includes the ambient aura/grain, progress rail, chapter cross-fades, the dark→light fade and the final white editorial section |
 | `docs/media/home.jpg` | `artifacts/visual/phase-3/desktop/home.jpg` (1440×900, from the new harness) | Conventional demo home with fictional content |
 | `docs/media/packages.jpg` | `artifacts/visual/phase-3/desktop/packages.jpg` | Demo packages page |
 | `docs/media/work.jpg` | `artifacts/visual/phase-3/desktop/work.jpg` | Fictional portfolio demo |
@@ -54,6 +54,22 @@ implementation and the fictional dataset.
 - Harness now also captures the light section in all five viewports (`light-more.png`), raising
   the visual suite to 195 captures; the fresh run reports 195/195 non-blank and the same 136
   diagnostic SSIM pairs as before (overall median 0.2293).
+
+## Fade and plastic interaction (owner follow-up)
+
+- **Dark→light fade:** the light section now starts with a `.exp-light-fade` band (gradient from
+  `#080B10` to transparent over up to 280 px), so as you scroll past the outro the white
+  surface, marquee and headline emerge out of the dark instead of cutting abruptly. The CTA
+  panel "No 3D needed to see the rest." uses a slower, stronger fade reveal (0.9 s, opacity +
+  blur + slight scale).
+- **Plastic pointer effect:** moving the pointer over the dark chapters pushes and bends the
+  nearby 3D pieces along the camera direction with a soft radial bulge and a bouncy spring back
+  when the pointer leaves — verified locally at 60 fps on every chapter while sweeping the
+  pointer (vertices per chapter: intro 5 565 · proof 12 590 · discovery 1 268 · calculator 792
+  · method 4 585 · services 7 977 · outro 7 719), zero console errors and rest vertices fully
+  restored after release (`stage.plastic.press` returns to 0). Still/reduced-motion freeze it.
+- Full `npm test` re-run after both changes: 35 unit, 21 E2E, 54/54 navigation, 195/195
+  non-blank captures, provenance PASS; E19 59.3 fps (179 frames, 16.85 ms avg, 33.5 ms worst).
 
 ## Visual review notes and deliberate differences from the reference
 

@@ -46,6 +46,13 @@ const LAYOUT_OVERRIDES = Object.freeze({
 const FADE_WINDOW = 0.12;
 const MAX_DELTA = 0.1;
 
+const PLASTIC_RADIUS = 2.35;
+const PLASTIC_STRENGTH = 0.44;
+const PLASTIC_MAX_VERTS_PER_MESH = 9000;
+const PLASTIC_MAX_VERTS_PER_SCENE = 42000;
+const PLASTIC_SPRING = 130;
+const PLASTIC_DAMPING = 13;
+
 const BACKDROP_PALETTE = [
   ['#56dfff', '#ff8a45'],
   ['#ff8a45', '#7c7cff'],
@@ -315,6 +322,10 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
   let pointerTargetY = 0;
   let pointerX = 0;
   let pointerY = 0;
+  let hasPointer = false;
+  let plasticPress = 0;
+  let plasticVel = 0;
+  let plasticEntry = null;
 
   const clampIndex = (value) => {
     if (!Number.isFinite(value)) return 0;
@@ -393,6 +404,159 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
     applyBackdrop(index, local, progress);
   };
 
+  const plasticTmpP = new THREE.Vector3();
+  const plasticTmpA = new THREE.Vector3();
+  const plasticTmpDir = new THREE.Vector3();
+  const plasticTmpScale = new THREE.Vector3();
+  const plasticCamDir = new THREE.Vector3();
+  const plasticWorldP = new THREE.Vector3();
+
+  const ensurePlastic = (entry) => {
+    if (entry.plastic) return entry.plastic;
+    const counts = new Map();
+    entry.scene.group.traverse((node) => {
+      if (!node.isMesh || !node.geometry) return;
+      counts.set(node.geometry, (counts.get(node.geometry) || 0) + 1);
+    });
+
+    const items = [];
+    const replaced = new Set();
+    let total = 0;
+    entry.scene.group.traverse((node) => {
+      if (!node.isMesh || !node.geometry) return;
+      const original = node.geometry;
+      const sourcePos = original.getAttribute('position');
+      if (!sourcePos || sourcePos.count === 0) return;
+      if (sourcePos.count > PLASTIC_MAX_VERTS_PER_MESH) return;
+      if (total + sourcePos.count > PLASTIC_MAX_VERTS_PER_SCENE) return;
+
+      let geometry = original;
+      if ((counts.get(original) || 0) > 1) {
+        geometry = original.clone();
+        replaced.add(original);
+        node.geometry = geometry;
+      }
+      const pos = geometry.getAttribute('position');
+      const rest = new Float32Array(pos.array.length);
+      rest.set(pos.array);
+      items.push({ mesh: node, geo: geometry, pos, rest, dirty: false });
+      total += pos.count;
+    });
+
+    entry.plastic = { items, replaced, total };
+    return entry.plastic;
+  };
+
+  const restorePlastic = (entry) => {
+    if (!entry || !entry.plastic) return;
+    for (const item of entry.plastic.items) {
+      if (!item.dirty) continue;
+      item.pos.array.set(item.rest);
+      item.pos.needsUpdate = true;
+      item.geo.computeVertexNormals();
+      item.dirty = false;
+    }
+  };
+
+  const applyPlastic = (step, frozen) => {
+    const active = getActiveEntry();
+    if (!active) return;
+    if (plasticEntry && plasticEntry !== active) {
+      restorePlastic(plasticEntry);
+      plasticEntry = null;
+    }
+    if (frozen) {
+      plasticPress = 0;
+      plasticVel = 0;
+      restorePlastic(active);
+      plasticEntry = null;
+      return;
+    }
+
+    const target = hasPointer ? 1 : 0;
+    plasticVel += (target - plasticPress) * PLASTIC_SPRING * step;
+    plasticVel -= plasticVel * PLASTIC_DAMPING * step;
+    plasticPress += plasticVel * step;
+
+    if (target === 0 && Math.abs(plasticPress) < 0.002 && Math.abs(plasticVel) < 0.002) {
+      plasticPress = 0;
+      plasticVel = 0;
+      restorePlastic(active);
+      plasticEntry = null;
+      return;
+    }
+    if (Math.abs(plasticPress) < 0.002) return;
+
+    const data = ensurePlastic(active);
+    plasticEntry = active;
+    if (!data.items.length) return;
+
+    camera.getWorldDirection(plasticCamDir);
+    plasticTmpA.set(pointerX, pointerY, 0.5).unproject(camera);
+    plasticTmpDir.copy(plasticTmpA).sub(camera.position).normalize();
+    const t = Math.abs(plasticTmpDir.z) > 1e-5 ? -camera.position.z / plasticTmpDir.z : 10;
+    plasticWorldP.copy(camera.position).addScaledVector(plasticTmpDir, t);
+
+    const press = plasticPress;
+    for (const item of data.items) {
+      const mesh = item.mesh;
+      mesh.updateWorldMatrix(true, false);
+      const localP = mesh.worldToLocal(plasticTmpP.copy(plasticWorldP));
+      const ahead = mesh.worldToLocal(plasticTmpA.copy(plasticWorldP).addScaledVector(plasticCamDir, 0.5));
+      const dir = plasticTmpDir.copy(ahead).sub(localP);
+      const dirLen = dir.length() || 1;
+      dir.multiplyScalar(1 / dirLen);
+
+      mesh.getWorldScale(plasticTmpScale);
+      const avgScale = Math.max(0.0001, (Math.abs(plasticTmpScale.x) + Math.abs(plasticTmpScale.y) + Math.abs(plasticTmpScale.z)) / 3);
+      const radius = PLASTIC_RADIUS / avgScale;
+      const radius2 = radius * radius;
+      const arr = item.pos.array;
+      const rest = item.rest;
+      const px = localP.x;
+      const py = localP.y;
+      const pz = localP.z;
+      const dx0 = dir.x;
+      const dy0 = dir.y;
+      const dz0 = dir.z;
+      const amp = PLASTIC_STRENGTH * press;
+      let changed = false;
+
+      for (let i = 0; i < arr.length; i += 3) {
+        const rx = rest[i];
+        const ry = rest[i + 1];
+        const rz = rest[i + 2];
+        const dx = rx - px;
+        const dy = ry - py;
+        const dz = rz - pz;
+        const d2 = dx * dx + dy * dy + dz * dz;
+        if (d2 >= radius2) {
+          if (arr[i] !== rx || arr[i + 1] !== ry || arr[i + 2] !== rz) {
+            arr[i] = rx;
+            arr[i + 1] = ry;
+            arr[i + 2] = rz;
+            changed = true;
+          }
+          continue;
+        }
+        const dist = Math.sqrt(d2);
+        const f = 1 - dist / radius;
+        const w = f * f * (0.55 + 0.45 * f);
+        const radial = dist > 1e-4 ? (0.22 * w * amp) / dist : 0;
+        arr[i] = rx + dx0 * w * amp + dx * radial;
+        arr[i + 1] = ry + dy0 * w * amp + dy * radial;
+        arr[i + 2] = rz + dz0 * w * amp + dz * radial;
+        changed = true;
+      }
+
+      if (changed) {
+        item.pos.needsUpdate = true;
+        item.geo.computeVertexNormals();
+        item.dirty = true;
+      }
+    }
+  };
+
   const updateActiveScene = (delta) => {
     const entry = getActiveEntry();
     if (!entry) return;
@@ -464,6 +628,7 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
     backdrop.group.rotation.z = elapsed * 0.014;
     updateActiveScene(step);
     applyComposition(currentState);
+    applyPlastic(step, frozen);
     render();
   };
 
@@ -473,10 +638,19 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
     const h = win.innerHeight || 1;
     pointerTargetX = Math.max(-1, Math.min(1, (event.clientX / w) * 2 - 1));
     pointerTargetY = Math.max(-1, Math.min(1, (event.clientY / h) * 2 - 1));
+    hasPointer = true;
+  };
+
+  const onPointerLeave = () => {
+    hasPointer = false;
+    pointerTargetX = 0;
+    pointerTargetY = 0;
   };
 
   if (win && !reducedMotion) {
     win.addEventListener('pointermove', onPointerMove, { passive: true });
+    win.document.documentElement.addEventListener('pointerleave', onPointerLeave);
+    win.addEventListener('blur', onPointerLeave);
   }
 
   const setStill = (flag) => {
@@ -485,6 +659,11 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
       elapsed = 0;
       pointerX = 0;
       pointerY = 0;
+      plasticPress = 0;
+      plasticVel = 0;
+      hasPointer = false;
+      restorePlastic(plasticEntry);
+      plasticEntry = null;
     }
   };
 
@@ -494,9 +673,14 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
 
     if (win && !reducedMotion) {
       win.removeEventListener('pointermove', onPointerMove);
+      win.document.documentElement.removeEventListener('pointerleave', onPointerLeave);
+      win.removeEventListener('blur', onPointerLeave);
     }
 
     for (const entry of entries) {
+      if (entry.plastic && entry.plastic.replaced) {
+        for (const geometry of entry.plastic.replaced) geometry.dispose();
+      }
       if (entry.scene && typeof entry.scene.dispose === 'function') entry.scene.dispose();
       entry.wrapper.clear();
       entry.wrapper.removeFromParent();
@@ -525,6 +709,9 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
     chapters: CHAPTERS.map((chapter) => chapter.id),
     progress: currentState && Number.isFinite(currentState.progress) ? currentState.progress : 0,
     still: isStill,
+    plastic: plasticEntry && plasticEntry.plastic
+      ? { meshes: plasticEntry.plastic.items.length, vertices: plasticEntry.plastic.total, press: Math.round(plasticPress * 1000) / 1000 }
+      : { meshes: 0, vertices: 0, press: Math.round(plasticPress * 1000) / 1000 },
   });
 
   resize();

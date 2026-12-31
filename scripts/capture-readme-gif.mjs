@@ -41,7 +41,7 @@ try {
   const SCROLL_MS = Number(process.env.GIF_SCROLL_MS || 13000);
   const maxScroll = metrics.maxScroll;
   const t0 = Date.now();
-  await page.mouse.move(WIDTH / 2, HEIGHT / 2);
+  await page.mouse.move(8, 8);
   let sent = 0;
   while (true) {
     const t = Math.min(1, (Date.now() - t0) / SCROLL_MS);

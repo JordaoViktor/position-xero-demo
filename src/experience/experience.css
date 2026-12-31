@@ -2103,3 +2103,40 @@ html[data-experience-light='true'] .exp-site-nav a:hover {
   color: var(--light-ink);
   border-bottom-color: var(--light-accent);
 }
+
+/* Dark-to-light fade: the light section emerges out of the dark scroll track */
+.exp-light-fade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  height: clamp(150px, 28vh, 280px);
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    #080B10 0%,
+    rgba(8, 11, 16, 0.88) 18%,
+    rgba(8, 11, 16, 0.6) 42%,
+    rgba(8, 11, 16, 0.3) 66%,
+    rgba(8, 11, 16, 0.1) 84%,
+    rgba(8, 11, 16, 0) 100%
+  );
+}
+
+/* Stronger fade for the closing "No 3D needed to see the rest." panel */
+.exp-light-cta[data-light-reveal] {
+  transform: translateY(22px) scale(0.985);
+  filter: blur(10px);
+  opacity: 0;
+  transition:
+    opacity 0.9s var(--exp-ease) var(--d, 0ms),
+    transform 0.9s var(--exp-ease) var(--d, 0ms),
+    filter 0.9s var(--exp-ease) var(--d, 0ms);
+}
+
+.exp-light-cta[data-light-reveal].is-in {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}

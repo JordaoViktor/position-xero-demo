@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T18:17:21.437Z",
+  "generatedAt": "2026-12-31T18:51:24.063Z",
   "ok": true,
   "checks": [
     {
       "id": "A",
       "name": "Tracked tree free of captured artifacts",
       "ok": true,
-      "detail": "Scanned 97 tracked files; none under forbidden capture paths or matching captured bundle names."
+      "detail": "Scanned 98 tracked files; none under forbidden capture paths or matching captured bundle names."
     },
     {
       "id": "B",
