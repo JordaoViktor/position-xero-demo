@@ -2,19 +2,20 @@
 
 # Position Xero — Demo
 
-**A recruitment demo of a South African web design & SEO agency site — rebuilt from the ground up: a preserved Three.js/GSAP/Lenis immersive experience, a conventional conversion-focused website, and a fully simulated customer journey.**
+**An independent rebuild of a South African web design & SEO agency demo: a scroll-driven Three.js / GSAP / Lenis experience, a conventional multi-page demo site, and a fully simulated customer journey — with fictional businesses, synthetic data and original artwork throughout.**
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-position--xero--demo.vercel.app-000?logo=vercel&logoColor=white)](https://position-xero-demo.vercel.app)
+[![Three.js](https://img.shields.io/badge/Three.js-0.188-000?logo=threedotjs&logoColor=white)](#tech-stack)
+[![GSAP + Lenis](https://img.shields.io/badge/GSAP%203.15%20%2B%20Lenis%201.3-88CE02?logo=greensock&logoColor=white)](#tech-stack)
 [![Vite](https://img.shields.io/badge/Vite-8.4.6-646CFF?logo=vite&logoColor=white)](https://vite.dev)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ESM-F7DF1E?logo=javascript&logoColor=black)](#tech-stack)
-[![Tests](https://img.shields.io/badge/tests-18%20unit%20%C2%B7%2019%20e2e%20%C2%B7%2054%20routes-3fb950)](#testing)
-[![Demo](https://img.shields.io/badge/demo-no%20real%20transactions-ff6a00)](#disclaimer)
+[![Tests](https://img.shields.io/badge/tests-35%20unit%20%C2%B7%2021%20e2e%20%C2%B7%2054%20routes%20%C2%B7%20190%20captures-3fb950)](#testing)
+[![Demo](https://img.shields.io/badge/demo-no%20real%20transactions-FF8A45)](#disclaimer)
 
 <br />
 
-![Scrolling through the immersive / experience (Three.js + GSAP + Lenis)](docs/media/root-scroll.gif)
+![Scrolling through the immersive / experience](docs/media/root-scroll.gif)
 
-<sub>Scrolling the immersive `/` experience — recorded straight from the build with <code>scripts/capture-readme-gif.mjs</code>.</sub>
+<sub>Scrolling the new immersive <code>/</code> experience — recorded from the current build with <code>scripts/capture-readme-gif.mjs</code>.</sub>
 
 </div>
 
@@ -26,8 +27,8 @@
 
 | Route | What it is |
 | --- | --- |
-| `/` and `/experience` | The original immersive showcase, restored: WebGL scenes (Three.js), scroll choreography (GSAP + Lenis), 5 canvases, live clock and news ticker |
-| `/home` and all inner pages | The conventional site built in Phase 2: market, pricing, portfolio preview, process, FAQ, blog, careers and legal pages |
+| `/` and `/experience` | Independently authored immersive showcase: one WebGL canvas (Three.js), GSAP ScrollTrigger timeline and Lenis smooth scroll driving seven chapters — intro fins, fictional project gallery, Position Zero, enquiry calculator, method, services and outro — with sticky semantic DOM overlays, reduced-motion static mode and a no-WebGL fallback |
+| `/home` and all inner pages | Conventional demo site built in Phase 2 and resanitised in Phase 3: packages, pricing, portfolio demo, process, FAQ, blog, careers and non-binding legal summaries |
 
 | Home | Packages |
 | --- | --- |
@@ -35,47 +36,67 @@
 
 ## What is inside
 
-- **54 routes**, all reachable with zero broken, unknown or placeholder links:
+- **54 routes**, all verified reachable with zero broken, unknown, placeholder or external links:
   - `/packages`, `/sign-up`, `/get-started`, `/work`, `/about`, `/contact`, `/how-we-work`, `/faq`, `/services`
-  - `/blog/` + 21 articles, `/careers` + 3 roles, `/cognexa`, `/seo`
+  - `/blog/` + 21 articles, `/careers` + 3 fictional roles, `/cognexa` (fictional Signal Automation AI-workflow showcase, kept for route compatibility)
   - Location and guide pages (Pretoria, Johannesburg, South Africa), cost calculator, statistics and comparison pages
   - Legal pages: `/terms`, `/privacy`, `/subscription-agreement`
-- **Simulated end-to-end flows**, all local and clearly labelled as demo:
+- **Fictional data everywhere**: five invented case studies — Atlas Detailing, Harbor Modular, Orbit Commerce, Northline Works and Signal Automation — with `*.example` domains and illustrative metrics. Real clients, people, domains, phone numbers, WhatsApp/email links and client photos are gone. The three 3D gallery panels, the conventional pages and the tests all read the same records from `src/data/demo-projects.js`.
+- **Legacy link compatibility**: old anchor ids (`#tiny-homes-sa`, `#cognexa`, `#vital-socks`, …) resolve through `src/data/demo-aliases.js` to the matching fictional card on `/work`; the displayed identity is always fictional.
+- **Simulated end-to-end flows**, all local and clearly labelled:
   - Checkout with success, failure, cancel and retry states — receipts like `DEMO-PAY-…`
-  - Onboarding (`DEMO-ONB-…`), contact (`DEMO-MSG-…`) and job applications (`DEMO-APP-…`)
+  - Onboarding (`DEMO-ONB-…`), contact (`DEMO-MSG-…`) and career applications (`DEMO-APP-…`)
   - Currency switch (ZAR / USD) and monthly / yearly billing where `yearly = 11 × monthly`
-  - Sign-up query parameters validated with documented fallbacks
-- **External links are guarded**: WhatsApp, phone, email, socials and client sites only open after explicit confirmation, or stay in a synthetic message preview. Nothing is sent automatically.
-- **Demo chrome**: persistent “Recruitment demo · no real transactions” badge, dark theme toggle on the conventional site, and `X-Robots-Tag: noindex, nofollow, noarchive` on every response.
+  - Immersive **enquiry calculator**: monthly visitors × conversion rate × average job value → illustrative enquiries and value, keyboard/touch operable and `aria-live`
+- **No outbound contact links**: contact channels are synthetic, non-clickable previews. `demo-guards` still intercepts any external, `tel:` or `mailto:` anchor with a confirmation modal or synthetic message preview.
+- **Demo chrome and safety**: persistent “Recruitment demo · no real transactions” badge, dark theme on the conventional site, `noindex, nofollow, noarchive` on every page and response.
+- **Accessibility and resilience**: skip links, focus-visible styles, keyboard-operable chapters and calculator, reduced-motion static mode, WebGL-unavailable/context-lost fallback panel with all chapters and the calculator still usable.
+
+## Independent rebuild: what replaced the captured revision
+
+A prior revision of this repository embedded files captured from the original public site. Phase 3 removed them and rebuilt the experience independently:
+
+| Before (removed) | Now (authored) |
+| --- | --- |
+| Captured `public/assets/experience-*.js/css`, `ui-*`, font hashes and `currency.*` | Official `three@0.188.0`, `gsap@3.15.1`, `lenis@1.3.32`; official `@fontsource-variable/inter` + `@fontsource/ibm-plex-mono` (OFL licenses in `docs/licenses/`) |
+| Five-canvas captured runtime | One frame with a single authored WebGL canvas + sticky semantic DOM overlays; one Lenis→GSAP ticker loop; pure timeline module (`src/experience/timeline.js`) |
+| Captured client photos, founders photo, blog photos, OG image, icons | Original orbital abstract mark, generated icons/OG image, CSS/Canvas/Three.js artwork; no stock or captured imagery |
+| Real client names, domains, contacts, team names, external links | Five fictional case studies, fictional personas, synthetic contact channels, zero external anchors in source; legacy anchors mapped to fictional cards |
+| Captured fonts GeneralSans / Satoshi | Inter Variable + IBM Plex Mono via Fontsource |
+| Old README GIF/screenshots of the captured runtime | Fresh GIF + screenshots captured from this build |
+
+Details: [`docs/phase-3/architecture.md`](docs/phase-3/architecture.md) · [`docs/phase-3/asset-provenance.md`](docs/phase-3/asset-provenance.md) · [`docs/phase-3/final-report.md`](docs/phase-3/final-report.md)
 
 ## Tech stack
 
 | Layer | Choice |
 | --- | --- |
 | Build | [Vite](https://vite.dev) 8.4.6, vanilla JavaScript (ESM), multi-page build (`index.html`, `experience.html`, `home.html`) |
-| Immersive runtime | Three.js, GSAP, Lenis — preserved bundle served by `index.html` / `experience.html` |
-| Routing | Client-side router for the conventional site; Vite middleware in dev/preview and `vercel.json` rewrites in production |
-| Tests | `node:test` (unit), `playwright-core` with system Chrome (e2e, visual harness, navigation audit), Python + Pillow/numpy (SSIM comparator) |
-| Hosting | Vercel (project linked to this GitHub repository, production deployment on push) |
+| Immersive runtime | [Three.js](https://threejs.org) 0.188 (PMREM `RoomEnvironment`, procedural geometry, CanvasTexture artwork), [GSAP](https://gsap.com) 3.15 ScrollTrigger, [Lenis](https://lenis.darkroom.engineering) 1.3 |
+| Conventional site | Vanilla ESM SPA router + authored pages, shared pricing/forms/demo-service modules, `demo-guards` |
+| Fonts | `@fontsource-variable/inter` and `@fontsource/ibm-plex-mono` (self-hosted, OFL) |
+| Tests | `node:test` (unit), `playwright-core` with system Chrome (e2e, navigation BFS, visual harness), Python + Pillow/numpy (SSIM report), provenance audit |
+| Hosting | Vercel project linked to this repository; production deployments on push to `main` |
 
 ```text
 .
-├── index.html / experience.html   # preserved immersive experience
+├── index.html / experience.html   # authored immersive shell (byte-identical)
 ├── home.html                      # conventional site shell (SPA)
 ├── src/
-│   ├── content.js, content-pages.js   # route content and page templates
-│   ├── main.js, ui.js                 # router and UI behaviour
-│   ├── pages/, lib/                   # page renderers and helpers
-│   └── styles.css
-├── public/                        # fonts, images, demo-guards.{js,css}, assets
-├── scripts/
-│   ├── capture-readme-gif.mjs     # regenerates docs/media/root-scroll.gif
-│   ├── visual-harness.mjs         # 64 captures across 5 viewports
-│   ├── compare-visuals.py         # SSIM / diff report
-│   └── navigation-audit.mjs       # BFS crawl of routes and links
-├── tests/                         # unit and e2e suites
-├── docs/                          # reports, inventories, media
-└── vercel.json                    # headers + SPA rewrites
+│   ├── experience/
+│   │   ├── main.js, renderer.js, scroll.js, timeline.js
+│   │   ├── scenes/{intro,gallery,discovery,calculator,method,services,outro}.js
+│   │   ├── ui/calculator.js, lib/calculator.js
+│   │   └── experience.css
+│   ├── data/{demo-projects,demo-aliases}.js
+│   ├── content.js, content-pages.js, pages/**, ui.js, styles.css, main.js
+│   └── lib/{pricing,demo-service,forms,prefs,cost-calculator}.js
+├── public/{favicon.svg,demo-art/**,site.webmanifest,demo-guards.js,demo-guards.css}
+├── scripts/{capture-readme-gif,record-motion,visual-harness,compare-visuals.py,
+│            navigation-audit,provenance-audit}.mjs
+├── tests/{unit,e2e}
+├── docs/{phase-3/**,phase-3-*,phase-2-* (history),reverse-engineering/**,media/**,licenses/}
+└── vercel.json                    # noindex headers + SPA rewrites
 ```
 
 ## Run locally
@@ -84,7 +105,7 @@
 npm install
 npm run dev
 # http://127.0.0.1:5173/            immersive experience
-# http://127.0.0.1:5173/experience  same immersive showcase
+# http://127.0.0.1:5173/experience  same immersive experience
 # http://127.0.0.1:5173/home        conventional homepage
 ```
 
@@ -96,73 +117,91 @@ npm run preview
 # http://127.0.0.1:4173/ , /experience , /home
 ```
 
+Deterministic captures for review: `/?progress=0.5&still=1` freezes the scene at a timeline position; chapter ids are `intro, proof, discovery, calculator, method, services, outro`.
+
 ## Testing
 
 ```bash
-npm run test:unit        # 18 unit tests (node:test)
-npm run test:e2e         # 19 Playwright scenarios (build + headless Chrome)
-npm run test:visual      # 64 captures in 5 viewports + SSIM/diff report
-npm run test:navigation  # BFS audit of routes, links and 404s
-npm test                 # everything in sequence
+npm run test:unit        # 35 unit tests (node:test)
+npm run test:e2e         # 21 Playwright scenarios (build + headless Chrome)
+npm run test:visual      # 190 captures in 5 viewports + blank check + diagnostic SSIM report
+npm run test:navigation  # BFS audit of 54 routes, links, noindex and runtime errors
+npm run test:provenance  # tracked tree, source, dist and license checks
+npm test                 # everything in sequence (exit 0 on the current commit)
 ```
 
-Last recorded run:
+Latest fresh run on this commit (2026-12-31, `npm test`, exit 0):
 
 | Suite | Result |
 | --- | --- |
 | Build (Vite 8.4.6) | PASS |
-| Unit | 18 / 18 PASS |
-| End-to-end | 19 / 19 PASS — no external requests, no mutating HTTP methods in any scenario, 0 runtime errors |
-| Navigation | 54 / 54 routes, 0 broken / unknown / placeholder links |
-| Visual (after mobile pass) | 58 pairs compared; median SSIM 0.6645 overall — `/experience` bottom 0.8262, top 0.7931; conventional pages 0.6389; mobile 0.6940 (390×844) and 0.6804 (360×800). The 0.95 stretch target was not reached on authored pages — see the visual report for limitations |
-| Performance (headless, 3 s scroll) | 30.0 fps average on the last run under host load; earlier identical runs 57–60 fps. Phase 1 headed baseline: 120 fps |
+| Unit | 35 / 35 PASS (forms, pricing, timeline, calculator, fictional data + source safety scan) |
+| End-to-end | 21 / 21 PASS — E01–E19 functional scenarios + E20 no-WebGL fallback + E21 synthetic content/aliases. Every scenario audits page errors, console errors, failed local requests, external requests and mutating methods: all zero |
+| Navigation | 54 / 54 routes verified and reachable from `/` + `/experience`; 0 unknown / placeholder / broken / external links; 0 runtime errors |
+| Visual | 190 / 190 captures non-blank (130 immersive progress in 5 viewports, 5 alias proofs, 50 conventional, 5 desktop states); 0 readiness errors, 0 console/page errors |
+| Diagnostic SSIM vs private historical reference | 136 comparable pairs, overall median 0.4173 — **diagnostic only**, since scenes, artwork, branding, fonts and content are intentionally independent. Immersive by chapter: intro 0.286 · proof 0.244 · discovery 0.064 · calculator 0.125 · method 0.335 · services 0.537 · outro 0.487; conventional pages 0.5395 (46 pairs) |
+| Performance (E19, headless Chrome, this host) | 59.3 fps average over a 3 s scroll (179 frames, 16.85 ms average, 33.4 ms worst), 1440×900 with DPR capped at 1.5; one canvas on `/experience`, zero canvas leaks on the conventional SPA |
+| Provenance | PASS — 95 tracked files clean, 40 source/config files without captured or real-world tokens, 46 dist files without captured bundles, OFL license files and required deps present |
 
 Notes:
 
 - `playwright-core` drives the system Chrome (`CHROME_PATH` overrides the path).
-- The visual comparator calls `${VISUAL_PYTHON:-/usr/bin/python3}`; on another machine install Pillow and numpy and run `VISUAL_PYTHON=python3 npm run test:visual`.
+- The visual comparator runs `${VISUAL_PYTHON:-/usr/bin/python3}`; on another machine install Pillow and numpy and set `VISUAL_PYTHON=python3`.
+- Evidence files: `docs/phase-3-test-results.json`, `docs/phase-3-navigation-audit.json`, `docs/phase-3-visual-report.md`, `docs/phase-3-provenance-check.json`. Captures and the local motion clip live under `artifacts/visual/phase-3/` (gitignored).
 
-## Regenerate the demo GIF
+## Regenerate demo media
 
 ```bash
-node scripts/capture-readme-gif.mjs
-# writes docs/media/root-scroll.gif
+node scripts/capture-readme-gif.mjs   # docs/media/root-scroll.gif (Chrome, ffmpeg, gifsicle for smallest file)
+node scripts/record-motion.mjs        # artifacts/visual/phase-3/motion/experience-scroll.{webm,mp4} (local review clip)
 ```
 
-The script boots `vite preview`, opens `/` in headless Chrome with WebGL enabled, performs a smooth eased scroll with real wheel events (so Lenis and GSAP react exactly as for a visitor), records the viewport, trims the loader, and converts to GIF with ffmpeg + palette, optionally optimizing with `gifsicle` (`--lossy=30`). Requirements: Chrome, `ffmpeg`, and `gifsicle` for the smallest file.
+The GIF script boots `vite preview`, opens `/` in headless Chrome with WebGL, waits for the new
+runtime readiness flag, scrolls with real wheel events through Lenis, trims the start and
+converts with ffmpeg palette + `gifsicle --lossy`. Requirements: Chrome, `ffmpeg`, `gifsicle`.
 
 ## Deployment
 
-Production: **https://position-xero-demo.vercel.app** — a Vercel project linked to this repository, built with the detected Vite preset (`vite build` → `dist`) and deployed on every push to `main`.
+Production: **https://position-xero-demo.vercel.app** — the Vercel project is linked to this
+repository, builds with the Vite preset (`vite build` → `dist`) and deploys automatically on
+push to `main`; production deployment can also be triggered with `vercel deploy --prod`.
 
 `vercel.json` keeps:
 
 - `X-Robots-Tag: noindex, nofollow, noarchive` on every response;
 - `/` and `/experience` on the immersive `index.html`;
-- every other extensionless path on `home.html`, mirroring the Vite dev/preview rewrite so SPA routes such as `/packages` or `/blog/what-is-seo` resolve in production.
+- every other extensionless path on `home.html`, mirroring the Vite dev/preview rewrite so
+  routes such as `/packages` or `/blog/what-is-seo` resolve in production.
 
 `.vercel/` and local env files are ignored by Git.
 
 ## Documentation
 
-- `docs/phase-2-flow-report.md` — journeys, end-to-end results and demo/real boundaries
-- `docs/phase-2-visual-report.md` — method, SSIM scores, best/worst pairs and limitations
-- `docs/phase-2-test-report.md` — commands, counts and evidence
-- `docs/phase-2-handoff.md` — architecture, how to run/test, review and hosting notes
-- `docs/phase-2-route-inventory.json`, `docs/phase-2-navigation-audit.json` — final inventory and audit
-- `docs/reverse-engineering/` — pre-implementation reference inventory and flows
-- `research/reports/` — eight Phase 1 reports (stack, visual spec, 3D scene, timeline, interactions, responsive, performance, plan)
-- `artifacts/visual/phase-2/` and `research/reference/` — private captures (ignored by Git)
+- `docs/phase-3/final-report.md` — phase-by-phase results, evidence, visual differences, limitations, pending items
+- `docs/phase-3/architecture.md` — how the independent runtime, data layer and tests work and how to explain them
+- `docs/phase-3/asset-provenance.md` — removed captured material + origin/license of every shipped asset
+- `docs/phase-3/visual-review.md` — README media, motion clip, review notes and differences
+- `docs/phase-3/phase-1-provenance.md` — audit of the previous revision and approved decisions
+- `docs/phase-3-visual-report.md` · `docs/phase-3-test-results.json` · `docs/phase-3-navigation-audit.json` · `docs/phase-3-provenance-check.json` — generated evidence
+- `docs/phase-2-*` — historical reports from the earlier captured-runtime revision, marked **Superseded by Phase 3**
+- `research/reports/**`, `docs/reverse-engineering/**` — behavioural notes retained by owner decision (not implementation sources)
 
 ## Known limitations
 
-- Conventional pages and editorial copy are **authored implementations** inspired by the public inventory — not clones of the original HTML/CSS/JS and not copies of its prose. The mobile pass aligned headers, type, buttons, gutters and rhythm (mobile SSIM ~0.69), but it is not pixel-perfect (authored pages sit around 0.59–0.71; `work` ~0.44 because original proprietary media was replaced with original art).
-- `/` and `/experience` keep the captured runtime, used with the client's declared authorization; the remaining flows were implemented without copying original code.
-- Legal summaries are non-binding demonstrations; prices are a dated snapshot (29 Dec 2026), not a current offer.
-- Not yet covered: real mobile devices, screen readers, axe/Lighthouse, 200% zoom, lint/typecheck.
+- **Not reviewed on physical devices.** Captures cover 1440×900, 1280×800, 768×1024, 390×844 and 360×800 in headless Chrome only; no physical phone/tablet, screen-reader pass, axe/Lighthouse audit, 200 % zoom test or dedicated landscape-phone capture was performed. Reduced motion and the no-WebGL fallback are verified by automated tests.
+- **Visual similarity is not a goal.** The rebuild deliberately uses new geometry, artwork, brand mark, fonts and fictional copy; the SSIM table is diagnostic against a private historical reference, not a parity target. Review media and the local motion clip exist for human judgement.
+- **Performance is host-specific.** The 59.3 fps figure comes from headless Chrome on the development machine. Fonts are self-hosted, but all Inter/IBM Plex subsets are bundled (build shows a >500 kB chunk warning for the Three.js entry, ~211 kB gzip).
+- **Conventional pages are demo content**: prices are an illustrative dated table (29 Dec 2026), legal summaries are non-binding and fictional, careers are invented, and no e-mail or application is ever sent.
+- **History note.** Captured files were removed going forward in Phase 3, but old revisions on `main` and older Vercel deployments still contain them until the owner rewrites history / removes old deployments. This branch's publication does not rewrite history.
 
 ## Disclaimer
 
-**Recruitment demo · no real transactions.** Nothing is sent, charged, published or presented as an official site. All flows use synthetic data (`DEMO-*` identifiers) and every page is marked `noindex, nofollow, noarchive`.
+**Recruitment demo · no real transactions.** Nothing is sent, charged, published or presented as
+an official website. All businesses, people, metrics, domains (`*.example`), contact channels
+and references are fictional or synthetic (`DEMO-*` identifiers) and every page and response is
+marked `noindex, nofollow, noarchive`.
 
-Brand assets, project imagery, fonts and the `/experience` bundle were captured after the client's authorization for reverse engineering was declared. Please do not present this rebuild as the official website.
+A previous revision of this repository embedded files captured from the original public site;
+those files were removed in this Phase 3 rebuild. This repository makes no claim of authorization
+and should not be presented as the official website. Fonts and libraries are used under their
+official open-source licenses (see `docs/licenses/` and `docs/phase-3/asset-provenance.md`).

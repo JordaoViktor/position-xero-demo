@@ -1,5 +1,7 @@
 # Phase 2 — flow report
 
+> **Superseded by Phase 3.** This report documents the earlier revision that embedded files captured from the original site. For the current independent implementation and fresh evidence see `docs/phase-3/final-report.md`, `docs/phase-3/architecture.md` and `docs/phase-3/visual-review.md`.
+
 ## 1. Escopo entregue
 - **52 pathnames HTML** descobertos no crawl + **`/services`** (secundária do briefing) + **`/home`** (home convencional local realocada da raiz por pedido do usuário) = **54 rotas locais esperadas**.
 - **54/54 implementadas, verificadas e alcançáveis**. 0 links internos quebrados, 0 desconhecidos, 0 placeholders (`docs/phase-2-navigation-audit.json`).

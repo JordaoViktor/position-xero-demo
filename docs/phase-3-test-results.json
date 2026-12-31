@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-31T03:08:19.784Z",
-  "finishedAt": "2026-12-31T03:08:56.566Z",
+  "startedAt": "2026-12-31T17:42:23.117Z",
+  "finishedAt": "2026-12-31T17:43:00.645Z",
   "base": "http://127.0.0.1:4188",
   "browser": "Google Chrome via playwright-core, headless",
   "passed": 21,
@@ -11,121 +11,121 @@
       "id": "E01",
       "name": "Original immersive at /, /experience alias, conventional /home and scroll restoration",
       "status": "passed",
-      "durationMs": 2012
+      "durationMs": 2251
     },
     {
       "id": "E02",
       "name": "Immersive chapter narrative: deterministic still mode, headings, nav, backwards and end scroll",
       "status": "passed",
-      "durationMs": 5222
+      "durationMs": 5730
     },
     {
       "id": "E03",
       "name": "Desktop and mobile menus: links, focus, Escape and no overflow",
       "status": "passed",
-      "durationMs": 1103
+      "durationMs": 1073
     },
     {
       "id": "E04",
       "name": "Proof/work link → portfolio anchor, legacy alias anchor and external guard",
       "status": "passed",
-      "durationMs": 1327
+      "durationMs": 1299
     },
     {
       "id": "E05",
       "name": "Plans × monthly/yearly, currency, query restore and URL history",
       "status": "passed",
-      "durationMs": 2262
+      "durationMs": 2255
     },
     {
       "id": "E06",
       "name": "Checkout validation: required fields, email/phone, agreement; no submission",
       "status": "passed",
-      "durationMs": 794
+      "durationMs": 766
     },
     {
       "id": "E07",
       "name": "Mock checkout: failure, cancel, success, synthetic receipt and retry",
       "status": "passed",
-      "durationMs": 579
+      "durationMs": 571
     },
     {
       "id": "E08",
       "name": "Onboarding: selected plan, optional fields, skip, local file preview, failure retry and success",
       "status": "passed",
-      "durationMs": 2019
+      "durationMs": 2015
     },
     {
       "id": "E09",
       "name": "Immersive enquiry calculator: defaults, bounds, slider sync, query params and no NaN",
       "status": "passed",
-      "durationMs": 531
+      "durationMs": 501
     },
     {
       "id": "E10",
       "name": "Website cost calculator: groups, eligible vs quote, share URL, copy controls",
       "status": "passed",
-      "durationMs": 1236
+      "durationMs": 1227
     },
     {
       "id": "E11",
       "name": "Contact and career applications: validation, failure retry, success, no upload",
       "status": "passed",
-      "durationMs": 2028
+      "durationMs": 1986
     },
     {
       "id": "E12",
       "name": "Blog, services and FAQ: distinct content, URLs, accordions and related links",
       "status": "passed",
-      "durationMs": 732
+      "durationMs": 696
     },
     {
       "id": "E13",
       "name": "Legal summaries preserve sign-up draft on return",
       "status": "passed",
-      "durationMs": 532
+      "durationMs": 502
     },
     {
       "id": "E14",
       "name": "External link guard: zero outbound anchors, synthetic links intercepted by demo guards",
       "status": "passed",
-      "durationMs": 919
+      "durationMs": 878
     },
     {
       "id": "E15",
       "name": "Every in-scope route renders on direct URL and reload; browser history works",
       "status": "passed",
-      "durationMs": 3190
+      "durationMs": 2995
     },
     {
       "id": "E16",
       "name": "Route manifest audit: no broken internal links, placeholders or empty pages; useful 404",
       "status": "passed",
-      "durationMs": 1000
+      "durationMs": 974
     },
     {
       "id": "E17",
       "name": "Mobile layouts, keyboard skip link, reduced motion and immersive readability",
       "status": "passed",
-      "durationMs": 2470
+      "durationMs": 2494
     },
     {
       "id": "E18",
       "name": "Safety and noindex: meta + headers + persistent demo badge; no external or mutating requests",
       "status": "passed",
-      "durationMs": 718
+      "durationMs": 675
     },
     {
       "id": "E19-metrics",
       "name": "Immersive 3s scroll performance",
       "status": "info",
       "metrics": {
-        "frames": 180,
+        "frames": 179,
         "avgFps": 59.3,
         "maxFrameMs": 33.4,
         "avgFrameMs": 16.85,
-        "endY": 5565,
-        "max": 5565,
+        "endY": 5505,
+        "max": 5505,
         "progress": 1,
         "chapter": "outro"
       },
@@ -135,19 +135,19 @@
       "id": "E19",
       "name": "Regression/performance: immersive WebGL canvas, measured FPS, no canvas leak",
       "status": "passed",
-      "durationMs": 4936
+      "durationMs": 4879
     },
     {
       "id": "E20",
       "name": "No-WebGL fallback: fallback panel, readable chapters, calculator and nav links",
       "status": "passed",
-      "durationMs": 1864
+      "durationMs": 2245
     },
     {
       "id": "E21",
       "name": "Synthetic content, aliases and provenance at runtime",
       "status": "passed",
-      "durationMs": 644
+      "durationMs": 608
     }
   ]
 }

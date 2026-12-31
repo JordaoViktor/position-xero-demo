@@ -1,5 +1,7 @@
 # Phase 2 — test report
 
+> **Superseded by Phase 3.** This report documents the earlier revision that embedded files captured from the original site. For the current independent implementation and fresh evidence see `docs/phase-3/final-report.md`, `docs/phase-3/architecture.md` and `docs/phase-3/visual-review.md`.
+
 ## 1. Comandos executados
 | Comando | Escopo | Resultado |
 | --- | --- | --- |
