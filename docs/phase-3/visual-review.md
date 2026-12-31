@@ -1,0 +1,89 @@
+# Phase 3 — Visual review and media (Phase 6)
+
+All captures and recordings below were produced from the new Phase 3 build (branch
+`feat/independent-immersive-experience`). No captures from the captured runtime or from
+Phase 2 are reused. Machine-generated numbers live in `docs/phase-3-visual-report.md`
+(190 captures, 190 non-blank, diagnostic SSIM only) and `docs/phase-3-test-results.json`.
+
+## Regenerated README media (tracked)
+
+| File | How | Notes |
+| --- | --- | --- |
+| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 3.09 MB, 760×450, 8 fps, ~16.6 s, below GitHub's 5 MB inline limit |
+| `docs/media/home.jpg` | `artifacts/visual/phase-3/desktop/home.jpg` (1440×900, from the new harness) | Conventional demo home with fictional content |
+| `docs/media/packages.jpg` | `artifacts/visual/phase-3/desktop/packages.jpg` | Demo packages page |
+| `docs/media/work.jpg` | `artifacts/visual/phase-3/desktop/work.jpg` | Fictional portfolio demo |
+
+`docs/media/` is the only visual media shipped in the repo; it now shows the authored
+implementation and the fictional dataset.
+
+## Motion recording for human review (local only, gitignored)
+
+- `scripts/record-motion.mjs` records `/` in motion mode at 1280×720 (hold 3.2 s → 13 s eased
+  wheel scroll through every chapter → 1.6 s end hold) and converts to mp4.
+- Outputs: `artifacts/visual/phase-3/motion/experience-scroll.mp4` (2.78 MB) and
+  `artifacts/visual/phase-3/motion/experience-scroll.webm` (4.03 MB).
+- Review contact sheets (local, generated from `artifacts/visual/phase-3/**` captures with
+  Pillow): `artifacts/visual/phase-3/review/contact-sheet-{desktop,mobile,tablet}.png` and
+  `contact-sheet-boundaries-desktop.png`.
+
+## What the review covers
+
+- 26 progress points per viewport (0, 5, 10, 15, 20, 25, 30, 34, 35, 40, 44, 45, 50, 55, 58,
+  60, 65, 70, 73, 75, 80, 85, 90, 91, 95, 100 %) across 1440×900, 1280×800, 768×1024,
+  390×844 and 360×800 — all chapters, both transition edges and holds.
+- 10 conventional routes per viewport and 5 desktop interactive states (packages yearly,
+  sign-up checkout dialog, cost-calculator quote, home dark theme, immersive calculator with
+  entered values).
+- Every capture passed the blank check (mean ≥ 3, std ≥ 4). The harness recorded zero console
+  errors, page errors, failed local requests, external requests, or readiness timeouts.
+
+## Visual review notes and deliberate differences from the reference
+
+- **The reference is a benchmark, not a clone target.** All geometry, materials, CanvasTexture
+  artwork, layout overlays, the abstract orbital mark and the copy are newly authored. The
+  experience is one WebGL canvas plus sticky semantic DOM overlays instead of the original
+  multi-canvas architecture.
+- **Chapter rhythm** follows the public narrative (intro → proof/gallery → position zero →
+  calculator → method → services → outro) with the ranges approved in Phase 1. The 3D content
+  is different by design: procedurally generated interlocking fins, five fictional browser
+  panels drawn at runtime, answer-plane stack, bar-chart sculpture, node curve, three service
+  modules and the orbital mark.
+- **Calculator** is a new illustrative enquiry model (visitors × conversion rate × average job
+  value), not the original revenue calculator. It is DOM-based, keyboard/touch operable and
+  announced via `aria-live`.
+- **Conventional pages** keep the layout/spacing language of the previous authored SPA but use
+  Fontsource Inter + IBM Plex Mono, the new orbital brand mark, fictional companies and
+  metrics, synthetic non-clickable contact channels and original CSS project artwork.
+- **End-of-page fix found during review:** at the bottom of the scroll track the sticky outro
+  card used to be pushed up behind the footer at 720 px viewport height. The footer paddings
+  were compacted and the outro card made more compact; at document end on 1280×720 the card
+  sits fully visible (top 58 px, bottom 492 px) with the footer below (top 615 px), and on
+  390×844 (top 78 px, bottom 522 px). The regenerated GIF reflects this fix.
+- **Mobile (390×844, 360×800):** overlay cards span the viewport width, the 3D scene is lifted
+  above the card, and no horizontal overflow was measured on any captured route. The fixed
+  demo badge remains visible and does not cover controls.
+- **Tablet (768×1024):** desktop framing kicks in at ≥ 768 px with the scene beside the card;
+  captures show all chapters legible.
+
+## Diagnostic SSIM (not a parity claim)
+
+The private historical reference (`research/reference/**`, not tracked) yields 136 comparable
+pairs; median SSIM is 0.417 overall, 0.286–0.538 across immersive chapters, and 0.5395 for the
+resanitized conventional pages (46 pairs). Because the new implementation intentionally changes
+geometry, artwork, branding, fonts and content, low SSIM is expected; the number is kept only
+as a directional indicator of composition/contrast rhythm. Details by viewport and chapter are
+in `docs/phase-3-visual-report.md`.
+
+## Limitations / not yet reviewed
+
+- No physical phone, tablet, screen reader, axe/Lighthouse audit, 200 % browser zoom or
+  dedicated landscape-phone capture was performed. Reduced motion (static WebGL) and no-WebGL
+  fallback were reviewed via automated captures/tests only.
+- Motion was reviewed from the recorded clip and still sequences, not by a second human
+  reviewer; the owner still needs to review the clip listed above.
+- Performance numbers come from headless Chrome on this machine (E19: 59.3 fps average over a
+  3 s scroll, 180 frames, 16.85 ms average frame, 33.4 ms worst frame, 1440×900 at DPR cap 1.5).
+  Other hardware is not guaranteed and has not been measured.
+- The reference baseline for `v1280` does not exist, so those 9 pairs are reported as
+  no-reference-baseline. `research/reference/**` remains private and untracked.
