@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-31T03:10:54.546Z",
+  "ok": true,
+  "checks": [
+    {
+      "id": "A",
+      "name": "Tracked tree free of captured artifacts",
+      "ok": true,
+      "detail": "Scanned 80 tracked files; none under forbidden capture paths or matching captured bundle names."
+    },
+    {
+      "id": "B",
+      "name": "Source references contain no captured or real-world tokens",
+      "ok": true,
+      "detail": "Scanned 40 source/config files; no forbidden strings found."
+    },
+    {
+      "id": "C",
+      "name": "Build output free of captured bundles",
+      "ok": true,
+      "detail": "Scanned 46 dist files; no captured bundle names and both HTML entries reference /assets/ modules."
+    },
+    {
+      "id": "D",
+      "name": "Font licenses and required dependencies present",
+      "ok": true,
+      "detail": "Both OFL license files are non-empty and all required packages are declared."
+    }
+  ]
+}

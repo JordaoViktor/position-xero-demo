@@ -92,5 +92,5 @@ test('route data covers required P1/P2 pages and portfolio anchors', () => {
   for (const p of ['/web-design-south-africa', '/seo-south-africa', '/seo', '/web-design-pretoria', '/web-design-johannesburg', '/seo-pretoria', '/seo-johannesburg', '/ai-seo-south-africa', '/services']) assert.ok(SERVICE_PAGES[p], p);
   assert.ok(LEGAL_PAGES['/terms'] && LEGAL_PAGES['/privacy'] && LEGAL_PAGES['/subscription-agreement']);
   assert.equal(CAREERS.roles.length, 3);
-  for (const id of ['tiny-homes-sa', 'otaku-kulture', 'cajee-botes', 'vital-socks', 'austek-engineering', 'peak-leads']) assert.ok(PROJECTS.some((p) => p.id === id), id);
+  for (const id of ['atlas-detailing', 'harbor-homes', 'orbit-commerce', 'northline-works', 'signal-automation']) assert.ok(PROJECTS.some((p) => p.id === id), id);
 });

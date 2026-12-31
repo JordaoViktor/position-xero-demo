@@ -2,7 +2,6 @@ import { chromium } from 'playwright-core';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import fs from 'node:fs/promises';
-import fsSync from 'node:fs';
 import path from 'node:path';
 
 const PORT = Number(process.env.E2E_PORT || 4188);
@@ -12,6 +11,37 @@ const results = [];
 const startedAt = new Date().toISOString();
 let server;
 let browser;
+
+const CHAPTER_ORDER = ['intro', 'proof', 'discovery', 'calculator', 'method', 'services', 'outro'];
+const EXPERIENCE_HEADINGS = [
+  [0, 'intro', 'Websites that get found.'],
+  [0.24, 'proof', 'Selected work, clearly fictional.'],
+  [0.39, 'discovery', 'Be the answer, not just a result.'],
+  [0.51, 'calculator', 'Estimate the shape of an opportunity.'],
+  [0.65, 'method', 'Discover. Build. Review. Launch.'],
+  [0.82, 'services', 'Three ways to get found.'],
+  [0.96, 'outro', 'Start with a conversation — in demo mode.'],
+];
+const FICTIONAL_PROJECTS = ['Atlas Detailing', 'Harbor Modular', 'Orbit Commerce', 'Northline Works', 'Signal Automation'];
+const HOME_FEATURED_PROJECTS = ['Atlas Detailing', 'Harbor Modular', 'Orbit Commerce', 'Signal Automation'];
+const RETIRED_NAMES = ['Tiny Homes', 'Vital Socks', 'Cognexa', 'The Vault', 'Otaku', 'Austek', 'Cajee', 'Peak Leads', 'D&D'];
+const EXPECTED_ALIASES = {
+  'the-vault-sa': 'atlas-detailing',
+  'vital-socks': 'orbit-commerce',
+  'otaku-tcg': 'orbit-commerce',
+  'cognexa': 'signal-automation',
+  'tiny-homes-sa': 'harbor-homes',
+  'dynamic-auctioneers': 'harbor-homes',
+  'austek-engineering': 'northline-works',
+  'cajee-botes': 'northline-works',
+  'peak-leads': 'signal-automation',
+  'otaku-kulture': 'orbit-commerce',
+  'dnd-luxury': 'northline-works',
+};
+
+function norm(value) {
+  return String(value ?? '').replace(/[\s\u00a0\u202f]+/g, ' ').trim();
+}
 
 async function waitForServer(url, timeoutMs = 20000) {
   const start = Date.now();
@@ -49,6 +79,7 @@ function attachAudit(page, label) {
 async function withPage(name, fn, opts = {}) {
   const context = await browser.newContext({
     viewport: opts.viewport || { width: 1440, height: 900 },
+    ...(opts.deviceScaleFactor ? { deviceScaleFactor: opts.deviceScaleFactor } : {}),
     reducedMotion: opts.reducedMotion ? 'reduce' : 'no-preference',
     permissions: opts.permissions || [],
   });
@@ -67,8 +98,11 @@ async function withPage(name, fn, opts = {}) {
 async function open(page, pathname, wait = 'domcontentloaded') {
   const resp = await page.goto(BASE + pathname, { waitUntil: wait, timeout: 45000 });
   assert.equal(resp.status(), 200, `HTTP status for ${pathname}`);
-  await page.waitForSelector('#main', { timeout: 15000 });
+  await page.waitForSelector('#main, #chapters', { timeout: 15000 });
   return resp;
+}
+async function waitExperience(page) {
+  await page.waitForFunction(() => document.documentElement.dataset.experienceReady === 'true', { timeout: 30000 });
 }
 async function h1(page) { return (await page.locator('h1').first().innerText()).trim(); }
 async function waitUrl(page, pathPart) { await page.waitForURL((u) => `${u.pathname}${u.search}` === pathPart || u.pathname === pathPart, { timeout: 10000 }); }
@@ -81,6 +115,26 @@ async function runCheckoutOutcome(page, outcome) {
   await page.locator(`input[name=paymentOutcome][value=${outcome}]`).check();
   await page.locator('#run-demo-payment').click();
   await page.waitForFunction((o) => o === 'success' ? !!document.querySelector('#demo-receipt') : !!document.querySelector('#payment-result .inline-status--error, #payment-result .inline-status--warn'), outcome, { timeout: 5000 });
+}
+async function readExperienceCalc(page) {
+  const raw = await page.evaluate(() => ({
+    enquiries: document.getElementById('exp-calc-enquiries')?.textContent ?? '',
+    monthly: document.getElementById('exp-calc-monthly')?.textContent ?? '',
+    annual: document.getElementById('exp-calc-annual')?.textContent ?? '',
+  }));
+  return { enquiries: norm(raw.enquiries), monthly: norm(raw.monthly), annual: norm(raw.annual) };
+}
+async function externalAnchors(page) {
+  return page.locator('a[href]').evaluateAll((anchors) => anchors.map((a) => {
+    const raw = a.getAttribute('href') || '';
+    let external = false;
+    try {
+      const u = new URL(a.href, location.href);
+      if (u.protocol === 'mailto:' || u.protocol === 'tel:') external = true;
+      else if ((u.protocol === 'http:' || u.protocol === 'https:') && u.origin !== location.origin) external = true;
+    } catch {}
+    return { raw, external, text: (a.innerText || a.getAttribute('aria-label') || '').trim() };
+  }).filter((a) => a.external));
 }
 async function step(id, name, fn) {
   const t = Date.now();
@@ -104,72 +158,106 @@ await boot();
 
 await step('E01', 'Original immersive at /, /experience alias, conventional /home and scroll restoration', async () => {
   await withPage('E01', async (page) => {
-    // 1. The root is the original immersive page again.
     await open(page, '/', 'load');
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    assert.match(await page.title(), /What We Can Build/);
-    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 5);
-    assert.equal(await page.evaluate(() => document.body.classList.contains('no-3d')), false);
-    // 2. Its original PACKAGES link opens the new Phase 2 page.
-    await page.locator('header a[href="/packages"]').first().click();
+    await waitExperience(page);
+    assert.match(await page.title(), /Immersive demo/);
+    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 1);
+    assert.equal(await page.evaluate(() => document.querySelectorAll('#gl-canvas[data-px-webgl]').length), 1);
+    assert.equal(await page.evaluate(() => document.documentElement.dataset.experienceReady), 'true');
+    assert.equal(await page.evaluate(() => document.body.getAttribute('data-experience-ready')), 'true');
+    assert.deepEqual(await page.evaluate(() => window.__PX_DEMO__.getState().chapters), CHAPTER_ORDER);
+    assert.equal(await page.locator('.exp-chapter[data-chapter]').count(), 7);
+    await page.locator('.exp-site-nav a[href="/packages"]').first().click();
     await page.waitForURL((u) => u.pathname === '/packages', { timeout: 20000 });
     await page.waitForSelector('main h1'); assert.match(await h1(page), /Website packages/);
-    // 3. The brand in the new SPA goes to the relocated conventional home, not to the immersive root.
     await page.locator('.site-header .brand').click();
     await waitUrl(page, '/home'); await page.waitForSelector('.home-hero');
     assert.match(await h1(page), /We build your website/);
     await page.waitForTimeout(200);
-    // 4. Home scroll restoration survives a round trip through /experience.
     await page.evaluate(() => window.scrollTo(0, 700)); await page.waitForTimeout(150);
     const saved = await page.evaluate(() => Math.round(window.scrollY));
     assert.ok(saved >= 600, 'home scrolled before leaving');
     await page.locator('.site-header a[href="/experience"]').first().click();
     await page.waitForURL((u) => u.pathname === '/experience', { timeout: 20000 });
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 });
-    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 5);
+    await waitExperience(page);
+    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 1);
     await page.goBack({ waitUntil: 'load' });
     await page.waitForSelector('main h1'); await page.waitForTimeout(500);
     assert.equal(new URL(page.url()).pathname, '/home');
     const restored = await page.evaluate(() => Math.round(window.scrollY));
     assert.ok(Math.abs(restored - saved) <= 100, `scroll restoration: expected ~${saved}, got ${restored}`);
-    // 5. From /experience, the original logo returns to the root (the original first page).
     await page.locator('.site-header a[href="/experience"]').first().click();
     await page.waitForURL((u) => u.pathname === '/experience', { timeout: 20000 });
-    await page.locator('header a[href="/"]').first().click();
+    await page.locator('.exp-brand').click();
     await page.waitForURL((u) => u.pathname === '/', { timeout: 20000 });
-    await page.waitForFunction(() => document.title.includes('What We Can Build'), { timeout: 20000 });
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    assert.match(await page.title(), /What We Can Build/);
-    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 5);
+    await page.waitForFunction(() => document.title.includes('Immersive demo'), { timeout: 20000 });
+    await waitExperience(page);
+    assert.match(await page.title(), /Immersive demo/);
+    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 1);
+    assert.equal(await page.evaluate(() => document.documentElement.dataset.experienceReady), 'true');
   });
 });
 
-await step('E02', 'Immersive top to bottom: chapters, content and closing CTA/footer', async () => {
+await step('E02', 'Immersive chapter narrative: deterministic still mode, headings, nav, backwards and end scroll', async () => {
   await withPage('E02', async (page) => {
-    await open(page, '/experience', 'load');
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    assert.match(await page.title(), /What We Can Build/);
-    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 5);
-    const meta = await page.evaluate(() => ({ doc: document.documentElement.scrollHeight, max: document.documentElement.scrollHeight - innerHeight }));
-    assert.ok(meta.doc > 30000 && meta.doc < 33500, `experience doc height ${meta.doc}`);
-    const at = async (p) => { await page.evaluate((y) => window.scrollTo(0, y), Math.round(meta.max * p)); await page.waitForTimeout(650); };
-    await at(0);
-    assert.ok(await page.locator('.kv-intro').isVisible(), 'hero intro visible at top');
-    await at(0.1);
-    const works = await page.evaluate(() => ({ op: parseFloat(getComputedStyle(document.querySelector('.works-layer')).opacity), active: [...document.querySelectorAll('.works-item')].filter(e => parseFloat(getComputedStyle(e).opacity) > 0.5).length }));
-    assert.ok(works.op > 0.85 && works.active >= 1, `works at 10%: ${JSON.stringify(works)}`);
-    await at(0.42);
-    assert.ok(await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('.calc')).opacity) > 0.9), 'calculator visible at 42%');
-    assert.ok(await page.locator('#calc-annual').isVisible(), 'annual output visible');
-    await at(0.6);
-    const svc = await page.evaluate(() => ({ op: parseFloat(getComputedStyle(document.querySelector('.service-layer')).opacity), text: document.querySelector('.service-layer')?.innerText || '' }));
-    assert.ok(svc.op > 0.85 && /Websites built for leads|Search & AI visibility|WEB DEVELOPMENT/i.test(svc.text), 'service content at 60%');
-    await at(1);
-    const tail = await page.locator('body').innerText();
-    assert.match(tail, /Your free website, built in code/);
-    assert.match(tail, /Privacy/);
-    assert.match(tail, /Recruitment demo · no real transactions/);
-    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 5, 'no leaked/lost canvases after full scroll');
+    await open(page, '/experience?still=1', 'load');
+    await waitExperience(page);
+    assert.match(await page.title(), /Immersive demo/);
+    assert.equal(await page.evaluate(() => document.querySelectorAll('canvas').length), 1);
+    assert.equal(await page.evaluate(() => window.__PX_DEMO__.getState().mode), 'still');
+    assert.equal(await page.evaluate(() => window.__PX_DEMO__.getState().still), true);
+    for (const [progress, id, heading] of EXPERIENCE_HEADINGS) {
+      await page.evaluate((p) => window.__PX_DEMO__.setProgress(p), progress);
+      await page.waitForTimeout(500);
+      const snap = await page.evaluate(() => {
+        const state = window.__PX_DEMO__.getState();
+        const sections = [...document.querySelectorAll('.exp-chapter[data-chapter]')].map((el) => {
+          const style = getComputedStyle(el);
+          return {
+            chapter: el.dataset.chapter,
+            active: el.dataset.active,
+            visible: style.visibility === 'visible' && parseFloat(style.opacity) > 0.05,
+            text: el.innerText || '',
+          };
+        });
+        return {
+          state,
+          htmlChapter: document.documentElement.dataset.chapter,
+          sections,
+          current: [...document.querySelectorAll('[data-chapter-link][aria-current="true"]')].map((a) => a.dataset.chapterLink),
+          activeSectionCount: document.querySelectorAll('.exp-chapter[data-active="true"]').length,
+          canvases: document.querySelectorAll('canvas').length,
+        };
+      });
+      assert.equal(snap.state.chapter, id, `chapter at ${progress}`);
+      assert.ok(Math.abs(snap.state.progress - progress) < 0.0005, `progress at ${progress}: ${snap.state.progress}`);
+      assert.equal(snap.htmlChapter, id, `html data-chapter at ${progress}`);
+      assert.equal(snap.activeSectionCount, 1, `one active section at ${progress}`);
+      assert.deepEqual(snap.current, [id], `aria-current nav at ${progress}`);
+      const active = snap.sections.find((s) => s.chapter === id);
+      assert.ok(active && active.active === 'true' && active.visible, `${id} section active and visible at ${progress}`);
+      assert.ok(active.text.includes(heading), `${id} heading at ${progress}: got "${active.text.slice(0, 80)}"`);
+      for (const section of snap.sections) {
+        if (section.chapter === id) continue;
+        assert.equal(section.active, 'false', `${section.chapter} inactive at ${progress}`);
+        assert.equal(section.visible, false, `${section.chapter} hidden at ${progress}`);
+      }
+      assert.equal(snap.canvases, 1, `single canvas at ${progress}`);
+      if (id === 'calculator') {
+        assert.ok(await page.locator('#exp-calculator').isVisible(), 'calculator visible at calculator chapter');
+        assert.equal(await page.locator('#exp-calculator output').count(), 3);
+      }
+    }
+    await page.evaluate(() => window.__PX_DEMO__.setProgress(0.24));
+    await page.waitForTimeout(500);
+    assert.equal(await page.evaluate(() => window.__PX_DEMO__.getState().chapter), 'proof');
+    assert.equal(await page.evaluate(() => document.querySelector('.exp-chapter[data-active="true"]')?.dataset.chapter), 'proof');
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await page.waitForTimeout(700);
+    const end = await page.evaluate(() => ({ state: window.__PX_DEMO__.getState(), active: document.querySelector('.exp-chapter[data-active="true"]')?.dataset.chapter, canvases: document.querySelectorAll('canvas').length }));
+    assert.equal(end.state.chapter, 'outro');
+    assert.equal(end.active, 'outro');
+    assert.equal(end.canvases, 1);
   });
 });
 
@@ -192,7 +280,7 @@ await step('E03', 'Desktop and mobile menus: links, focus, Escape and no overflo
     await page.keyboard.press('Escape');
     assert.equal(await more.getAttribute('open'), null, 'Escape closes more panel');
     await page.locator('.desktop-nav a[href="/work"]').click();
-    await waitUrl(page, '/work'); assert.equal(await h1(page), 'Our work');
+    await waitUrl(page, '/work'); await page.waitForSelector('main h1'); assert.match(await h1(page), /Our work/i);
     await page.goBack(); await page.waitForSelector('main h1'); await page.waitForTimeout(250);
     assert.match(await h1(page), /We build your website/);
   });
@@ -208,29 +296,28 @@ await step('E03', 'Desktop and mobile menus: links, focus, Escape and no overflo
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
     assert.ok(await page.evaluate(() => document.activeElement?.classList.contains('menu-toggle')), 'focus returns to toggle');
     await toggle.click(); await page.locator('#mobile-menu a[href="/packages"]').click();
-    await waitUrl(page, '/packages'); assert.match(await h1(page), /Website packages/);
+    await waitUrl(page, '/packages'); await page.waitForSelector('main h1'); assert.match(await h1(page), /Website packages/);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'no overflow on packages');
   }, { viewport: { width: 390, height: 844 } });
 });
 
-await step('E04', 'Proof/work link → portfolio anchor, safe preview and external guard', async () => {
-  await withPage('E04', async (page, context) => {
+await step('E04', 'Proof/work link → portfolio anchor, legacy alias anchor and external guard', async () => {
+  await withPage('E04', async (page) => {
     await open(page, '/home');
-    await page.locator('.home-work a[href="/work#tiny-homes-sa"]').first().click();
-    await page.waitForURL((u) => u.pathname === '/work' && u.hash === '#tiny-homes-sa'); await page.waitForTimeout(350);
-    const top = await page.evaluate(() => Math.round(document.getElementById('tiny-homes-sa').getBoundingClientRect().top));
+    await page.locator('.home-work a[href="/work#atlas-detailing"]').first().click();
+    await page.waitForURL((u) => u.pathname === '/work' && u.hash === '#atlas-detailing'); await page.waitForTimeout(350);
+    const top = await page.evaluate(() => Math.round(document.getElementById('atlas-detailing').getBoundingClientRect().top));
     assert.ok(top >= 0 && top < 320, `anchored project top ${top}`);
-    assert.match(await page.locator('#tiny-homes-sa h2').innerText(), /Tiny Homes SA/);
-    await page.locator('#tiny-homes-sa a[href^="https://tinyhomesa.com"]').click();
-    await page.waitForSelector('#px-demo-modal:not([hidden])');
-    assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'Leaving the demo');
-    assert.match(await page.locator('#px-demo-modal-dest').innerText(), /tinyhomesa\.com/);
-    assert.equal(context.pages().length, 1, 'no automatic external tab');
-    await page.locator('#px-demo-modal .px-demo-btn', { hasText: 'Cancel' }).click();
-    assert.ok(await page.locator('#px-demo-modal').isHidden());
+    assert.match(await page.locator('#atlas-detailing h2').innerText(), /Atlas Detailing/);
+    await open(page, '/home');
+    await open(page, '/work#tiny-homes-sa'); await page.waitForTimeout(350);
+    const legacyTop = await page.evaluate(() => Math.round(document.getElementById('harbor-homes').getBoundingClientRect().top));
+    assert.ok(legacyTop >= 0 && legacyTop < 320, `legacy alias anchored card top ${legacyTop}`);
+    assert.match(await page.locator('#harbor-homes h2').innerText(), /Harbor Modular/);
+    assert.deepEqual(await externalAnchors(page), [], 'no external anchors on /work');
     await open(page, '/experience', 'load');
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    assert.ok(await page.locator('a[href="/work#tiny-homes-sa"]').count() >= 1, 'immersive proof anchor exists');
+    await waitExperience(page);
+    assert.ok(await page.locator('.exp-chapter[data-chapter="proof"] a[href="/work#atlas-detailing"]').count() >= 1, 'immersive proof anchor exists');
   });
 });
 
@@ -312,7 +399,6 @@ await step('E08', 'Onboarding: selected plan, optional fields, skip, local file 
     assert.ok(await page.locator('#ob-about').isVisible(), 'required about field is not optional');
     await page.fill('#ob-business', 'Demo Plumbing Co.'); await page.fill('#ob-contact', 'Alex Example'); await page.fill('#ob-cell', '+27 00 000 0000'); await page.fill('#ob-email', 'alex@example.test'); await page.fill('#ob-about', 'We repair and install plumbing systems for homes and small businesses.');
     await page.check('input[name=agree]');
-    // local-only image preview
     const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAusB9Wl2nYkAAAAASUVORK5CYII=', 'base64');
     await page.locator('#ob-photo1').setInputFiles({ name: 'demo-photo.png', mimeType: 'image/png', buffer: png });
     await page.waitForSelector('#photo1-preview img');
@@ -332,20 +418,57 @@ await step('E08', 'Onboarding: selected plan, optional fields, skip, local file 
   });
 });
 
-await step('E09', 'Immersive revenue calculator: defaults, bounds, intermediate and no NaN', async () => {
+await step('E09', 'Immersive enquiry calculator: defaults, bounds, slider sync, query params and no NaN', async () => {
   await withPage('E09', async (page) => {
-    await open(page, '/experience', 'load');
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    const max = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
-    await page.evaluate((y) => window.scrollTo(0, y), Math.round(max * 0.42)); await page.waitForTimeout(800);
-    assert.ok(await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('.calc')).opacity) > 0.9), 'calc visible at 42%');
-    const read = () => page.evaluate(() => ({ annual: document.getElementById('calc-annual').textContent, monthly: document.getElementById('calc-monthly').textContent, customers: document.getElementById('calc-customers').textContent }));
-    const set = (w, l, c) => page.evaluate(([w, l, c]) => { const one = (id, v) => { const el = document.getElementById(id); const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; setter.call(el, String(v)); el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); }; one('calc-worth', w); one('calc-leads', l); one('calc-close', c); }, [w, l, c]);
-    assert.deepEqual(await read(), { annual: 'R135,000', monthly: 'R11,250', customers: '4.5' });
-    await set(250, 5, 1); await page.waitForTimeout(120); assert.deepEqual(await read(), { annual: 'R150', monthly: 'R13', customers: '0.1' });
-    await set(20000, 100, 50); await page.waitForTimeout(120); assert.deepEqual(await read(), { annual: 'R12,000,000', monthly: 'R1,000,000', customers: '50' });
-    await set(4250, 47, 23); await page.waitForTimeout(120); assert.deepEqual(await read(), { annual: 'R551,310', monthly: 'R45,943', customers: '11' });
-    const vals = await read(); assert.ok(!Object.values(vals).some((v) => /NaN|Infinity/.test(v)));
+    const setNumber = (id, value) => page.evaluate(([inputId, v]) => {
+      const el = document.getElementById(inputId);
+      const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
+      setter.call(el, String(v));
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+      el.dispatchEvent(new Event('change', { bubbles: true }));
+    }, [id, value]);
+    const setRange = (id, value) => page.evaluate(([inputId, v]) => {
+      const el = document.getElementById(inputId);
+      const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
+      setter.call(el, String(v));
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+    }, [id, value]);
+    await open(page, '/experience?progress=0.51&still=1', 'load');
+    await waitExperience(page);
+    assert.equal(await page.evaluate(() => document.documentElement.dataset.chapter), 'calculator');
+    assert.ok(await page.locator('#exp-calc-visitors').isVisible());
+    assert.ok(await page.locator('#exp-calc-rate').isVisible());
+    assert.ok(await page.locator('#exp-calc-value').isVisible());
+    assert.ok(await page.locator('#exp-calc-visitors-range').isVisible());
+    assert.equal(await page.inputValue('#exp-calc-visitors'), '1200');
+    assert.equal(await page.inputValue('#exp-calc-rate'), '2.5');
+    assert.equal(await page.inputValue('#exp-calc-value'), '4500');
+    assert.deepEqual(await readExperienceCalc(page), { enquiries: '30', monthly: 'R 135 000', annual: 'R 1 620 000' });
+    await setNumber('exp-calc-visitors', 2000);
+    await setNumber('exp-calc-rate', 4);
+    await setNumber('exp-calc-value', 5000);
+    assert.deepEqual(await readExperienceCalc(page), { enquiries: '80', monthly: 'R 400 000', annual: 'R 4 800 000' });
+    assert.equal(await page.inputValue('#exp-calc-visitors-range'), '2000');
+    await setRange('exp-calc-visitors-range', 3000);
+    assert.equal(await page.inputValue('#exp-calc-visitors'), '3000');
+    assert.deepEqual(await readExperienceCalc(page), { enquiries: '120', monthly: 'R 600 000', annual: 'R 7 200 000' });
+    await setRange('exp-calc-rate-range', 5);
+    assert.equal(await page.inputValue('#exp-calc-rate'), '5');
+    await setNumber('exp-calc-visitors', 99999999);
+    assert.equal(await page.inputValue('#exp-calc-visitors'), '1000000');
+    await setNumber('exp-calc-rate', 99);
+    assert.equal(await page.inputValue('#exp-calc-rate'), '25');
+    await setNumber('exp-calc-value', -5);
+    assert.equal(await page.inputValue('#exp-calc-value'), '0');
+    const clamped = await readExperienceCalc(page);
+    assert.ok(!Object.values(clamped).some((v) => /NaN|Infinity/.test(v)), `no NaN/Infinity: ${JSON.stringify(clamped)}`);
+    assert.deepEqual(clamped, { enquiries: '250,000', monthly: 'R 0', annual: 'R 0' });
+    await open(page, '/experience?progress=0.51&still=1&exp_visitors=2000&exp_rate=4&exp_value=5000', 'load');
+    await waitExperience(page);
+    assert.equal(await page.inputValue('#exp-calc-visitors'), '2000');
+    assert.equal(await page.inputValue('#exp-calc-rate'), '4');
+    assert.equal(await page.inputValue('#exp-calc-value'), '5000');
+    assert.deepEqual(await readExperienceCalc(page), { enquiries: '80', monthly: 'R 400 000', annual: 'R 4 800 000' });
   });
 });
 
@@ -403,6 +526,7 @@ await step('E11', 'Contact and career applications: validation, failure retry, s
     assert.equal(await page.locator('.role-card').count(), 3);
     await page.locator('.role-card a[href="/careers/full-stack-developer"]').first().click();
     await waitUrl(page, '/careers/full-stack-developer');
+    await page.waitForSelector('main h1');
     assert.match(await h1(page), /Full Stack Developer/);
     await page.locator('#career-submit').click(); await page.waitForTimeout(200);
     assert.match(await page.locator('#career-error-list').innerText(), /demo application/i);
@@ -426,7 +550,8 @@ await step('E12', 'Blog, services and FAQ: distinct content, URLs, accordions an
     const links = await page.locator('.article-card a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
     assert.equal(new Set(links).size, links.length, 'no duplicate cards');
     await page.locator('.article-card a[href="/blog/what-is-ai-seo"]').click();
-    await page.waitForURL((u) => u.pathname === '/blog/what-is-ai-seo'); assert.match(await h1(page), /What Is AI SEO/);
+    await page.waitForURL((u) => u.pathname === '/blog/what-is-ai-seo'); await page.waitForSelector('.article-body');
+    assert.match(await h1(page), /What Is AI SEO/);
     const aiText = await page.locator('.article-body').innerText(); assert.ok(aiText.length > 400);
     await open(page, '/blog/pay-monthly-website-south-africa');
     const otherTitle = await h1(page); assert.match(otherTitle, /Pay Monthly Websites/);
@@ -434,7 +559,7 @@ await step('E12', 'Blog, services and FAQ: distinct content, URLs, accordions an
     for (const p of ['/services', '/seo', '/web-design-pretoria', '/seo-johannesburg']) {
       await open(page, p); assert.notEqual(await h1(page), 'That page isn’t in this demo.');
     }
-    await open(page, '/seo'); assert.equal(await page.locator('.plan-card').count(), 3);
+    await open(page, '/seo'); assert.match(await h1(page), /SEO packages/i); assert.equal(await page.locator('.plan-card').count(), 3);
     await open(page, '/faq');
     assert.equal(await page.locator('.faq-group').count(), 4);
     const first = page.locator('.faq-group .acc-item').first();
@@ -449,7 +574,8 @@ await step('E13', 'Legal summaries preserve sign-up draft on return', async () =
     await open(page, '/sign-up?package=standard&billing=monthly&currency=ZAR');
     await fillSignup(page, { business: 'Draft Keepers (Pty) Ltd', name: 'Draft Tester', cell: '+27 00 111 2222', email: 'draft@example.test', agree: true });
     await page.locator('a[data-legal-link="terms"]').click();
-    await page.waitForURL((u) => u.pathname === '/terms'); assert.equal(await h1(page), 'Terms of Service');
+    await page.waitForURL((u) => u.pathname === '/terms'); await page.waitForSelector('.legal-body');
+    assert.equal(await h1(page), 'Terms of Service');
     assert.match(await page.locator('.legal-body').innerText(), /not a contract|not a binding|local demonstration/i);
     const back = page.locator('.back-to-signup').first();
     assert.ok((await back.getAttribute('href')).startsWith('/sign-up?package=standard&billing=monthly'));
@@ -465,38 +591,72 @@ await step('E13', 'Legal summaries preserve sign-up draft on return', async () =
   });
 });
 
-await step('E14', 'External CTA guard: WhatsApp preview, tel/mailto and project domain never auto-open', async () => {
+await step('E14', 'External link guard: zero outbound anchors, synthetic links intercepted by demo guards', async () => {
   await withPage('E14', async (page, context) => {
-    await open(page, '/home');
-    await page.locator('.site-header a[data-external]').first().click();
-    await page.waitForSelector('#px-demo-modal:not([hidden])');
-    assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'WhatsApp message preview');
-    assert.match(await page.locator('#px-demo-modal-preview').innerText(), /SYNTHETIC MESSAGE · NOT SENT/);
-    assert.equal(context.pages().length, 1, 'WhatsApp did not open a tab');
-    await page.locator('#px-demo-modal button').click();
-    assert.ok(await page.locator('#px-demo-modal').isHidden());
+    for (const p of ['/home', '/contact', '/work']) {
+      await open(page, p);
+      assert.deepEqual(await externalAnchors(page), [], `zero external anchors on ${p}`);
+    }
     await open(page, '/contact');
-    await page.locator('.channel-list a[href^="tel:"]').click();
-    assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'No call will be placed');
-    await page.locator('#px-demo-modal button').click();
-    await page.locator('.channel-list a[href^="mailto:"]').click();
-    assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'Email is disabled in this demo');
-    await page.locator('#px-demo-modal button').click();
-    await open(page, '/work');
-    await page.locator('#vital-socks a[href^="https://vitalsocks.co.za"]').click();
+    assert.equal(await page.locator('.channel-list a').count(), 0, 'contact channel list has no outbound links');
+    assert.match(await page.locator('.channel-list').innerText(), /synthetic preview|no calls are placed|no mail client/i);
+
+    await open(page, '/home');
+    await page.waitForSelector('#px-demo-badge');
+    await page.evaluate(() => {
+      const mk = (attr, href, text, top) => {
+        const a = document.createElement('a');
+        a.setAttribute(attr, '');
+        a.setAttribute('href', href);
+        a.textContent = text;
+        a.style.cssText = `position:fixed;top:${top}px;left:16px;z-index:9999;background:#fff;color:#000;padding:8px;`;
+        document.body.appendChild(a);
+      };
+      mk('data-test-ext', 'https://example.org/demo', 'Synthetic external', 220);
+      mk('data-test-tel', 'tel:+27000000000', 'Synthetic phone', 280);
+      mk('data-test-mail', 'mailto:demo@example.test', 'Synthetic mail', 340);
+    });
+    const beforePages = context.pages().length;
+    const beforeUrl = page.url();
+    await page.locator('[data-test-ext]').click();
     await page.waitForSelector('#px-demo-modal:not([hidden])');
     assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'Leaving the demo');
-    assert.match(await page.locator('#px-demo-modal-dest').innerText(), /vitalsocks\.co\.za/);
-    assert.equal(context.pages().length, 1);
+    assert.match(await page.locator('#px-demo-modal-dest').innerText(), /example\.org/);
+    assert.equal(context.pages().length, beforePages, 'no automatic external tab');
     await page.locator('#px-demo-modal .px-demo-btn', { hasText: 'Cancel' }).click();
-    await open(page, '/experience', 'load');
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    const before = context.pages().length;
-    await page.locator('a.btn-contact').first().click();
+    assert.ok(await page.locator('#px-demo-modal').isHidden());
+    await page.locator('[data-test-tel]').click();
     await page.waitForSelector('#px-demo-modal:not([hidden])');
-    assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'WhatsApp message preview');
-    assert.equal(context.pages().length, before, 'immersive WhatsApp is guarded');
+    assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'No call will be placed');
+    assert.equal(context.pages().length, beforePages, 'no tab from tel guard');
     await page.locator('#px-demo-modal button').click();
+    assert.ok(await page.locator('#px-demo-modal').isHidden());
+    await page.locator('[data-test-mail]').click();
+    await page.waitForSelector('#px-demo-modal:not([hidden])');
+    assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'Email is disabled in this demo');
+    assert.equal(context.pages().length, beforePages, 'no tab from mailto guard');
+    await page.locator('#px-demo-modal button').click();
+    assert.ok(await page.locator('#px-demo-modal').isHidden());
+    assert.equal(page.url(), beforeUrl, 'URL unchanged by guarded synthetic links');
+
+    await open(page, '/experience', 'load');
+    await waitExperience(page);
+    assert.deepEqual(await externalAnchors(page), [], 'zero external anchors on /experience');
+    await page.waitForSelector('#px-demo-badge');
+    await page.evaluate(() => {
+      const a = document.createElement('a');
+      a.setAttribute('data-test-ext', '');
+      a.setAttribute('href', 'https://example.org/demo');
+      a.textContent = 'Synthetic external';
+      a.style.cssText = 'position:fixed;top:220px;left:16px;z-index:9999;background:#fff;color:#000;padding:8px;';
+      document.body.appendChild(a);
+    });
+    await page.locator('[data-test-ext]').click();
+    await page.waitForSelector('#px-demo-modal:not([hidden])');
+    assert.equal(await page.locator('#px-demo-modal-title').innerText(), 'Leaving the demo');
+    assert.equal(context.pages().length, beforePages, 'immersive external is guarded');
+    await page.locator('#px-demo-modal .px-demo-btn', { hasText: 'Cancel' }).click();
+    assert.ok(await page.locator('#px-demo-modal').isHidden());
   });
 });
 
@@ -508,59 +668,84 @@ await step('E15', 'Every in-scope route renders on direct URL and reload; browse
   await withPage('E15', async (page) => {
     const failures = [];
     for (const p of ALL_PATHS) {
+      const immersive = p === '/' || p === '/experience';
       if (p === '/sign-up') {
         await open(page, '/sign-up?package=minimum&billing=monthly&currency=ZAR');
-      } else if (p === '/experience' || p === '/') {
+      } else if (immersive) {
         await open(page, p, 'load');
+        await waitExperience(page);
       } else {
         await open(page, p);
       }
-      const info = await page.evaluate(() => ({ h1: document.querySelector('h1')?.innerText?.trim() || '', title: document.title, robots: document.querySelector('meta[name=robots]')?.content || '', main: !!document.querySelector('#main') }));
-      if (!info.main || !info.h1 || info.h1.startsWith('That page isn’t')) failures.push(`${p}: ${info.h1 || 'no h1'}`);
+      const info = await page.evaluate(() => ({
+        h1: document.querySelector('h1')?.innerText?.trim() || '',
+        robots: document.querySelector('meta[name=robots]')?.content || '',
+        mainId: !!document.querySelector('main#main'),
+        chaptersEl: !!document.querySelector('main#chapters.exp-flow'),
+        chapterCount: document.querySelectorAll('.exp-chapter[data-chapter]').length,
+        canvasCount: document.querySelectorAll('canvas').length,
+      }));
+      if (immersive) {
+        if (!info.chaptersEl || info.chapterCount !== 7 || info.canvasCount !== 1) failures.push(`${p}: immersive structure missing`);
+        if (!info.h1) failures.push(`${p}: no h1`);
+      } else {
+        if (!info.mainId || !info.h1 || info.h1.startsWith('That page isn’t')) failures.push(`${p}: ${info.h1 || 'no h1'}`);
+      }
       if (!/noindex/.test(info.robots)) failures.push(`${p}: missing noindex`);
     }
     assert.deepEqual(failures, [], `route failures: ${failures.join('; ')}`);
-    await open(page, '/work'); await page.reload({ waitUntil: 'domcontentloaded' }); await page.waitForSelector('main h1'); assert.equal(await h1(page), 'Our work');
+    await open(page, '/work'); await page.reload({ waitUntil: 'domcontentloaded' }); await page.waitForSelector('main h1'); assert.match(await h1(page), /Our work/i);
     await open(page, '/home'); await page.locator('.desktop-nav a[href="/work"]').click(); await waitUrl(page, '/work');
-    await page.locator('.desktop-nav a[href="/about"]').click(); await waitUrl(page, '/about');
-    await page.goBack(); await page.waitForSelector('main h1'); assert.equal(await h1(page), 'Our work');
-    await page.goForward(); await page.waitForSelector('main h1'); assert.match(await h1(page), /About Position Xero/);
+    await page.waitForSelector('main h1'); await page.locator('.desktop-nav a[href="/about"]').click(); await waitUrl(page, '/about');
+    await page.waitForSelector('main h1');
+    await page.goBack(); await page.waitForSelector('main h1'); await page.waitForTimeout(200); assert.match(await h1(page), /Our work/i);
+    await page.goForward(); await page.waitForSelector('main h1'); await page.waitForTimeout(200); assert.match(await h1(page), /About Position Xero/i);
   });
 });
 
 await step('E16', 'Route manifest audit: no broken internal links, placeholders or empty pages; useful 404', async () => {
   await withPage('E16', async (page) => {
     const allowed = new Set([...ALL_PATHS, '/blog/', '/services', '/home']);
+    const baseOrigin = new URL(BASE).origin;
     const scanPaths = ['/', '/experience', '/home', '/packages', '/work', '/about', '/contact', '/how-we-work', '/faq', '/blog/', '/cognexa', '/services', '/seo', '/careers'];
     const badLinks = new Set();
     for (const p of scanPaths) {
-      await open(page, p, p === '/experience' || p === '/' ? 'load' : 'domcontentloaded');
-      if (p === '/experience' || p === '/') await page.waitForTimeout(600);
+      const immersive = p === '/' || p === '/experience';
+      await open(page, p, immersive ? 'load' : 'domcontentloaded');
+      if (immersive) await waitExperience(page);
       const hrefs = await page.locator('a[href]').evaluateAll((as) => as.map((a) => ({ href: a.getAttribute('href'), text: (a.innerText || a.getAttribute('aria-label') || '').trim() })));
       for (const { href, text } of hrefs) {
         if (href == null || href === '' || href === '#' || href.startsWith('javascript:')) { badLinks.add(`${p}: placeholder/invalid href "${href}" (${text})`); continue; }
-        if (/^(https?:|mailto:|tel:)/i.test(href)) continue;
         if (href.startsWith('#')) continue;
-        const u = new URL(href, BASE + p);
-        let pathname = u.pathname.replace(/\/+$/, '') === '/blog' ? '/blog/' : u.pathname.replace(/\/+$/, '') || '/';
+        let u;
+        try { u = new URL(href, BASE + p); } catch { badLinks.add(`${p}: invalid href "${href}"`); continue; }
+        if (u.protocol === 'mailto:' || u.protocol === 'tel:') { badLinks.add(`${p}: external protocol link ${href}`); continue; }
+        if (u.protocol !== 'http:' && u.protocol !== 'https:') { badLinks.add(`${p}: unexpected protocol ${href}`); continue; }
+        if (u.origin !== baseOrigin) { badLinks.add(`${p}: external link ${href}`); continue; }
+        const pathname = u.pathname.replace(/\/+$/, '') === '/blog' ? '/blog/' : u.pathname.replace(/\/+$/, '') || '/';
         if (!allowed.has(pathname)) badLinks.add(`${p}: unknown internal link ${href}`);
       }
     }
     assert.deepEqual([...badLinks], [], [...badLinks].join('\n'));
     await open(page, '/a-route-that-does-not-exist');
+    await page.waitForSelector('main h1');
     assert.match(await h1(page), /isn’t in this demo/);
     assert.ok(await page.locator('main a[href="/home"]').count() >= 1, '404 offers a route home');
     assert.match(await page.locator('main').innerText(), /no request was sent/i);
   });
 });
 
-await step('E17', 'Mobile layouts, keyboard skip link, reduced motion and non-WebGL fallback', async () => {
+await step('E17', 'Mobile layouts, keyboard skip link, reduced motion and immersive readability', async () => {
   await withPage('E17-mobile', async (page) => {
-    for (const p of ['/home', '/packages', '/sign-up?package=minimum&billing=monthly', '/get-started', '/blog/', '/work', '/website-cost-calculator-south-africa', '/contact', '/careers']) {
-      await open(page, p);
+    for (const p of ['/', '/experience', '/home', '/packages', '/sign-up?package=minimum&billing=monthly', '/get-started', '/blog/', '/work', '/website-cost-calculator-south-africa', '/contact', '/careers']) {
+      const immersive = p === '/' || p === '/experience';
+      await open(page, p, immersive ? 'load' : 'domcontentloaded');
+      if (immersive) await waitExperience(page);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       assert.ok(overflow <= 1, `${p}: horizontal overflow ${overflow}px at 390`);
     }
+    await open(page, '/experience', 'load'); await waitExperience(page);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), '/experience: no horizontal overflow at 390');
     await open(page, '/home'); await page.keyboard.press('Tab');
     assert.equal(await page.evaluate(() => document.activeElement?.getAttribute('href')), '#main');
     assert.ok(await page.locator('.skip-link').isVisible());
@@ -570,24 +755,45 @@ await step('E17', 'Mobile layouts, keyboard skip link, reduced motion and non-We
     await open(page, '/packages'); assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
   }, { viewport: { width: 360, height: 800 } });
   await withPage('E17-reduced', async (page) => {
-    await open(page, '/home');
-    assert.match(await h1(page), /We build your website/);
-    assert.ok(await page.locator('#px-demo-badge').isVisible());
     await open(page, '/', 'load');
-    await page.waitForTimeout(2500);
-    const state = await page.evaluate(() => ({ no3d: document.body.classList.contains('no-3d'), gl: document.body.getAttribute('data-gl-ready'), doc: document.documentElement.scrollHeight, canvases: document.querySelectorAll('canvas').length, text: document.body.innerText.length }));
-    assert.ok(state.no3d || state.gl === 'true', 'fallback announced');
-    assert.equal(state.no3d, true, 'reduced-motion uses non-WebGL fallback');
-    assert.ok(state.doc < 20000 && state.doc > 5000, `reduced-motion doc height ${state.doc}`);
-    assert.ok(state.text > 1000, 'reduced-motion keeps readable content');
-    assert.ok(state.canvases <= 3, `no main WebGL canvas in reduced motion (${state.canvases})`);
+    await waitExperience(page);
+    const initial = await page.evaluate(() => ({
+      webgl: document.documentElement.dataset.experienceWebgl,
+      mode: document.documentElement.dataset.experienceMode,
+      still: document.documentElement.dataset.experienceStill,
+      state: window.__PX_DEMO__.getState(),
+      active: document.querySelector('.exp-chapter[data-active="true"]')?.innerText || '',
+      canvases: document.querySelectorAll('canvas').length,
+    }));
+    assert.equal(initial.webgl, 'on');
+    assert.equal(initial.mode, 'static');
+    assert.equal(initial.still, 'false');
+    assert.equal(initial.state.mode, 'static');
+    assert.equal(initial.state.webgl, 'on');
+    assert.equal(initial.canvases, 1);
+    assert.match(initial.active, /Websites that get found\./);
+    for (const [progress, heading] of [[0.24, 'Selected work, clearly fictional.'], [0.51, 'Estimate the shape of an opportunity.'], [0.96, 'Start with a conversation']]) {
+      await page.evaluate((p) => window.__PX_DEMO__.setProgress(p), progress);
+      await page.waitForTimeout(250);
+      const snap = await page.evaluate(() => ({
+        chapter: document.documentElement.dataset.chapter,
+        active: document.querySelector('.exp-chapter[data-active="true"]')?.innerText || '',
+        canvases: document.querySelectorAll('canvas').length,
+      }));
+      assert.ok(snap.active.includes(heading), `reduced motion readable at ${progress}: ${snap.active.slice(0, 80)}`);
+      assert.equal(snap.canvases, 1);
+    }
+    const outputs = await readExperienceCalc(page);
+    assert.deepEqual(outputs, { enquiries: '30', monthly: 'R 135 000', annual: 'R 1 620 000' });
   }, { reducedMotion: true });
 });
 
 await step('E18', 'Safety and noindex: meta + headers + persistent demo badge; no external or mutating requests', async () => {
-  await withPage('E18', async (page, context) => {
+  await withPage('E18', async (page) => {
     for (const p of ['/', '/experience', '/home', '/packages', '/sign-up?package=standard&billing=monthly', '/contact', '/privacy']) {
-      await open(page, p, p === '/experience' || p === '/' ? 'load' : 'domcontentloaded');
+      const immersive = p === '/' || p === '/experience';
+      await open(page, p, immersive ? 'load' : 'domcontentloaded');
+      if (immersive) await waitExperience(page);
       assert.equal(await page.locator('meta[name=robots]').getAttribute('content'), 'noindex, nofollow, noarchive', p);
       await page.waitForSelector('#px-demo-badge', { timeout: 5000 });
       assert.match(await page.locator('#px-demo-badge').innerText(), /Recruitment demo · no real transactions/);
@@ -595,40 +801,218 @@ await step('E18', 'Safety and noindex: meta + headers + persistent demo badge; n
     }
     const html = await (await fetch(BASE + '/')).text();
     assert.match(html, /noindex, nofollow, noarchive/);
+    assert.match(html, /demo-guards\.js/);
     const exp = await (await fetch(BASE + '/experience')).text();
     assert.match(exp, /noindex, nofollow, noarchive/);
-    assert.match(exp, /px-demo-badge|demo-guards\.js/);
+    assert.match(exp, /demo-guards\.js/);
   });
 });
 
-await step('E19', 'Regression/performance: original immersive remains WebGL, 5 canvases, measured FPS, no canvas leak', async () => {
+await step('E19', 'Regression/performance: immersive WebGL canvas, measured FPS, no canvas leak', async () => {
   await withPage('E19', async (page) => {
     await open(page, '/experience', 'load');
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    await page.waitForTimeout(1200);
-    const base = await page.evaluate(() => ({ canvases: document.querySelectorAll('canvas').length, no3d: document.body.classList.contains('no-3d'), glCanvas: (() => { const c = document.querySelector('#gl-canvas canvas'); return c ? [c.width, c.height] : null; })() }));
-    assert.equal(base.no3d, false, 'immersive is not in fallback mode on supported desktop');
-    assert.equal(base.canvases, 5);
-    assert.deepEqual(base.glCanvas, [1440, 900]);
-    const perf = await page.evaluate(async () => {
-      const max = document.documentElement.scrollHeight - innerHeight; const ts = []; const start = performance.now();
-      await new Promise((resolve) => { const tick = (t) => { ts.push(t); const e = t - start; window.scrollTo(0, Math.round(max * Math.min(e / 3000, 1))); if (e < 3000) requestAnimationFrame(tick); else resolve(); }; requestAnimationFrame(tick); });
-      const d = ts.slice(1).map((t, i) => t - ts[i]); const sum = d.reduce((a, b) => a + b, 0);
-      return { frames: ts.length, avgFps: Math.round((1000 * d.length / sum) * 10) / 10, maxFrameMs: Math.round(Math.max(...d) * 10) / 10, avgFrameMs: Math.round((sum / d.length) * 100) / 100, endY: Math.round(scrollY), max };
+    await waitExperience(page);
+    await page.waitForTimeout(1000);
+    const base = await page.evaluate(() => {
+      const canvas = document.querySelector('#gl-canvas');
+      const state = window.__PX_DEMO__.getState();
+      return {
+        ready: document.documentElement.dataset.experienceReady,
+        webgl: document.documentElement.dataset.experienceWebgl,
+        mode: state.mode,
+        canvases: document.querySelectorAll('canvas').length,
+        pxCanvas: Boolean(canvas && canvas.hasAttribute('data-px-webgl')),
+        width: canvas ? canvas.width : null,
+        height: canvas ? canvas.height : null,
+        dpr: window.devicePixelRatio,
+      };
     });
+    assert.equal(base.ready, 'true');
+    assert.equal(base.webgl, 'on');
+    assert.equal(base.mode, 'motion');
+    assert.equal(base.canvases, 1);
+    assert.equal(base.pxCanvas, true);
+    assert.equal(base.dpr, 2);
+    assert.equal(base.width, 2160);
+    assert.equal(base.height, 1350);
+    await page.evaluate(() => window.__PX_DEMO__.setProgress(0));
+    await page.waitForTimeout(250);
+    const perf = await page.evaluate(async () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      const ts = [];
+      const start = performance.now();
+      await new Promise((resolve) => {
+        const tick = (t) => {
+          ts.push(t);
+          const e = t - start;
+          window.scrollTo(0, Math.round(max * Math.min(e / 3000, 1)));
+          if (e < 3000) requestAnimationFrame(tick); else resolve();
+        };
+        requestAnimationFrame(tick);
+      });
+      const d = ts.slice(1).map((t, i) => t - ts[i]);
+      const sum = d.reduce((a, b) => a + b, 0);
+      return {
+        frames: ts.length,
+        avgFps: Math.round((1000 * d.length / sum) * 10) / 10,
+        maxFrameMs: Math.round(Math.max(...d) * 10) / 10,
+        avgFrameMs: Math.round((sum / d.length) * 100) / 100,
+        endY: Math.round(scrollY),
+        max,
+        progress: window.__PX_DEMO__?.getState?.().progress ?? null,
+        chapter: document.documentElement.dataset.chapter,
+      };
+    });
+    assert.ok(perf.progress != null && perf.progress >= 0.98, `progress reached end during performance probe: ${perf.progress}`);
     assert.ok(perf.endY >= perf.max - 4, 'scroll reached end during performance probe');
     assert.ok(perf.avgFps >= 30, `expected at least 30fps in this environment, got ${perf.avgFps}`);
-    // Leave immersive and ensure no WebGL canvas leaks into the standard SPA.
-    await open(page, '/home'); await page.locator('.desktop-nav a[href="/work"]').click(); await waitUrl(page, '/work');
+    await open(page, '/home');
+    await page.locator('.desktop-nav a[href="/work"]').click(); await waitUrl(page, '/work');
     assert.equal(await page.locator('canvas').count(), 0, 'no canvases on standard app');
     await page.locator('.brand').first().click(); await waitUrl(page, '/home');
     assert.equal(await page.locator('canvas').count(), 0);
     await page.locator('.site-header a[href="/experience"]').first().click();
     await page.waitForURL((u) => u.pathname === '/experience', { timeout: 20000 });
-    await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    assert.equal(await page.locator('canvas').count(), 5, 're-entering immersive yields exactly 5 canvases');
-    await page.evaluate(() => { window.__e19Perf = null; });
-    results.push({ id: 'E19-metrics', name: 'Immersive 3s scroll performance', status: 'info', metrics: perf, environment: 'Chrome headless Playwright, Apple M4 Pro, 1440x900 DPR1' });
+    await waitExperience(page);
+    assert.equal(await page.locator('canvas').count(), 1, 're-entering immersive yields exactly 1 canvas');
+    results.push({
+      id: 'E19-metrics',
+      name: 'Immersive 3s scroll performance',
+      status: 'info',
+      metrics: perf,
+      environment: 'Chrome headless Playwright, 1440x900 CSS viewport, deviceScaleFactor 2 capped to 1.5 (2160x1350 backing canvas)',
+    });
+  }, { deviceScaleFactor: 2 });
+});
+
+await step('E20', 'No-WebGL fallback: fallback panel, readable chapters, calculator and nav links', async () => {
+  let fallbackBrowser;
+  try {
+    fallbackBrowser = await chromium.launch({
+      executablePath: CHROME,
+      headless: true,
+      args: ['--no-sandbox', '--disable-webgl', '--disable-webgl2', '--disable-3d-apis'],
+    });
+    const context = await fallbackBrowser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await context.newPage();
+    const audit = attachAudit(page, 'E20');
+    try {
+      await open(page, '/', 'load');
+      await waitExperience(page);
+      const initial = await page.evaluate(() => ({
+        webgl: document.documentElement.dataset.experienceWebgl,
+        fallbackHidden: document.getElementById('experience-fallback')?.hidden,
+        state: window.__PX_DEMO__.getState(),
+        active: document.querySelector('.exp-chapter[data-active="true"]')?.innerText || '',
+      }));
+      assert.equal(initial.webgl, 'fallback');
+      assert.equal(initial.state.webgl, 'fallback');
+      assert.equal(initial.fallbackHidden, false);
+      assert.ok(await page.locator('#experience-fallback').isVisible(), 'fallback panel visible');
+      assert.match(initial.active, /Websites that get found\./);
+
+      await page.locator('[data-chapter-link="proof"]').click();
+      await page.waitForFunction(() => document.documentElement.dataset.chapter === 'proof', { timeout: 8000 });
+      const proof = await page.evaluate(() => ({
+        active: [...document.querySelectorAll('.exp-chapter[data-active="true"]')].map((el) => el.dataset.chapter),
+        text: document.querySelector('.exp-chapter[data-active="true"]')?.innerText || '',
+      }));
+      assert.deepEqual(proof.active, ['proof']);
+      assert.match(proof.text, /Selected work, clearly fictional\./);
+
+      await page.locator('[data-chapter-link="calculator"]').click();
+      await page.waitForFunction(() => document.documentElement.dataset.chapter === 'calculator', { timeout: 8000 });
+      const calc = await page.evaluate(() => ({
+        active: [...document.querySelectorAll('.exp-chapter[data-active="true"]')].map((el) => el.dataset.chapter),
+        text: document.querySelector('.exp-chapter[data-active="true"]')?.innerText || '',
+      }));
+      assert.deepEqual(calc.active, ['calculator']);
+      assert.match(calc.text, /Estimate the shape of an opportunity\./);
+      const calcOut = await readExperienceCalc(page);
+      assert.ok(!Object.values(calcOut).some((v) => /NaN|Infinity/.test(v)));
+      assert.deepEqual(calcOut, { enquiries: '30', monthly: 'R 135 000', annual: 'R 1 620 000' });
+
+      await open(page, '/experience?progress=0.51&still=1', 'load');
+      await waitExperience(page);
+      const deep = await page.evaluate(() => ({
+        webgl: document.documentElement.dataset.experienceWebgl,
+        state: window.__PX_DEMO__.getState(),
+        fallbackHidden: document.getElementById('experience-fallback')?.hidden,
+        active: [...document.querySelectorAll('.exp-chapter[data-active="true"]')].map((el) => el.dataset.chapter),
+        text: document.querySelector('.exp-chapter[data-active="true"]')?.innerText || '',
+      }));
+      assert.equal(deep.webgl, 'fallback');
+      assert.equal(deep.state.webgl, 'fallback');
+      assert.equal(deep.fallbackHidden, false);
+      assert.ok(await page.locator('#experience-fallback').isVisible());
+      assert.equal(deep.state.chapter, 'calculator');
+      assert.deepEqual(deep.active, ['calculator']);
+      assert.match(deep.text, /Estimate the shape of an opportunity\./);
+      assert.deepEqual(await readExperienceCalc(page), { enquiries: '30', monthly: 'R 135 000', annual: 'R 1 620 000' });
+    } finally {
+      await context.close();
+    }
+    const problems = [...audit.errors, ...audit.console, ...audit.failed, ...audit.external, ...audit.nonGet];
+    assert.deepEqual(problems, [], `E20 browser/network audit failed:\n${problems.slice(0, 8).join('\n')}`);
+  } finally {
+    if (fallbackBrowser) await fallbackBrowser.close();
+  }
+});
+
+await step('E21', 'Synthetic content, aliases and provenance at runtime', async () => {
+  await withPage('E21', async (page) => {
+    await open(page, '/home');
+    const homeText = await page.locator('body').innerText();
+    for (const name of HOME_FEATURED_PROJECTS) assert.ok(homeText.includes(name), `home mentions ${name}`);
+    for (const retired of RETIRED_NAMES) assert.ok(!homeText.toLowerCase().includes(retired.toLowerCase()), `home must not mention ${retired}`);
+
+    await open(page, '/cognexa');
+    const cognexaH1 = await h1(page);
+    assert.match(cognexaH1, /Signal Automation/);
+    assert.match(cognexaH1, /fictional/i);
+
+    await open(page, '/work');
+    assert.equal(await page.locator('.work-project').count(), 5);
+    const workNames = (await page.locator('.work-project h2').allInnerTexts()).map((t) => t.trim());
+    for (const name of FICTIONAL_PROJECTS) assert.ok(workNames.includes(name), `/work card ${name}`);
+    const workText = await page.locator('body').innerText();
+    for (const retired of RETIRED_NAMES) assert.ok(!workText.toLowerCase().includes(retired.toLowerCase()), `/work must not mention ${retired}`);
+    const aliasData = await page.locator('.legacy-anchor[data-alias-for]').evaluateAll((els) => els.map((el) => ({
+      id: el.id,
+      forId: el.getAttribute('data-alias-for'),
+      cardId: el.closest('.work-project')?.id || null,
+    })));
+    assert.equal(aliasData.length, 11, '11 legacy alias anchors');
+    const aliasMap = Object.fromEntries(aliasData.map((a) => [a.id, a.forId]));
+    assert.deepEqual(aliasMap, EXPECTED_ALIASES);
+    for (const alias of aliasData) {
+      assert.equal(alias.cardId, alias.forId, `alias ${alias.id} is inside card ${alias.forId}`);
+    }
+
+    await open(page, '/contact');
+    assert.deepEqual(await externalAnchors(page), [], 'zero external anchors on /contact');
+    assert.equal(await page.locator('.channel-list a').count(), 0);
+    const channels = await page.locator('.channel-list').innerText();
+    assert.match(channels, /Demo WhatsApp/);
+    assert.match(channels, /synthetic preview/i);
+    assert.match(channels, /no calls are placed/i);
+    assert.match(channels, /hello@demo\.example/);
+    assert.match(channels, /no mail client is opened/i);
+    assert.match(channels, /@positionxero\.demo/);
+
+    await open(page, '/experience', 'load');
+    await waitExperience(page);
+    const chapters = await page.evaluate(() => window.__PX_DEMO__.getState().chapters);
+    assert.deepEqual(chapters, CHAPTER_ORDER);
+
+    await open(page, '/?progress=0.44&still=1', 'load');
+    await waitExperience(page);
+    const deep = await page.evaluate(() => ({ state: window.__PX_DEMO__.getState(), htmlChapter: document.documentElement.dataset.chapter }));
+    assert.ok(Math.abs(deep.state.progress - 0.44) <= 0.01, `progress ~0.44, got ${deep.state.progress}`);
+    assert.equal(deep.state.chapter, 'calculator');
+    assert.equal(deep.htmlChapter, 'calculator');
+    assert.equal(deep.state.mode, 'still');
+    assert.equal(deep.state.still, true);
   });
 });
 
@@ -639,6 +1023,6 @@ const passed = results.filter((r) => r.status === 'passed').length;
 const failed = results.filter((r) => r.status === 'failed').length;
 const report = { schemaVersion: 1, startedAt, finishedAt: new Date().toISOString(), base: BASE, browser: 'Google Chrome via playwright-core, headless', passed, failed, results };
 await fs.mkdir('docs', { recursive: true });
-await fs.writeFile('docs/phase-2-test-results.json', JSON.stringify(report, null, 2));
+await fs.writeFile('docs/phase-3-test-results.json', JSON.stringify(report, null, 2));
 console.log(`\nE2E summary: ${passed} passed, ${failed} failed`);
 if (failed) { console.log(results.filter((r) => r.status === 'failed').map((r) => `${r.id}: ${r.error?.split('\n')[0]}`).join('\n')); process.exit(1); }

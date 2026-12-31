@@ -17,7 +17,19 @@ const norm = (u, base = BASE) => {
   return { path: p, search: x.search, hash: x.hash };
 };
 let server, browser;
-const report = { startedAt: new Date().toISOString(), base: BASE, method: 'Playwright BFS from / and /experience on the local production preview; no form submissions, no external navigation.', expectedRoutes: expected.length, pages: {}, brokenInternalLinks: [], placeholderLinks: [], unknownInternalLinks: [], externalLinks: [], reachability: {}, coverage: {} };
+const report = {
+  startedAt: new Date().toISOString(),
+  base: BASE,
+  method: 'Phase 3 Playwright BFS from / and /experience on the local production preview; immersive routes wait for documentElement.dataset.experienceReady === "true"; no form submissions, no external navigation.',
+  expectedRoutes: expected.length,
+  pages: {},
+  brokenInternalLinks: [],
+  placeholderLinks: [],
+  unknownInternalLinks: [],
+  externalLinks: [],
+  reachability: {},
+  coverage: {},
+};
 try {
   server = spawn(process.execPath, [path.resolve('node_modules/vite/bin/vite.js'), 'preview', '--host', '127.0.0.1', '--port', String(PORT), '--bypass-lock'], { stdio: 'ignore' });
   for (const start = Date.now(); ;) { try { if ((await fetch(BASE)).ok) break; } catch {} if (Date.now() - start > 20000) throw new Error('preview timeout'); await new Promise((r) => setTimeout(r, 150)); }
@@ -25,15 +37,23 @@ try {
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   const page = await context.newPage();
   const runtimeErrors = [];
-  page.on('pageerror', (e) => runtimeErrors.push(e.message));
+  let currentPath = '/';
+  page.on('pageerror', (e) => runtimeErrors.push({ path: currentPath, message: e.message }));
+
   const load = async (p) => {
+    currentPath = p;
     const target = p === '/sign-up' ? '/sign-up?package=minimum&billing=monthly&currency=ZAR' : p;
     const immersive = p === '/experience' || p === '/';
     const resp = await page.goto(BASE + target, { waitUntil: immersive ? 'load' : 'domcontentloaded', timeout: 45000 });
-    if (immersive) await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
-    else await page.waitForSelector('#main', { timeout: 15000 }).catch(() => {});
-    return resp.status();
+    const status = resp ? resp.status() : 0;
+    if (immersive) {
+      await page.waitForFunction(() => document.documentElement.dataset.experienceReady === 'true', { timeout: 30000 }).catch(() => {});
+    } else {
+      await page.waitForSelector('#main', { timeout: 15000 }).catch(() => {});
+    }
+    return status;
   };
+
   const seenReach = new Set();
   const queue = ['/', '/experience'];
   while (queue.length) {
@@ -46,9 +66,14 @@ try {
     for (const { href, text } of links) {
       if (href == null || href === '' || href === '#' || href.startsWith('javascript:')) { report.placeholderLinks.push({ from: current, href, text }); continue; }
       if (href.startsWith('#')) continue;
+      if (/^(mailto:|tel:)/i.test(href)) {
+        const u = new URL(href, BASE + current);
+        report.externalLinks.push({ from: current, href: u.href, host: u.host, protocol: u.protocol, label: text.slice(0, 90) });
+        continue;
+      }
       const found = norm(href, BASE + current);
       if (!found) {
-        if (/^(https?:|mailto:|tel:)/i.test(href)) {
+        if (/^https?:/i.test(href)) {
           const u = new URL(href, BASE + current);
           report.externalLinks.push({ from: current, href: u.href, host: u.host, protocol: u.protocol, label: text.slice(0, 90) });
         }
@@ -58,19 +83,101 @@ try {
       if (seenReach.size < 80 && !seenReach.has(found.path)) queue.push(found.path);
     }
   }
+
   for (const p of expected) {
     const status = await load(p);
-    const info = await page.evaluate((isExperience) => ({ title: document.title, h1: (document.querySelector('h1')?.innerText || '').trim(), hasMain: !!document.querySelector('#main'), robots: document.querySelector('meta[name=robots]')?.content || '', textLength: isExperience ? (document.body.innerText || '').trim().length : (document.querySelector('main')?.innerText || '').trim().length }), p === '/experience' || p === '/');
-    const ok = status === 200 && info.hasMain && info.h1 && info.textLength > 100 && !/isn’t in this demo/.test(info.h1) && /noindex/.test(info.robots);
-    report.pages[p] = { status, title: info.title, h1: info.h1.slice(0, 140), contentChars: info.textLength, noindex: /noindex/.test(info.robots), ok };
-    if (!ok) report.brokenInternalLinks.push({ path: p, status, h1: info.h1 });
+    const immersive = p === '/experience' || p === '/';
+    if (immersive) await page.waitForTimeout(400);
+    const info = await page.evaluate((isImmersive) => {
+      const h1 = (document.querySelector('h1')?.innerText || '').trim();
+      const robots = document.querySelector('meta[name=robots]')?.content || '';
+      if (isImmersive) {
+        const chapters = document.querySelectorAll('#chapters');
+        const sections = document.querySelectorAll('.exp-chapter');
+        const active = document.querySelector('.exp-chapter[data-active="true"]');
+        return {
+          title: document.title,
+          h1,
+          robots,
+          hasChapters: chapters.length > 0,
+          chapterSections: sections.length,
+          hasActive: !!active,
+          activeTextLength: (active?.innerText || '').trim().length,
+        };
+      }
+      return {
+        title: document.title,
+        h1,
+        robots,
+        hasMain: !!document.querySelector('#main'),
+        textLength: (document.querySelector('main')?.innerText || '').trim().length,
+      };
+    }, immersive);
+    const noindex = /noindex/.test(info.robots);
+    if (immersive) {
+      const ok = status === 200 && info.hasChapters && info.chapterSections === 7 && Boolean(info.h1) && info.activeTextLength > 100 && noindex;
+      report.pages[p] = {
+        status,
+        kind: 'immersive',
+        title: info.title,
+        h1: info.h1.slice(0, 140),
+        noindex,
+        hasChapters: info.hasChapters,
+        chapterSections: info.chapterSections,
+        hasActiveChapter: info.hasActive,
+        activeChapterTextLength: info.activeTextLength,
+        ok,
+      };
+      if (!ok) report.brokenInternalLinks.push({ path: p, status, h1: info.h1, hasChapters: info.hasChapters, chapterSections: info.chapterSections, activeTextLength: info.activeTextLength, noindex });
+    } else {
+      const ok = status === 200 && info.hasMain && Boolean(info.h1) && info.textLength > 100 && !/isn’t in this demo/.test(info.h1) && noindex;
+      report.pages[p] = {
+        status,
+        kind: 'conventional',
+        title: info.title,
+        h1: info.h1.slice(0, 140),
+        contentChars: info.textLength,
+        noindex,
+        ok,
+      };
+      if (!ok) report.brokenInternalLinks.push({ path: p, status, h1: info.h1, contentChars: info.textLength, noindex });
+    }
   }
+
   const implemented = Object.values(report.pages).filter((x) => x.ok).length;
   report.reachability = { fromRoots: [...seenReach].sort(), count: seenReach.size, expectedCount: expected.length };
-  report.coverage = { expected, implemented, verified: implemented, reachableFromRoots: expected.filter((p) => seenReach.has(p)).length, unverifiedRoutes: expected.filter((p) => !report.pages[p]?.ok), missingFromRootReachability: expected.filter((p) => !seenReach.has(p)), blocked: [], intentionallyExternal: [...new Set(report.externalLinks.map((x) => x.host))].sort(), runtimeErrors };
+  report.coverage = {
+    expected,
+    implemented,
+    verified: implemented,
+    reachableFromRoots: expected.filter((p) => seenReach.has(p)).length,
+    unverifiedRoutes: expected.filter((p) => !report.pages[p]?.ok),
+    missingFromRootReachability: expected.filter((p) => !seenReach.has(p)),
+    blocked: [],
+    intentionallyExternal: [...new Set(report.externalLinks.map((x) => x.host))].sort(),
+    runtimeErrors,
+  };
   report.finishedAt = new Date().toISOString();
-  await fs.writeFile('docs/phase-2-navigation-audit.json', JSON.stringify(report, null, 2));
-  console.log(JSON.stringify({ coverage: { expected: report.coverage.expected.length, implemented, verified: report.coverage.verified, reachable: report.coverage.reachableFromRoots, unknownLinks: report.unknownInternalLinks.length, placeholders: report.placeholderLinks.length, broken: report.brokenInternalLinks.length, externalDomains: report.coverage.intentionallyExternal.length, runtimeErrors: runtimeErrors.length }, homeReach: seenReach.has('/'), experienceReach: seenReach.has('/experience') }, null, 2));
+  await fs.writeFile('docs/phase-3-navigation-audit.json', JSON.stringify(report, null, 2));
+  const failed = report.unknownInternalLinks.length > 0 || report.placeholderLinks.length > 0 || report.brokenInternalLinks.length > 0 || report.coverage.unverifiedRoutes.length > 0 || report.coverage.missingFromRootReachability.length > 0 || report.externalLinks.length > 0 || runtimeErrors.length > 0;
+  console.log(JSON.stringify({
+    coverage: {
+      expected: report.coverage.expected.length,
+      implemented,
+      verified: report.coverage.verified,
+      reachable: report.coverage.reachableFromRoots,
+      unknownLinks: report.unknownInternalLinks.length,
+      placeholders: report.placeholderLinks.length,
+      broken: report.brokenInternalLinks.length,
+      externalLinks: report.externalLinks.length,
+      runtimeErrors: runtimeErrors.length,
+    },
+    homeReach: seenReach.has('/'),
+    experienceReach: seenReach.has('/experience'),
+    failed,
+  }, null, 2));
+  if (failed) process.exitCode = 1;
 } finally {
-  await browser?.close(); server?.kill();
+  await browser?.close();
+  server?.kill();
 }

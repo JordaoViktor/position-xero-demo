@@ -28,7 +28,7 @@ try {
   const page = await context.newPage();
 
   await page.goto(BASE + '/', { waitUntil: 'load', timeout: 60000 });
-  await page.waitForFunction(() => document.body.getAttribute('data-gl-ready') === 'true', { timeout: 30000 }).catch(() => {});
+  await page.waitForFunction(() => document.documentElement.dataset.experienceReady === 'true', { timeout: 30000 }).catch(() => {});
   await page.waitForTimeout(5200);
 
   const metrics = await page.evaluate(() => ({
