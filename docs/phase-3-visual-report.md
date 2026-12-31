@@ -1,6 +1,6 @@
 # Phase 3 Visual Report
 
-Generated at: 2026-12-31T17:44:36.177680+00:00
+Generated at: 2026-12-31T17:58:50.791807+00:00
 
 ## Method
 
@@ -40,7 +40,7 @@ All captures are non-blank.
 ## Diagnostic SSIM vs private historical reference
 
 - Overall compared pairs: 136 of 180 comparable rows (190 total captures; states and alias proofs are local-only)
-- Overall median / min / max SSIM: 0.4173 / 0.0415 / 0.7081
+- Overall median / min / max SSIM: 0.2293 / 0.0912 / 0.7081
 - No-reference-baseline rows: 44
 - Status counts: compared=136, no-reference-baseline=44
 
@@ -48,23 +48,23 @@ All captures are non-blank.
 
 | Viewport | n | Median SSIM | Min SSIM | Max SSIM |
 | --- | ---: | ---: | ---: | ---: |
-| desktop | 34 | 0.3255 | 0.0777 | 0.7052 |
+| desktop | 34 | 0.2500 | 0.1108 | 0.7052 |
 | v1280 | 9 | 0.6410 | 0.5952 | 0.7081 |
-| tablet | 30 | 0.4331 | 0.0697 | 0.6212 |
-| mobile | 33 | 0.3891 | 0.0440 | 0.5428 |
-| mobile-small | 30 | 0.3920 | 0.0415 | 0.5502 |
+| tablet | 30 | 0.2407 | 0.0986 | 0.5409 |
+| mobile | 33 | 0.1857 | 0.1054 | 0.5428 |
+| mobile-small | 30 | 0.1757 | 0.0912 | 0.5502 |
 
 ### Immersive progress by chapter
 
 | Chapter | Progress range (%) | n | Median SSIM | Min SSIM | Max SSIM |
 | --- | --- | ---: | ---: | ---: | ---: |
-| intro | 0–15 | 12 | 0.2864 | 0.1962 | 0.3818 |
-| proof | 15–34 | 16 | 0.2441 | 0.0638 | 0.3764 |
-| discovery | 34–44 | 10 | 0.0641 | 0.0415 | 0.0843 |
-| calculator | 44–58 | 14 | 0.1253 | 0.0526 | 0.3066 |
-| method | 58–73 | 14 | 0.3347 | 0.1596 | 0.6106 |
-| services | 73–91 | 16 | 0.5365 | 0.4166 | 0.6658 |
-| outro | 91–100 | 8 | 0.4868 | 0.3039 | 0.5630 |
+| intro | 0–15 | 12 | 0.1547 | 0.1086 | 0.2595 |
+| proof | 15–34 | 16 | 0.1660 | 0.1004 | 0.3207 |
+| discovery | 34–44 | 10 | 0.1671 | 0.1179 | 0.2285 |
+| calculator | 44–58 | 14 | 0.1933 | 0.0912 | 0.2507 |
+| method | 58–73 | 14 | 0.1588 | 0.0986 | 0.2259 |
+| services | 73–91 | 16 | 0.2351 | 0.1438 | 0.3750 |
+| outro | 91–100 | 8 | 0.2550 | 0.1562 | 0.3022 |
 
 ### Conventional pages
 

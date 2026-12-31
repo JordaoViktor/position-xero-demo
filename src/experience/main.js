@@ -50,6 +50,7 @@ function applyProgress(progress) {
 
   if (shell) shell.dataset.progress = state.progress.toFixed(4);
   HTML.dataset.chapter = state.chapter.id;
+  HTML.style.setProperty('--exp-progress', state.progress.toFixed(4));
 
   for (const section of sections) {
     section.dataset.active = section.dataset.chapter === state.chapter.id ? 'true' : 'false';

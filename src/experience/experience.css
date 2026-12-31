@@ -126,6 +126,112 @@ textarea:focus-visible,
 }
 
 /* --------------------------------------------------------------------------
+   Ambient background effects (CSS aura, grain, scroll progress)
+   Tints shift per chapter (html[data-chapter]) with a soft cross-fade.
+   -------------------------------------------------------------------------- */
+
+:root {
+  --exp-tint-1: #56DFFF;
+  --exp-tint-2: #FF8A45;
+  --exp-tint-3: #7C7CFF;
+  --exp-progress: 0;
+}
+
+html[data-chapter='intro'] { --exp-tint-1: #56DFFF; --exp-tint-2: #FF8A45; --exp-tint-3: #7C7CFF; }
+html[data-chapter='proof'] { --exp-tint-1: #FF8A45; --exp-tint-2: #7C7CFF; --exp-tint-3: #56DFFF; }
+html[data-chapter='discovery'] { --exp-tint-1: #7C7CFF; --exp-tint-2: #56DFFF; --exp-tint-3: #FF7AB6; }
+html[data-chapter='calculator'] { --exp-tint-1: #56DFFF; --exp-tint-2: #7CFFCB; --exp-tint-3: #7C7CFF; }
+html[data-chapter='method'] { --exp-tint-1: #FFB86B; --exp-tint-2: #56DFFF; --exp-tint-3: #7C7CFF; }
+html[data-chapter='services'] { --exp-tint-1: #56DFFF; --exp-tint-2: #FF8A45; --exp-tint-3: #7CFFCB; }
+html[data-chapter='outro'] { --exp-tint-1: #FF8A45; --exp-tint-2: #7C7CFF; --exp-tint-3: #56DFFF; }
+
+.exp-aura {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.exp-blob {
+  position: absolute;
+  width: 46vmax;
+  height: 46vmax;
+  border-radius: 50%;
+  filter: blur(96px);
+  opacity: 0.3;
+  background-color: var(--exp-tint-1);
+  transition: background-color 1.1s var(--exp-ease);
+  will-change: transform;
+  animation: exp-drift 28s ease-in-out infinite alternate;
+}
+
+.exp-blob--a {
+  top: -16vmax;
+  right: -10vmax;
+  background-color: var(--exp-tint-1);
+}
+
+.exp-blob--b {
+  bottom: -20vmax;
+  left: -12vmax;
+  width: 40vmax;
+  height: 40vmax;
+  opacity: 0.24;
+  background-color: var(--exp-tint-2);
+  animation-duration: 34s;
+  animation-direction: alternate-reverse;
+}
+
+.exp-blob--c {
+  top: 26%;
+  left: 36%;
+  width: 30vmax;
+  height: 30vmax;
+  opacity: 0.14;
+  background-color: var(--exp-tint-3);
+  animation-duration: 40s;
+}
+
+@keyframes exp-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-4vw, 5vh, 0) scale(1.08); }
+  100% { transform: translate3d(3vw, -3vh, 0) scale(0.96); }
+}
+
+.exp-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.055;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+.exp-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  height: 2px;
+  pointer-events: none;
+  background: rgba(217, 226, 236, 0.06);
+}
+
+.exp-progress span {
+  display: block;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--exp-progress, 0));
+  background: linear-gradient(90deg, var(--exp-cyan), var(--exp-tint-2, var(--exp-accent)));
+  transition: transform 0.12s linear;
+}
+
+/* --------------------------------------------------------------------------
    Shell layers: canvas, vignette, header
    -------------------------------------------------------------------------- */
 
@@ -346,7 +452,7 @@ textarea:focus-visible,
   pointer-events: none;
   scrollbar-width: thin;
   scrollbar-color: rgba(217, 226, 236, 0.24) transparent;
-  transition: opacity 0.35s var(--exp-ease), visibility 0s linear 0.35s;
+  transition: opacity 0.45s var(--exp-ease), visibility 0s linear 0.45s;
 }
 
 .exp-chapter::-webkit-scrollbar {
@@ -366,7 +472,7 @@ section.exp-chapter[data-active='true'] {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
-  transition: opacity 0.35s var(--exp-ease), visibility 0s linear 0s;
+  transition: opacity 0.5s var(--exp-ease), visibility 0s linear 0s;
 }
 
 /* Before JS settles, keep the intro readable so the first paint is never blank. */
@@ -382,16 +488,35 @@ html:not([data-experience-ready]) section.exp-chapter[data-chapter='intro'] {
   width: 100%;
   margin-block: auto;
   margin-inline: 0;
-  transform: translateY(16px);
+  transform: translateY(24px) scale(0.985);
   opacity: 0;
-  transition: transform 0.35s var(--exp-ease), opacity 0.35s var(--exp-ease);
+  filter: blur(8px);
+  transition: transform 0.55s var(--exp-ease), opacity 0.5s var(--exp-ease), filter 0.5s var(--exp-ease);
 }
 
 section.exp-chapter[data-active='true'] .exp-chapter-inner,
 html:not([data-experience-ready]) section.exp-chapter[data-chapter='intro'] .exp-chapter-inner {
-  transform: translateY(0);
+  transform: translateY(0) scale(1);
   opacity: 1;
+  filter: blur(0);
 }
+
+/* Staggered content reveal when a chapter becomes active */
+@keyframes exp-rise {
+  from { opacity: 0; transform: translate3d(0, 18px, 0); }
+  to { opacity: 1; transform: none; }
+}
+
+html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > * {
+  animation: exp-rise 0.6s var(--exp-ease) both;
+}
+html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > *:nth-child(1) { animation-delay: 0.03s; }
+html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > *:nth-child(2) { animation-delay: 0.08s; }
+html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > *:nth-child(3) { animation-delay: 0.13s; }
+html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > *:nth-child(4) { animation-delay: 0.18s; }
+html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > *:nth-child(5) { animation-delay: 0.23s; }
+html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > *:nth-child(6) { animation-delay: 0.28s; }
+html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > *:nth-child(n + 7) { animation-delay: 0.32s; }
 
 .exp-card {
   position: relative;
@@ -405,8 +530,9 @@ html:not([data-experience-ready]) section.exp-chapter[data-chapter='intro'] .exp
   backdrop-filter: blur(14px) saturate(120%);
   box-shadow:
     0 32px 90px rgba(2, 4, 8, 0.5),
+    0 0 70px -34px var(--exp-tint-1),
     inset 0 1px 0 rgba(217, 226, 236, 0.08);
-  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+  transition: border-color 0.5s ease, box-shadow 0.7s ease;
 }
 
 .exp-card::before {
@@ -1083,6 +1209,41 @@ html[data-experience-mode='static'] .exp-scroll-cue::before {
   animation: none;
   transform: scaleY(0.8);
   opacity: 0.7;
+}
+
+/* Deterministic still captures and reduced-motion mode: no ambient motion */
+html[data-experience-mode='still'] .exp-chapter,
+html[data-experience-mode='still'] .exp-chapter-inner,
+html[data-experience-mode='still'] .exp-card,
+html[data-experience-mode='still'] .exp-progress span,
+html[data-experience-mode='still'] .exp-blob {
+  transition: none !important;
+}
+
+html[data-experience-mode='still'] .exp-blob,
+html[data-experience-mode='still'] .exp-scroll-cue::before,
+html[data-experience-mode='static'] .exp-blob,
+html[data-experience-mode='still'] section.exp-chapter[data-active='true'] .exp-card > *,
+html[data-experience-mode='static'] section.exp-chapter[data-active='true'] .exp-card > * {
+  animation: none !important;
+}
+
+html[data-experience-mode='static'] .exp-chapter,
+html[data-experience-mode='static'] .exp-chapter-inner,
+html[data-experience-mode='static'] .exp-card,
+html[data-experience-mode='static'] .exp-progress span,
+html[data-experience-mode='static'] .exp-blob {
+  transition: none !important;
+}
+
+html[data-experience-mode='static'] .exp-chapter-inner,
+html[data-experience-mode='still'] .exp-chapter-inner {
+  filter: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exp-blob { animation: none !important; }
+  html[data-experience-ready] section.exp-chapter[data-active='true'] .exp-card > * { animation: none !important; }
 }
 
 /* --------------------------------------------------------------------------

@@ -27,7 +27,7 @@
 
 | Route | What it is |
 | --- | --- |
-| `/` and `/experience` | Independently authored immersive showcase: one WebGL canvas (Three.js), GSAP ScrollTrigger timeline and Lenis smooth scroll driving seven chapters — intro fins, fictional project gallery, Position Zero, enquiry calculator, method, services and outro — with sticky semantic DOM overlays, reduced-motion static mode and a no-WebGL fallback |
+| `/` and `/experience` | Independently authored immersive showcase: one WebGL canvas (Three.js), GSAP ScrollTrigger timeline and Lenis smooth scroll driving seven chapters — intro fins, fictional project gallery, Position Zero, enquiry calculator, method, services and outro — with sticky semantic DOM overlays, ambient colour aura + grain background, chapter cross-fades, pointer parallax, reduced-motion static mode and a no-WebGL fallback |
 | `/home` and all inner pages | Conventional demo site built in Phase 2 and resanitised in Phase 3: packages, pricing, portfolio demo, process, FAQ, blog, careers and non-binding legal summaries |
 
 | Home | Packages |
@@ -59,7 +59,7 @@ A prior revision of this repository embedded files captured from the original pu
 | Before (removed) | Now (authored) |
 | --- | --- |
 | Captured `public/assets/experience-*.js/css`, `ui-*`, font hashes and `currency.*` | Official `three@0.188.0`, `gsap@3.15.1`, `lenis@1.3.32`; official `@fontsource-variable/inter` + `@fontsource/ibm-plex-mono` (OFL licenses in `docs/licenses/`) |
-| Five-canvas captured runtime | One frame with a single authored WebGL canvas + sticky semantic DOM overlays; one Lenis→GSAP ticker loop; pure timeline module (`src/experience/timeline.js`) |
+| Five-canvas captured runtime | One frame with a single authored WebGL canvas + sticky semantic DOM overlays; one Lenis→GSAP ticker loop; pure timeline module (`src/experience/timeline.js`); ambient 3D backdrop glows, CSS aura/grain, per-chapter tints and cross-faded chapter transitions |
 | Captured client photos, founders photo, blog photos, OG image, icons | Original orbital abstract mark, generated icons/OG image, CSS/Canvas/Three.js artwork; no stock or captured imagery |
 | Real client names, domains, contacts, team names, external links | Five fictional case studies, fictional personas, synthetic contact channels, zero external anchors in source; legacy anchors mapped to fictional cards |
 | Captured fonts GeneralSans / Satoshi | Inter Variable + IBM Plex Mono via Fontsource |
@@ -139,9 +139,9 @@ Latest fresh run on this commit (2026-12-31, `npm test`, exit 0):
 | End-to-end | 21 / 21 PASS — E01–E19 functional scenarios + E20 no-WebGL fallback + E21 synthetic content/aliases. Every scenario audits page errors, console errors, failed local requests, external requests and mutating methods: all zero |
 | Navigation | 54 / 54 routes verified and reachable from `/` + `/experience`; 0 unknown / placeholder / broken / external links; 0 runtime errors |
 | Visual | 190 / 190 captures non-blank (130 immersive progress in 5 viewports, 5 alias proofs, 50 conventional, 5 desktop states); 0 readiness errors, 0 console/page errors |
-| Diagnostic SSIM vs private historical reference | 136 comparable pairs, overall median 0.4173 — **diagnostic only**, since scenes, artwork, branding, fonts and content are intentionally independent. Immersive by chapter: intro 0.286 · proof 0.244 · discovery 0.064 · calculator 0.125 · method 0.335 · services 0.537 · outro 0.487; conventional pages 0.5395 (46 pairs) |
-| Performance (E19, headless Chrome, this host) | 59.3 fps average over a 3 s scroll (179 frames, 16.85 ms average, 33.4 ms worst), 1440×900 with DPR capped at 1.5; one canvas on `/experience`, zero canvas leaks on the conventional SPA |
-| Provenance | PASS — 95 tracked files clean, 40 source/config files without captured or real-world tokens, 46 dist files without captured bundles, OFL license files and required deps present |
+| Diagnostic SSIM vs private historical reference | 136 comparable pairs, overall median 0.2293 (mean 0.3121) — **diagnostic only**, since scenes, artwork, branding, fonts, content and now the ambient effects/transitions are intentionally independent. Immersive by chapter: intro 0.155 · proof 0.166 · discovery 0.167 · calculator 0.193 · method 0.159 · services 0.235 · outro 0.255; conventional pages 0.5395 (46 pairs) |
+| Performance (E19, headless Chrome, this host) | 59.3 fps average over a 3 s scroll (180 frames, 16.85 ms average, 33.3 ms worst), 1440×900 with DPR capped at 1.5; one canvas on `/experience`, zero canvas leaks on the conventional SPA |
+| Provenance | PASS — 97 tracked files clean, 40 source/config files without captured or real-world tokens, 46 dist files without captured bundles, OFL license files and required deps present |
 
 Notes:
 
@@ -191,6 +191,7 @@ push to `main`; production deployment can also be triggered with `vercel deploy 
 - **Not reviewed on physical devices.** Captures cover 1440×900, 1280×800, 768×1024, 390×844 and 360×800 in headless Chrome only; no physical phone/tablet, screen-reader pass, axe/Lighthouse audit, 200 % zoom test or dedicated landscape-phone capture was performed. Reduced motion and the no-WebGL fallback are verified by automated tests.
 - **Visual similarity is not a goal.** The rebuild deliberately uses new geometry, artwork, brand mark, fonts and fictional copy; the SSIM table is diagnostic against a private historical reference, not a parity target. Review media and the local motion clip exist for human judgement.
 - **Performance is host-specific.** The 59.3 fps figure comes from headless Chrome on the development machine. Fonts are self-hosted, but all Inter/IBM Plex subsets are bundled (build shows a >500 kB chunk warning for the Three.js entry, ~211 kB gzip).
+- **Background and transitions:** the immersive runtime adds ambient CSS aura blobs, film grain, per-chapter colour tints, a top progress rail, additive 3D backdrop glows, 3D scene cross-fades, staggered card reveals and pointer camera parallax; all of it is disabled or frozen in still/reduced-motion modes.
 - **Conventional pages are demo content**: prices are an illustrative dated table (29 Dec 2026), legal summaries are non-binding and fictional, careers are invented, and no e-mail or application is ever sent.
 - **History note.** Captured files were removed going forward in Phase 3, but old revisions on `main` and older Vercel deployments still contain them until the owner rewrites history / removes old deployments. This branch's publication does not rewrite history.
 

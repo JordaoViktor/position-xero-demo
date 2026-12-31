@@ -9,7 +9,7 @@ Phase 2 are reused. Machine-generated numbers live in `docs/phase-3-visual-repor
 
 | File | How | Notes |
 | --- | --- | --- |
-| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 3.09 MB, 760×450, 8 fps, ~16.6 s, below GitHub's 5 MB inline limit |
+| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 4.69 MB, 760×450, 8 fps, ~16.6 s, below GitHub's 5 MB inline limit; includes the ambient aura/grain, progress rail and chapter cross-fades |
 | `docs/media/home.jpg` | `artifacts/visual/phase-3/desktop/home.jpg` (1440×900, from the new harness) | Conventional demo home with fictional content |
 | `docs/media/packages.jpg` | `artifacts/visual/phase-3/desktop/packages.jpg` | Demo packages page |
 | `docs/media/work.jpg` | `artifacts/visual/phase-3/desktop/work.jpg` | Fictional portfolio demo |
@@ -21,8 +21,8 @@ implementation and the fictional dataset.
 
 - `scripts/record-motion.mjs` records `/` in motion mode at 1280×720 (hold 3.2 s → 13 s eased
   wheel scroll through every chapter → 1.6 s end hold) and converts to mp4.
-- Outputs: `artifacts/visual/phase-3/motion/experience-scroll.mp4` (2.78 MB) and
-  `artifacts/visual/phase-3/motion/experience-scroll.webm` (4.03 MB).
+- Outputs: `artifacts/visual/phase-3/motion/experience-scroll.mp4` (3.52 MB) and
+  `artifacts/visual/phase-3/motion/experience-scroll.webm` (4.52 MB).
 - Review contact sheets (local, generated from `artifacts/visual/phase-3/**` captures with
   Pillow): `artifacts/visual/phase-3/review/contact-sheet-{desktop,mobile,tablet}.png` and
   `contact-sheet-boundaries-desktop.png`.
@@ -69,11 +69,12 @@ implementation and the fictional dataset.
 ## Diagnostic SSIM (not a parity claim)
 
 The private historical reference (`research/reference/**`, not tracked) yields 136 comparable
-pairs; median SSIM is 0.417 overall, 0.286–0.538 across immersive chapters, and 0.5395 for the
-resanitized conventional pages (46 pairs). Because the new implementation intentionally changes
-geometry, artwork, branding, fonts and content, low SSIM is expected; the number is kept only
-as a directional indicator of composition/contrast rhythm. Details by viewport and chapter are
-in `docs/phase-3-visual-report.md`.
+pairs; median SSIM is 0.2293 overall (mean 0.3121), 0.1547–0.2550 across immersive chapters,
+and 0.5395 for the resanitized conventional pages (46 pairs). The extra ambient glow, tinted
+aura and chapter cross-fades lowered the diagnostic similarity further, which is expected:
+the new implementation intentionally changes geometry, artwork, branding, fonts and content,
+so the number is kept only as a directional indicator of composition/contrast rhythm. Details
+by viewport and chapter are in `docs/phase-3-visual-report.md`.
 
 ## Limitations / not yet reviewed
 

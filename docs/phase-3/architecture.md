@@ -90,11 +90,20 @@ Pure module with `CHAPTERS` (id, label, start, end) covering 0–1 without gaps:
   floor grid that fades into the fog.
 - Each scene is an authored module with the same contract:
   `createXScene({ reducedMotion, projects }) → { group, update({ state, time, delta }), dispose() }`.
-  The renderer wraps each `group` in a `wrapper` and applies deterministic enter/exit transforms
-  from `state.local` (`in = smoothstep(0, .14, local)`, `out = 1 − smoothstep(.86, 1, local)`;
-  scale `0.94 → 1 → 0.94`, small z/rotation offset). Only the active chapter's scene is visible;
-  scenes are not visible-on-top-of-each-other. `time` is 0 in `still`/reduced-motion so every
-  frame is a pure function of progress.
+  The renderer wraps each `group` in a `wrapper`. **Chapter cross-fade:** during the first 12 %
+  of every chapter (`FADE_WINDOW = 0.12`) the outgoing scene stays visible while the incoming one
+  fades in — opacity blend by multiplying each scene's collected materials' base opacity
+  (`transparent` is toggled only while blending), plus a deterministic scale/depth/yaw
+  choreography (incoming: scale 0.93→1, z −0.9→0; outgoing: scale 1→1.05, z 0→0.65). The two
+  scenes overlap continuously at the boundary (previous alpha 1→0, incoming 0→1). `time` is 0
+  in `still`/reduced-motion so every frame is a pure function of progress.
+- **Ambient 3D backdrop:** two large additive radial-glow planes (`BackdropGlow`, drawn behind
+  opaque geometry via depth test and renderOrder −10) tint the space behind each chapter from
+  an authored per-chapter palette (cyan, warm orange, indigo, mint), blending toward the next
+  palette near chapter ends and drifting with scroll progress. In motion mode the group also
+  rotates slowly with elapsed time.
+- **Pointer parallax:** in motion mode a passive `pointermove` listener shifts the camera by up
+  to ±0.42 / ±0.24 units with easing; reduced-motion/still resets the camera to centre.
 - Framing is resolved in `resize()`: viewport ≥ 768 px places the scene to the right of the
   left-aligned DOM card (`layoutRoot.x ≈ 2.0`, scale 0.86); narrower viewports centre the scene
   above the card (`x = 0`, `y = 0.95`, scale 0.62). `gallery` and `services` have per-chapter
@@ -123,8 +132,17 @@ Pure module with `CHAPTERS` (id, label, start, end) covering 0–1 without gaps:
   focusable. This keeps chapter ranges authoritative and avoids visible/active mismatches.
 - The card is left-column with a translucent dark surface; the right half stays clear for the
   3D scene on desktop; mobile cards span the width and the scene sits above them.
-- Reduced-motion media query disables card transitions and smooth scrolling; the fallback shell
-  hides the canvas and shows the static panel (CSS driven by `data-experience-webgl`).
+- **Ambient background effects (CSS):** `.exp-aura` hosts three blurred colour blobs with a
+  slow drift keyframe animation (`screen` blend over the canvas), `.exp-grain` adds a subtle
+  SVG-noise film overlay, and `.exp-progress` draws a 2px top progress rail driven by the
+  `--exp-progress` CSS variable that `main.js` writes from timeline progress. Tints follow
+  `html[data-chapter]` variables (`--exp-tint-1/2/3`) with a 1.1 s colour transition; cards get
+  a soft tinted glow. Chapter changes animate the card in with translate/scale/blur and a
+  staggered `exp-rise` reveal of the card's direct children.
+- Reduced-motion/still modes freeze all of this: blob drift, card reveals, card/aura transitions
+  and the scroll cue are disabled (`[data-experience-mode='still'|'static']` +
+  `prefers-reduced-motion`), so still captures are deterministic. The fallback shell hides the
+  canvas and shows the static panel (CSS driven by `data-experience-webgl`).
 - `ui/calculator.js` builds, with `createElement`, the "Illustrative enquiry calculator":
   three number inputs (`#exp-calc-visitors`, `#exp-calc-rate`, `#exp-calc-value`) each paired
   with a range slider, and three `<output>` tiles (`#exp-calc-enquiries`, `#exp-calc-monthly`,

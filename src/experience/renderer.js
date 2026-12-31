@@ -43,14 +43,18 @@ const LAYOUT_OVERRIDES = Object.freeze({
   }),
 });
 
-const TRANSITION_IN_END = 0.14;
-const TRANSITION_OUT_START = 0.86;
-const TRANSITION_SCALE_MIN = 0.94;
-const TRANSITION_SCALE_RANGE = 0.06;
-const TRANSITION_Z_IN = 0.6;
-const TRANSITION_Z_OUT = 0.4;
-const TRANSITION_YAW = 0.06;
+const FADE_WINDOW = 0.12;
 const MAX_DELTA = 0.1;
+
+const BACKDROP_PALETTE = [
+  ['#56dfff', '#ff8a45'],
+  ['#ff8a45', '#7c7cff'],
+  ['#7c7cff', '#56dfff'],
+  ['#56dfff', '#7cffcb'],
+  ['#ffb86b', '#56dfff'],
+  ['#56dfff', '#ff8a45'],
+  ['#ff8a45', '#7c7cff'],
+].map(([a, b]) => [new THREE.Color(a), new THREE.Color(b)]);
 
 const SCENE_FACTORIES = Object.freeze([
   { id: 'intro', create: createIntroScene },
@@ -151,6 +155,71 @@ function disposeMaterial(material) {
   material.dispose();
 }
 
+function createGlowTexture() {
+  const size = 256;
+  const canvas = document.createElement('canvas');
+  canvas.width = size;
+  canvas.height = size;
+  const ctx = canvas.getContext('2d');
+  const gradient = ctx.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
+  gradient.addColorStop(0, 'rgba(255,255,255,1)');
+  gradient.addColorStop(0.45, 'rgba(255,255,255,0.45)');
+  gradient.addColorStop(1, 'rgba(255,255,255,0)');
+  ctx.fillStyle = gradient;
+  ctx.fillRect(0, 0, size, size);
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  return texture;
+}
+
+function createBackdropGlow() {
+  const group = new THREE.Group();
+  group.name = 'BackdropGlow';
+  const texture = createGlowTexture();
+  const geometry = new THREE.PlaneGeometry(18, 11);
+
+  const make = (name, x, z) => {
+    const material = new THREE.MeshBasicMaterial({
+      map: texture,
+      color: 0x56dfff,
+      transparent: true,
+      opacity: 0.4,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+      depthTest: true,
+      fog: false,
+      toneMapped: false,
+    });
+    const mesh = new THREE.Mesh(geometry, material);
+    mesh.name = name;
+    mesh.position.set(x, 0, z);
+    mesh.renderOrder = -10;
+    group.add(mesh);
+    return mesh;
+  };
+
+  const glowA = make('BackdropGlowA', 0.8, -9);
+  const glowB = make('BackdropGlowB', -0.9, -9.5);
+  return { group, meshA: glowA, meshB: glowB };
+}
+
+function collectMaterials(root) {
+  const seen = new Set();
+  root.traverse((node) => {
+    const list = Array.isArray(node.material) ? node.material : node.material ? [node.material] : [];
+    for (const material of list) {
+      if (seen.has(material)) continue;
+      seen.add(material);
+      if (!material.userData.baseOpacityInitialized) {
+        material.userData.baseOpacity = material.opacity ?? 1;
+        material.userData.baseTransparent = Boolean(material.transparent);
+        material.userData.baseOpacityInitialized = true;
+      }
+    }
+  });
+  return [...seen];
+}
+
 /**
  * Create the single WebGL stage: renderer, camera, lighting, procedural environment,
  * baseline floor grid + particles and every chapter scene wrapped for visibility,
@@ -205,6 +274,9 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
   const particles = createParticles();
   scene.add(particles);
 
+  const backdrop = createBackdropGlow();
+  scene.add(backdrop.group);
+
   const stageRoot = new THREE.Group();
   stageRoot.name = 'StageRoot';
   scene.add(stageRoot);
@@ -224,7 +296,8 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
     wrapper.add(chapterScene.group);
     layoutRoot.add(wrapper);
 
-    return { id: chapterId, index, scene: chapterScene, wrapper };
+    const materials = collectMaterials(chapterScene.group);
+    return { id: chapterId, index, scene: chapterScene, wrapper, materials };
   });
 
   scene.userData.stage = {
@@ -238,6 +311,10 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
   let isStill = Boolean(still);
   let disposed = false;
   let viewportWidth = 1;
+  let pointerTargetX = 0;
+  let pointerTargetY = 0;
+  let pointerX = 0;
+  let pointerY = 0;
 
   const clampIndex = (value) => {
     if (!Number.isFinite(value)) return 0;
@@ -257,32 +334,63 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
     layoutRoot.userData.chapter = entry ? entry.id : null;
   };
 
+  const setEntryOpacity = (entry, alpha) => {
+    const a = clamp01(alpha);
+    const fading = a < 0.999;
+    for (const material of entry.materials) {
+      material.opacity = material.userData.baseOpacity * a;
+      const transparent = fading || material.userData.baseTransparent;
+      if (material.transparent !== transparent) material.transparent = transparent;
+    }
+  };
+
+  const applyBackdrop = (index, local, progress) => {
+    const palette = BACKDROP_PALETTE[Math.min(index, BACKDROP_PALETTE.length - 1)];
+    const nextPalette = BACKDROP_PALETTE[Math.min(index + 1, BACKDROP_PALETTE.length - 1)];
+    const shift = smoothstep(0.6, 1, local) * 0.55;
+    backdrop.meshA.material.color.copy(palette[0]).lerp(nextPalette[0], shift);
+    backdrop.meshB.material.color.copy(palette[1]).lerp(nextPalette[1], shift);
+
+    const drift = Math.sin(progress * 8.4);
+    backdrop.meshA.position.set(0.8 + drift * 0.9, -0.1 + Math.cos(progress * 6.1) * 0.5, backdrop.meshA.position.z);
+    backdrop.meshB.position.set(-0.9 - drift * 0.8, 0.25 + Math.sin(progress * 5.3) * 0.55, backdrop.meshB.position.z);
+  };
+
   const applyComposition = (state) => {
     const index = clampIndex(state ? state.index : 0);
     const local = clamp01(state ? state.local : 0);
-    const enter = smoothstep(0, TRANSITION_IN_END, local);
-    const exit = 1 - smoothstep(TRANSITION_OUT_START, 1, local);
-    const settled = enter * exit;
+    const progress = clamp01(state ? state.progress : 0);
+    const blendingIn = local < FADE_WINDOW && index > 0;
+    const blend = blendingIn ? smoothstep(0, FADE_WINDOW, local) : 1;
+    const active = entries[index];
+    const previous = blendingIn ? entries[index - 1] : null;
 
     for (const entry of entries) {
-      const active = entry.index === index;
-      entry.wrapper.visible = active;
-      entry.scene.group.visible = active;
+      const isActive = entry === active;
+      const isPrevious = entry === previous;
+      entry.wrapper.visible = isActive || isPrevious;
+      entry.scene.group.visible = entry.wrapper.visible;
 
-      if (active) {
-        entry.wrapper.scale.setScalar(TRANSITION_SCALE_MIN + TRANSITION_SCALE_RANGE * settled);
-        entry.wrapper.position.set(
-          0,
-          0,
-          (1 - enter) * TRANSITION_Z_IN - (1 - exit) * TRANSITION_Z_OUT,
-        );
-        entry.wrapper.rotation.set(0, (1 - settled) * TRANSITION_YAW, 0);
+      if (isActive) {
+        setEntryOpacity(entry, blendingIn ? blend : 1);
+        const settle = blendingIn ? blend : 1;
+        entry.wrapper.scale.setScalar(0.93 + 0.07 * settle);
+        entry.wrapper.position.set(0, (1 - settle) * 0.14, (1 - settle) * -0.9);
+        entry.wrapper.rotation.set(0, (1 - settle) * 0.08, 0);
+      } else if (isPrevious) {
+        setEntryOpacity(entry, 1 - blend);
+        entry.wrapper.scale.setScalar(1 + 0.05 * blend);
+        entry.wrapper.position.set(0, blend * 0.1, blend * 0.65);
+        entry.wrapper.rotation.set(0, -blend * 0.06, 0);
       } else {
+        setEntryOpacity(entry, 0);
         entry.wrapper.scale.setScalar(1);
         entry.wrapper.position.set(0, 0, 0);
         entry.wrapper.rotation.set(0, 0, 0);
       }
     }
+
+    applyBackdrop(index, local, progress);
   };
 
   const updateActiveScene = (delta) => {
@@ -340,20 +448,53 @@ export function createStage({ canvas, reducedMotion = false, still = false } = {
 
     elapsed = frozen ? 0 : elapsed + step;
 
+    if (!frozen) {
+      const ease = Math.min(1, step * 2.5);
+      pointerX += (pointerTargetX - pointerX) * ease;
+      pointerY += (pointerTargetY - pointerY) * ease;
+    } else {
+      pointerX = 0;
+      pointerY = 0;
+    }
+    camera.position.x = CAMERA_START[0] + pointerX * 0.42;
+    camera.position.y = CAMERA_START[1] - pointerY * 0.24;
+    camera.lookAt(0, 0, 0);
+
     particles.rotation.y = elapsed * 0.012;
+    backdrop.group.rotation.z = elapsed * 0.014;
     updateActiveScene(step);
     applyComposition(currentState);
     render();
   };
 
+  const onPointerMove = (event) => {
+    if (!win) return;
+    const w = win.innerWidth || 1;
+    const h = win.innerHeight || 1;
+    pointerTargetX = Math.max(-1, Math.min(1, (event.clientX / w) * 2 - 1));
+    pointerTargetY = Math.max(-1, Math.min(1, (event.clientY / h) * 2 - 1));
+  };
+
+  if (win && !reducedMotion) {
+    win.addEventListener('pointermove', onPointerMove, { passive: true });
+  }
+
   const setStill = (flag) => {
     isStill = Boolean(flag);
-    if (isStill) elapsed = 0;
+    if (isStill) {
+      elapsed = 0;
+      pointerX = 0;
+      pointerY = 0;
+    }
   };
 
   const dispose = () => {
     if (disposed) return;
     disposed = true;
+
+    if (win && !reducedMotion) {
+      win.removeEventListener('pointermove', onPointerMove);
+    }
 
     for (const entry of entries) {
       if (entry.scene && typeof entry.scene.dispose === 'function') entry.scene.dispose();
