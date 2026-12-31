@@ -2140,3 +2140,206 @@ html[data-experience-light='true'] .exp-site-nav a:hover {
   transform: none;
   filter: none;
 }
+
+/* --------------------------------------------------------------------------
+   Continuous SVG line animation at the end of the light section
+   -------------------------------------------------------------------------- */
+
+.exp-light-svg {
+  margin: clamp(52px, 7vw, 96px) 0 0;
+  padding: 0;
+}
+
+.exp-svg-frame {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(10px, 2vw, 22px) 0 clamp(6px, 1.2vw, 12px);
+}
+
+.exp-svg-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.exp-svg-base,
+.exp-svg-flow {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.exp-svg-base {
+  stroke: rgba(11, 18, 32, 0.22);
+  stroke-width: 1.4;
+}
+
+.exp-svg-flow {
+  stroke-width: 2;
+}
+
+.exp-svg-flow--cyan {
+  stroke: var(--light-cyan);
+  stroke-dasharray: 20 26;
+  animation: exp-svg-flow 2.8s linear infinite;
+}
+
+.exp-svg-flow--accent {
+  stroke: var(--light-accent);
+  stroke-width: 1.8;
+  stroke-dasharray: 6 40;
+  animation: exp-svg-flow 4.4s linear infinite;
+}
+
+@keyframes exp-svg-flow {
+  to { stroke-dashoffset: -46; }
+}
+
+.exp-svg-track {
+  stroke: rgba(11, 18, 32, 0.28);
+  stroke-width: 1.2;
+  stroke-dasharray: 2 6;
+}
+
+.exp-svg-ticks line {
+  stroke: rgba(11, 18, 32, 0.34);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+
+.exp-svg-signal {
+  fill: var(--light-accent);
+  animation: exp-svg-slide 5.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.exp-svg-signal-ring {
+  fill: none;
+  stroke: var(--light-accent);
+  stroke-width: 1.5;
+  opacity: 0.5;
+  animation: exp-svg-slide 5.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite,
+    exp-svg-pulse 2.2s ease-in-out infinite;
+}
+
+@keyframes exp-svg-slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(1080px); }
+}
+
+@keyframes exp-svg-pulse {
+  0%, 100% { stroke-opacity: 0.55; r: 11px; }
+  50% { stroke-opacity: 0.15; r: 16px; }
+}
+
+.exp-svg-nodes rect {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: exp-svg-node 3.2s ease-in-out infinite;
+}
+
+.exp-svg-node--a { fill: var(--light-cyan); }
+.exp-svg-node--b { fill: var(--light-accent); animation-delay: 0.4s; }
+.exp-svg-node--c { fill: var(--light-ink); animation-delay: 0.8s; }
+.exp-svg-node--d { fill: var(--light-cyan); animation-delay: 1.2s; }
+
+@keyframes exp-svg-node {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.85; }
+  50% { transform: scale(1.7) rotate(45deg); opacity: 1; }
+}
+
+.exp-svg-ring {
+  fill: none;
+  stroke: var(--light-ink);
+  stroke-width: 2;
+}
+
+.exp-svg-ellipse {
+  fill: none;
+  stroke: rgba(11, 18, 32, 0.45);
+  stroke-width: 1.6;
+  stroke-dasharray: 4 6;
+}
+
+.exp-svg-orbit-spin {
+  transform-origin: 0 0;
+  transform-box: view-box;
+  animation: exp-svg-orbit 7s linear infinite;
+}
+
+@keyframes exp-svg-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.exp-svg-orbit-dot {
+  fill: var(--light-cyan);
+}
+
+.exp-svg-tick {
+  stroke: var(--light-accent);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.exp-svg-float {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: exp-svg-drift 6s ease-in-out infinite alternate;
+}
+
+.exp-svg-float--a circle { fill: var(--light-cyan); opacity: 0.75; }
+.exp-svg-float--b path { fill: none; stroke: var(--light-accent); stroke-width: 2; stroke-linejoin: round; }
+.exp-svg-float--c rect { fill: rgba(11, 18, 32, 0.22); }
+.exp-svg-float--d circle { fill: var(--light-accent); opacity: 0.6; }
+.exp-svg-float--b { animation-duration: 7.5s; animation-delay: 0.8s; }
+.exp-svg-float--c { animation-duration: 5.4s; animation-delay: 0.3s; }
+.exp-svg-float--d { animation-duration: 8.2s; animation-delay: 1.2s; }
+
+@keyframes exp-svg-drift {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(-10px) rotate(14deg); }
+}
+
+.exp-light-svg-caption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: clamp(8px, 1.4vw, 16px) 0 0;
+  color: var(--light-muted);
+  font-family: var(--exp-font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.exp-light-svg-line {
+  width: 26px;
+  height: 2px;
+  flex: none;
+  background: var(--light-accent);
+}
+
+/* Freeze the SVG loops in still captures and reduced-motion modes */
+html[data-experience-mode='still'] .exp-svg-frame svg *,
+html[data-experience-mode='static'] .exp-svg-frame svg * {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exp-svg-frame svg * { animation: none !important; }
+}
+
+@media (max-width: 640px) {
+  .exp-light-svg-caption {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    align-items: flex-start;
+  }
+
+  .exp-light-svg-line {
+    margin-top: 6px;
+  }
+}

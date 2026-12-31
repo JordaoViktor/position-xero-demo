@@ -9,7 +9,7 @@ Phase 2 are reused. Machine-generated numbers live in `docs/phase-3-visual-repor
 
 | File | How | Notes |
 | --- | --- | --- |
-| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 4.25 MB, 700×394, 7 fps, ~16.1 s, below GitHub's 5 MB inline limit; includes the ambient aura/grain, progress rail, chapter cross-fades, the dark→light fade and the final white editorial section |
+| `docs/media/root-scroll.gif` | `node scripts/capture-readme-gif.mjs` (new runtime `/?` scroll, wheel events through Lenis, webm → ffmpeg palette → gifsicle lossy 50) | 4.17 MB, 700×394, 7 fps, ~16.1 s, below GitHub's 5 MB inline limit; includes the ambient aura/grain, progress rail, chapter cross-fades, the dark→light fade and the final white editorial section |
 | `docs/media/home.jpg` | `artifacts/visual/phase-3/desktop/home.jpg` (1440×900, from the new harness) | Conventional demo home with fictional content |
 | `docs/media/packages.jpg` | `artifacts/visual/phase-3/desktop/packages.jpg` | Demo packages page |
 | `docs/media/work.jpg` | `artifacts/visual/phase-3/desktop/work.jpg` | Fictional portfolio demo |
@@ -21,8 +21,8 @@ implementation and the fictional dataset.
 
 - `scripts/record-motion.mjs` records `/` in motion mode at 1280×720 (hold 3.2 s → 13 s eased
   wheel scroll through every chapter → 1.6 s end hold) and converts to mp4.
-- Outputs: `artifacts/visual/phase-3/motion/experience-scroll.mp4` (5.04 MB) and
-  `artifacts/visual/phase-3/motion/experience-scroll.webm` (4.62 MB); the clip continues into the
+- Outputs: `artifacts/visual/phase-3/motion/experience-scroll.mp4` (5.16 MB) and
+  `artifacts/visual/phase-3/motion/experience-scroll.webm` (4.70 MB); the clip continues into the
   light editorial section after the dark chapters.
 - Review contact sheets (local, generated from `artifacts/visual/phase-3/**` captures with
   Pillow): `artifacts/visual/phase-3/review/contact-sheet-{desktop,mobile,tablet}.png` and
@@ -70,6 +70,19 @@ implementation and the fictional dataset.
   restored after release (`stage.plastic.press` returns to 0). Still/reduced-motion freeze it.
 - Full `npm test` re-run after both changes: 35 unit, 21 E2E, 54/54 navigation, 195/195
   non-blank captures, provenance PASS; E19 59.3 fps (179 frames, 16.85 ms avg, 33.5 ms worst).
+
+## Continuous SVG animation (owner follow-up)
+
+- The light section now ends with an original inline SVG line illustration: a flowing dashed
+  sine wave (cyan + orange dash flows), a ticked track with a sliding signal dot and pulsing
+  ring, four method nodes (diamonds) that pulse/rotate with staggered delays, a rotating
+  orbital mark echoing the brand symbol, and drifting small shapes; caption "Discover, build,
+  review, launch — a continuous line that never really ends." CSS-only animations (no SMIL, no
+  GIF, no external assets), all frozen in still/reduced-motion modes.
+- Verified locally at 1440×900 and 390×844: loops running (computed animations active), no
+  console errors, no horizontal overflow (310 px tall desktop, compresses cleanly on mobile).
+- Fresh `npm test` after this change: 35 unit, 21 E2E, 54/54 navigation, 195/195 non-blank
+  captures, provenance PASS (98 tracked, 41 source/config files).
 
 ## Visual review notes and deliberate differences from the reference
 

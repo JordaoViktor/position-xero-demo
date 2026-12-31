@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-31T18:51:10.557Z",
+  "startedAt": "2026-12-31T20:59:04.794Z",
   "base": "http://127.0.0.1:4192",
   "method": "Phase 3 Playwright BFS from / and /experience on the local production preview; immersive routes wait for documentElement.dataset.experienceReady === \"true\"; no form submissions, no external navigation.",
   "expectedRoutes": 54,
@@ -627,5 +627,5 @@
     "intentionallyExternal": [],
     "runtimeErrors": []
   },
-  "finishedAt": "2026-12-31T18:51:22.915Z"
+  "finishedAt": "2026-12-31T20:59:16.596Z"
 }

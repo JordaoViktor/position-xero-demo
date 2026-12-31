@@ -186,7 +186,15 @@ closing CTA panel that hands over to the conventional site.
   `#080B10 → transparent` gradient so the light surface emerges out of the dark track),
   animated marquee band (`exp-marquee`), dot-grid + soft radial blobs, spotlight layer, hover
   lift on links/cards and a warm gradient CTA panel whose reveal adds a stronger fade
-  (opacity + blur + slight scale over 0.9 s). The footer adjacent to the
+  (opacity + blur + slight scale over 0.9 s).
+- **Continuous SVG line animation:** the figure `.exp-light-svg` closes the section with one
+  authored inline SVG (viewBox 1200×300, decorative `aria-hidden` frame + visible caption).
+  Pure CSS animations keep it looping: two dashed copies of the sine path flow via
+  `stroke-dashoffset` (`exp-svg-flow`, 2.8 s cyan / 4.4 s orange), a signal dot and ring slide
+  across a ticked track (`exp-svg-slide`, 5.2 s), four method nodes pulse/rotate with staggered
+  delays (`exp-svg-node`), a small orbital mark spins (`exp-svg-orbit`, 7 s) and four floating
+  shapes drift (`exp-svg-drift`). No SMIL, no external requests; the loops are disabled under
+  `prefers-reduced-motion` and `[data-experience-mode='still'|'static']`. The footer adjacent to the
   light section (`.exp-light + .exp-footer`) inherits the same light palette.
 - Still/static/reduced-motion modes force all `[data-light-reveal]` elements visible and stop
   the marquee, so captures stay deterministic and the content is always readable. The section
